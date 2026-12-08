@@ -216,11 +216,17 @@ class TestGovernance(unittest.TestCase):
         )
 
     def test_jsdelivr_normalized(self):
+        # canary 池是 discover/evaluate 每轮整文件重写的动态产物，不保证任何特定条目
+        # 长期存在；2026-10-14 池子重写挤掉 jyoketsu 条目后，这条硬编码断言把整条
+        # daily 发布链挡了 50+ 轮。这里只锁归一化不变量与函数行为，不锁动态成员。
         with open(os.path.join(REPO, "state", "extra_upstreams.json"), encoding="utf-8") as f:
             ex = json.load(f)
         urls = [u.get("url", "") for u in ex.get("upstreams", []) if isinstance(u, dict)]
-        self.assertFalse([u for u in urls if u.startswith("https://cdn.jsdelivr.net/")])
-        self.assertIn("https://fastly.jsdelivr.net/gh/jyoketsu/tv@main/m.json", urls)
+        self.assertFalse([u for u in urls if "://cdn.jsdelivr.net/" in u])
+        cdn = "https://cdn.jsdelivr.net/gh/jyoketsu/tv@main/m.json"
+        fastly = "https://fastly.jsdelivr.net/gh/jyoketsu/tv@main/m.json"
+        self.assertEqual(fm._norm_jsdelivr(cdn), fastly)
+        self.assertEqual(fm._norm_jsdelivr(fastly), fastly)
 
     def test_gh_mirrors_intact(self):
         """守护口径断的是静态默认，不是运行时的 fm.GH_MIRRORS。
