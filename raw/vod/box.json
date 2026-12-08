@@ -1,5 +1,8 @@
+// box.json
+// 语言：JSON　共 1625 行
+// 说明：由「自动添加注释」根据代码逻辑生成（本地静态分析，无网络）
 {
- "sites": [
+ "sites":[
   {
    "key": "py_douban",
    "name": "豆瓣[py]",
@@ -10,10 +13,20 @@
    "filterable": 0
   },
   {
+   "key": "py_yangshipin",
+   "name": "直播[py]",
+   "type": 3,
+   "api": "./py/yangshipin.py"
+  },
+  {
    "key": "py_shortfilm",
    "name": "短剧[py]",
    "type": 3,
-   "api": "./py/shortfilm.py"
+   "api": "./py/shortfilm.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1
   },
   {
    "key": "py_apples",
@@ -78,7 +91,7 @@
    "filterable": 1
   },
   {
-   "key": "py_如意",
+   "key": "py_Asyouwish",
    "name": "如意[py]",
    "type": 3,
    "api": "./py/ruyishipin.py",
@@ -93,10 +106,31 @@
    "api": "./py/8kvod.py"
   },
   {
+   "key": "py_pufferfish",
+   "name": "河豚[py]",
+   "type": 3,
+   "api": "./py/pufferfish.py"
+  },
+  {
+   "key": "py_ppnix",
+   "name": "PPnix[py]",
+   "type": 3,
+   "api": "./py/ppnix.py"
+  },
+  {
    "key": "py_libvio",
    "name": "LIBVIO[py]",
    "type": 3,
    "api": "./py/libvio.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "py_wbbb",
+   "name": "歪比巴卜[py]",
+   "type": 3,
+   "api": "./py/wbbb.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -204,15 +238,6 @@
    "filterable": 1
   },
   {
-   "key": "py_yunduo",
-   "name": "云朵影视[py]",
-   "type": 3,
-   "api": "./py/yunduo.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1
-  },
-  {
    "key": "py_duoduo",
    "name": "多多影视[py]",
    "type": 3,
@@ -300,7 +325,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "api": "./py/金牌.py",
+   "api": "./py/goldmedal.py",
    "order_num": 5,
    "ext": ""
   },
@@ -330,7 +355,7 @@
    "key": "py_jieyingshi",
    "name": "界影视[py]",
    "type": 3,
-   "api": "./py/py_jieyingshi.py",
+   "api": "./py/jieyingshi.py",
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
@@ -348,10 +373,10 @@
    "ext": ""
   },
   {
-   "key": "py_国外",
+   "key": "py_guowaiju",
    "name": "国外剧情[py]",
    "type": 3,
-   "api": "./py/py_guowaiju.py",
+   "api": "./py/guowaiju.py",
    "quickSearch": 1,
    "searchable": 1,
    "filterable": 1
@@ -485,14 +510,6 @@
    "ext": "./js/s/全网看.json"
   },
   {
-   "key": "free影视",
-   "name": "free影视",
-   "type": 3,
-   "click": "document.querySelector(\"#playleft iframe\").contentWindow.document.querySelector(\"#start\").click();",
-   "api": "csp_XBPQ",
-   "ext": "./js/s/free.json"
-  },
-  {
    "key": "喝茶影视",
    "name": "喝茶影视",
    "type": 3,
@@ -563,60 +580,22 @@
    "key": "360",
    "name": "360 | 采集",
    "type": 1,
-   "searchable": 1,
-   "changeable": 1,
    "api": "https://360zy.com/api.php/provide/vod/",
-   "categories": [
-    "动作片",
-    "爱情片",
-    "恐怖片",
-    "剧情片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "悬疑片",
-    "纪录片",
-    "动画片",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "国产动漫",
-    "欧美动漫",
-    "日韩动漫",
-    "爽文短剧"
-   ]
+   "searchable": 1,
+   "changeable": 1
   },
   {
    "key": "豆瓣",
    "name": "豆瓣 | 采集",
    "type": 1,
-   "quickSearch": 1,
-   "api": "https://caiji.dbzy.tv/api.php/provide/vod/",
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "恐怖片",
-    "剧情片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "台湾剧",
-    "日本剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫"
-   ]
+   "api": "https://caiji.dbzy5.com/api.php/provide/vod/",
+   "quickSearch": 1
+  },
+  {
+   "key": "创享",
+   "name": "创享 | 采集",
+   "type": 1,
+   "api": "https://ys.cxkjg.cn/api/provide/vod/"
   },
   {
    "key": "索尼",
@@ -625,34 +604,7 @@
    "api": "https://suoniapi.com/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "爱情片",
-    "剧情片",
-    "国产剧",
-    "欧美剧",
-    "韩剧",
-    "日剧",
-    "泰剧",
-    "纪录片",
-    "大陆综艺",
-    "日韩综艺",
-    "港台综艺",
-    "欧美综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "动画片",
-    "西方伦理",
-    "女频恋爱",
-    "反转爽剧",
-    "古装仙侠",
-    "年代穿越",
-    "脑洞悬疑",
-    "现代都市",
-    "漫剧"
-   ]
+   "changeable": 1
   },
   {
    "key": "量子",
@@ -661,33 +613,7 @@
    "api": "https://cj.lziapi.com/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "恐怖片",
-    "剧情片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "台湾剧",
-    "日本剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "电影解说",
-    "足球",
-    "篮球",
-    "短剧",
-    "动画片",
-    "AI漫剧"
-   ]
+   "changeable": 1
   },
   {
    "key": "非凡",
@@ -696,32 +622,7 @@
    "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "记录片",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "伦理片",
-    "短剧"
-   ]
+   "changeable": 1
   },
   {
    "key": "无尽",
@@ -730,33 +631,7 @@
    "api": "https://api.wujinapi.net/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "爱情片",
-    "剧情片",
-    "国产剧",
-    "台湾剧",
-    "美国剧",
-    "韩国剧",
-    "日本剧",
-    "海外剧",
-    "大陆综艺",
-    "日韩综艺",
-    "港台综艺",
-    "欧美综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "动画片",
-    "泰剧",
-    "女频恋爱",
-    "反转爽剧",
-    "年代穿越",
-    "古装仙侠",
-    "现代都市",
-    "漫剧"
-   ]
+   "changeable": 1
   },
   {
    "key": "金鹰",
@@ -765,36 +640,16 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "欧美剧",
-    "韩剧",
-    "日剧",
-    "马泰剧",
-    "动作片",
-    "喜剧片",
-    "恐怖片",
-    "剧情片",
-    "记录片",
-    "内地剧",
-    "中国动漫",
-    "日本动漫",
-    "欧美动漫",
-    "台湾剧",
-    "足球",
-    "篮球",
-    "大陆综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "古装仙侠",
-    "现代都市",
-    "穿越年代",
-    "言情总裁",
-    "重生民国",
-    "反转爽剧",
-    "脑洞悬疑",
-    "AI漫剧"
-   ]
+   "changeable": 1
+  },
+  {
+   "key": "新浪",
+   "name": "新浪 | 采集",
+   "type": 1,
+   "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+   "quickSearch": 1,
+   "searchable": 1,
+   "changeable": 1
   },
   {
    "key": "速播",
@@ -803,93 +658,31 @@
    "api": "https://subocaiji.com/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "纪录片",
-    "动作片",
-    "剧情片",
-    "恐怖片",
-    "喜剧片",
-    "大陆剧",
-    "台湾剧",
-    "韩剧",
-    "美剧",
-    "日剧",
-    "泰剧",
-    "中国动漫",
-    "日本动漫",
-    "足球",
-    "篮球",
-    "大陆综艺",
-    "日韩综艺",
-    "古装仙侠",
-    "现代都市",
-    "穿越年代",
-    "言情总裁",
-    "重生民国",
-    "反转爽剧",
-    "脑洞悬疑",
-    "AI漫剧"
-   ]
+   "changeable": 1
+  },
+  {
+   "key": "优质",
+   "name": "优质 | 采集",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "quickSearch": 1,
+   "searchable": 1,
+   "changeable": 1
   },
   {
    "key": "樱花",
    "name": "樱花 | 采集",
    "type": 1,
-   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml/",
+   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "quickSearch": 1,
-   "searchable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "恐怖片",
-    "剧情片",
-    "国产剧",
-    "台湾剧",
-    "韩国剧",
-    "犯罪片",
-    "纪录片",
-    "动画电影",
-    "日本剧",
-    "欧美剧",
-    "海外剧",
-    "大陆综艺",
-    "日韩综艺",
-    "港台综艺",
-    "欧美综艺",
-    "国产动漫",
-    "日本动漫",
-    "欧美动漫",
-    "伦理片"
-   ]
+   "searchable": 1
   },
   {
    "key": "黑木耳",
    "name": "黑木耳 | 采集",
    "type": 1,
    "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
-   "quickSearch": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "恐怖片",
-    "剧情片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "台湾剧",
-    "日本剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫"
-   ]
+   "quickSearch": 1
   },
   {
    "key": "电影天堂",
@@ -899,31 +692,7 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "changeable": 0,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "恐怖片",
-    "剧情片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "记录片",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "动画片"
-   ]
+   "changeable": 0
   },
   {
    "key": "ikun",
@@ -932,30 +701,7 @@
    "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "playerType": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "喜剧片",
-    "恐怖片",
-    "剧情片",
-    "惊悚片",
-    "悬疑片",
-    "记录片",
-    "动画片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "国产动漫",
-    "欧美动漫",
-    "日本动漫"
-   ]
+   "changeable": 1
   },
   {
    "key": "暴風",
@@ -963,35 +709,7 @@
    "type": 1,
    "api": "https://bfzyapi.com/api.php/provide/vod/",
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "恐怖片",
-    "科幻片",
-    "剧情片",
-    "纪录片",
-    "国产剧",
-    "欧美剧",
-    "香港剧",
-    "韩国剧",
-    "台湾剧",
-    "日本剧",
-    "泰国剧",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "网球",
-    "斯诺克",
-    "重生民国",
-    "现代言情",
-    "反转爽文",
-    "闪婚离婚",
-    "古装仙侠",
-    "AI漫剧"
-   ]
+   "changeable": 1
   },
   {
    "key": "旺旺",
@@ -1000,27 +718,7 @@
    "api": "https://api.wwzy.tv/api.php/provide/vod/",
    "playerType": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "恐怖片",
-    "剧情片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "台湾剧",
-    "日本剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫"
-   ]
+   "changeable": 1
   },
   {
    "key": "艾旦",
@@ -1032,29 +730,7 @@
    "api": "https://www.lovedan.net/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "恐怖片",
-    "犯罪片",
-    "剧情片",
-    "国产剧",
-    "港台剧",
-    "日韩剧",
-    "欧美剧",
-    "动画电影",
-    "纪录片",
-    "日韩综艺",
-    "港台综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "海外剧",
-    "大陆综艺",
-    "短剧"
-   ]
+   "changeable": 1
   },
   {
    "key": "四个圈",
@@ -1063,27 +739,7 @@
    "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "恐怖片",
-    "剧情片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "台湾剧",
-    "日本剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫"
-   ]
+   "changeable": 1
   },
   {
    "key": "茅台",
@@ -1092,29 +748,7 @@
    "api": "https://mtzy.me/api.php/provide/vod/",
    "quickSearch": 1,
    "searchable": 1,
-   "changeable": 1,
-   "categories": [
-    "纪录片",
-    "动作片",
-    "恐怖片",
-    "剧情片",
-    "国产剧",
-    "欧美剧",
-    "韩剧",
-    "泰国剧",
-    "日本剧",
-    "海外剧",
-    "大陆综艺",
-    "日韩综艺",
-    "港台综艺",
-    "国产动漫",
-    "日本动漫",
-    "篮球",
-    "重生民国",
-    "穿越现代",
-    "现代都市",
-    "古装仙侠"
-   ]
+   "changeable": 1
   },
   {
    "key": "6",
@@ -1150,29 +784,21 @@
    "name": "--- 7 ---"
   },
   {
-   "key": "MXDM",
-   "name": "MXDM｜动漫",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "./js/s/mx.json"
-  },
-  {
-   "key": "MiFun",
+   "key": "py_mifun",
    "name": "MiFun｜动漫",
    "type": 3,
-   "api": "./py/MiFunP.py",
+   "api": "./py/mifun.py",
    "quickSearch": 1,
    "filterable": 1,
    "playerType": 2
   },
   {
-   "key": "CliCli",
-   "name": "CliCli｜动漫",
+   "key": "py_yinhuaone",
+   "name": "樱花｜动漫",
    "type": 3,
-   "api": "./py/CliCli动漫.py",
+   "api": "./py/yinhuaone.py",
    "quickSearch": 1,
-   "filterable": 1,
-   "playerType": 2
+   "filterable": 1
   },
   {
    "key": "8",
@@ -1200,7 +826,7 @@
    "ext": "./js/s/大白鲨.json"
   }
  ],
- "lives": [
+ "lives":[
   {
    "name": "cluntop",
    "type": 0,
@@ -1291,21 +917,21 @@
   },
   {
    "group": "redirect",
-   "channels": [
+   "channels":[
     {
      "name": "redirect",
-     "urls": [
+     "urls":[
       "proxy://do=live&type=live&proxy=&url="
      ]
     }
    ]
   }
  ],
- "doh": [
+ "doh":[
   {
    "name": "OpenDNS",
    "url": "https://dns.www.opendns.com/dns-query",
-   "ips": [
+   "ips":[
     "208.67.222.222",
     "208.67.220.220"
    ]
@@ -1313,7 +939,7 @@
   {
    "name": "114",
    "url": "https://dns.114dns.com/dns-query",
-   "ips": [
+   "ips":[
     "114.114.114.114",
     "114.114.115.115"
    ]
@@ -1321,14 +947,14 @@
   {
    "name": "腾讯",
    "url": "https://doh.pub/dns-query",
-   "ips": [
+   "ips":[
     "119.29.29.29"
    ]
   },
   {
    "name": "阿里",
    "url": "https://dns.alidns.com/dns-query",
-   "ips": [
+   "ips":[
     "223.6.6.6",
     "223.5.5.5"
    ]
@@ -1340,7 +966,7 @@
   {
    "name": "Google",
    "url": "https://dns.google/dns-query",
-   "ips": [
+   "ips":[
     "8.8.4.4",
     "8.8.8.8"
    ]
@@ -1348,7 +974,7 @@
   {
    "name": "Cloudflare",
    "url": "https://cloudflare-dns.com/dns-query",
-   "ips": [
+   "ips":[
     "1.1.1.1",
     "1.0.0.1",
     "2606:4700:4700::1111",
@@ -1358,7 +984,7 @@
   {
    "name": "AdGuard",
    "url": "https://dns.adguard.com/dns-query",
-   "ips": [
+   "ips":[
     "94.140.14.140",
     "94.140.14.141"
    ]
@@ -1366,7 +992,7 @@
   {
    "name": "DNSWatch",
    "url": "https://resolver2.dns.watch/dns-query",
-   "ips": [
+   "ips":[
     "84.200.69.80",
     "84.200.70.40"
    ]
@@ -1374,110 +1000,119 @@
   {
    "name": "Quad9",
    "url": "https://dns.quad9.net/dns-quer",
-   "ips": [
+   "ips":[
     "9.9.9.9",
     "149.112.112.112"
    ]
   }
  ],
- "proxy": [
+ "proxy":[
   "userlocations.googleapis.com"
  ],
- "hosts": [],
- "rules": [
+ "hosts":[],
+ "rules":[
   {
    "host": "*",
-   "rule": [
+   "rule":[
     "http((?!http).){12,}?\\.(m3u8|mp4|flv|avi|mkv|rm|wmv|mpg|m4a)\\?.*"
    ]
   },
   {
    "host": "*",
-   "rule": [
+   "rule":[
     "http((?!http).){12,}\\.(m3u8|mp4|flv|avi|mkv|rm|wmv|mpg|m4a)"
    ]
   },
   {
    "name": "ofiii",
-   "hosts": [
+   "hosts":[
     "www.ofiii.com"
    ],
-   "script": [
+   "script":[
     "const play=document.getElementsByClassName('play_icon')[0],event=new MouseEvent('click',{bubbles:!0,cancelable:!0,view:window,screenX:100,screenY:100,clientX:50,clientY:50,button:0,shiftKey:!1,ctrlKey:!1,altKey:!1,metaKey:!1,modifierState:0});play.dispatchEvent(event);"
    ]
   },
   {
+   "name": "央視官網播放器",
+   "hosts":[
+    "tv.cctv.com"
+   ],
+   "script":[
+    "(function(){if(typeof livePlayerObjs==='object'&&!livePlayerObjs.player&&typeof playzhibo==='function'){playzhibo();}})()"
+   ]
+  },
+  {
    "host": "www.djuu.com",
-   "rule": [
+   "rule":[
     "mp4.djuu.com",
     "m4a"
    ]
   },
   {
    "host": "www.sharenice.net",
-   "rule": [
+   "rule":[
     "huoshan.com",
     "/item/video/"
    ],
-   "filter": []
+   "filter":[]
   },
   {
    "host": "www.sharenice.net",
-   "rule": [
+   "rule":[
     "sovv.qianpailive.com",
     "vid="
    ],
-   "filter": []
+   "filter":[]
   },
   {
    "host": "www.sharenice.net",
-   "rule": [
+   "rule":[
     "douyin.com",
     "/play/"
    ]
   },
   {
    "host": "m.ysxs8.vip",
-   "rule": [
+   "rule":[
     "ysting.ysxs8.vip:81",
     "xmcdn.com"
    ],
-   "filter": []
+   "filter":[]
   },
   {
    "host": "hdmoli.com",
-   "rule": [
+   "rule":[
     ".m3u8"
    ]
   },
   {
    "host": "https://api.live.bilibili.com",
-   "rule": [
+   "rule":[
     "bilivideo.com",
     "/index.m3u8"
    ],
-   "filter": [
+   "filter":[
     "data.bilibili.com/log/web",
     "i0.hdslb.com/bfs/live/"
    ]
   },
   {
    "host": "www.agemys.cc",
-   "rule": [
+   "rule":[
     "cdn-tos",
     "obj/tos-cn"
    ]
   },
   {
    "host": "www.fun4k.com",
-   "rule": [
+   "rule":[
     "https://hd.ijycnd.com/play",
     "index.m3u8"
    ]
   },
   {
    "host": "zjmiao.com",
-   "rule": [
+   "rule":[
     "play.videomiao.vip/API.php",
     "time=",
     "key=",
@@ -1486,51 +1121,51 @@
   },
   {
    "name": "火山嗅探",
-   "hosts": [
+   "hosts":[
     "huoshan.com"
    ],
-   "regex": [
+   "regex":[
     "item_id="
    ]
   },
   {
    "name": "抖音嗅探",
-   "hosts": [
+   "hosts":[
     "douyin.com"
    ],
-   "regex": [
+   "regex":[
     "is_play_url="
    ]
   },
   {
    "name": "農民嗅探",
-   "hosts": [
+   "hosts":[
     "toutiaovod.com"
    ],
-   "regex": [
+   "regex":[
     "video/tos/cn"
    ]
   },
   {
    "name": "夜市",
-   "hosts": [
+   "hosts":[
     "yeslivetv.com"
    ],
-   "script": [
+   "script":[
     "document.getElementsByClassName('vjs-big-play-button')[0].click()"
    ]
   },
   {
    "name": "毛驢",
-   "hosts": [
+   "hosts":[
     "www.maolvys.com"
    ],
-   "script": [
+   "script":[
     "document.getElementsByClassName('swal-button swal-button--confirm')[0].click()"
    ]
   }
  ],
- "headers": [
+ "headers":[
   {
    "host": "mgtv.ottiptv.cc",
    "header": {
@@ -1552,10 +1187,10 @@
    }
   }
  ],
- "ads": [
+ "ads":[
   "static-mozai.4gtv.tv"
  ],
- "parses": [
+ "parses":[
   {
    "name": "闪电",
    "type": 4,
@@ -1591,7 +1226,7 @@
    "type": "1",
    "url": "https://mfjx.iwsyy.xyz/?url=",
    "ext": {
-    "flag": [
+    "flag":[
      "qq",
      "腾讯",
      "qiyi",
@@ -1620,7 +1255,7 @@
    "type": 1,
    "url": "https://zy.qiaoji8.com/xiafan.php?url=",
    "ext": {
-    "flag": [
+    "flag":[
      "QD4K",
      "iyf",
      "duanju",
@@ -1796,10 +1431,10 @@
    }
   }
  ],
- "ijk": [
+ "ijk":[
   {
    "group": "软解码",
-   "options": [
+   "options":[
     {
      "category": 4,
      "name": "opensles",
@@ -1884,7 +1519,7 @@
   },
   {
    "group": "硬解码",
-   "options": [
+   "options":[
     {
      "category": 4,
      "name": "opensles",
@@ -1968,7 +1603,7 @@
    ]
   }
  ],
- "flags": [
+ "flags":[
   "youku",
   "tudou",
   "qq",

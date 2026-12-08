@@ -1,40 +1,78 @@
 {
-    "spider": "./jar/dokilwss.jar",
-    "wallpaper": "https://api.nguaduot.cn/netbian/random",
-    "sites": [
-        {
-            "key": "豆瓣片库",
-            "name": "本接口已失效\n获取最新接口",
-            "type": 3,
-            "api": "csp_DouDou",
-            "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1705832521307/fan.txt",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0
-        },
-        {
-            "key": "dh",
-            "name": "关注地址:\nlink3.cc/dokilwss",
-            "type": 3,
-            "api": "csp_XPath",
-            "searchable": 0,
-            "quickSearch": 0
-        },
-        {
-            "key": "dc",
-            "name": "如若配置失败\n请切换网络",
-            "type": 3,
-            "api": "csp_XPath",
-            "searchable": 0,
-            "quickSearch": 0
-        },
-        {
-            "key": "hl",
-            "name": "专人维护—持续更新",
-            "type": 3,
-            "api": "csp_XPath",
-            "searchable": 0,
-            "quickSearch": 0
-        }
-    ]
+  "_comment": "源注册表 —— 你只需要维护这个文件。把 api 换成你自己有权使用的资源站点接口。",
+  "version": "1.0",
+  "spider": {
+    "url": "https://YOUR-DOMAIN.com/tvbox/spider.jar",
+    "md5": ""
+  },
+  "wallpaper": "https://YOUR-DOMAIN.com/tvbox/wallpaper.jpg",
+  "logo": "https://YOUR-DOMAIN.com/tvbox/logo.png",
+  "sites": [
+    {
+      "name": "我的自建媒体库",
+      "type": 1,
+      "api": "http://127.0.0.1:19999/api.php/provide/vod/",
+      "priority": 1,
+      "skipCheck": true,
+      "tags": [
+        "自建",
+        "自有版权"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "示例源A（替换为你的自有源后再启用）",
+      "type": 1,
+      "api": "https://api-a.example.com/api.php/provide/vod/",
+      "priority": 1,
+      "tags": [
+        "点播"
+      ],
+      "enabled": false
+    },
+    {
+      "name": "示例源B（替换为你的自有源后再启用）",
+      "type": 1,
+      "api": "https://api-b.example.com/api.php/provide/vod/",
+      "priority": 2,
+      "tags": [
+        "点播"
+      ],
+      "enabled": false
+    },
+    {
+      "name": "示例蜘蛛源（替换为你的自有源后再启用）",
+      "type": 3,
+      "api": "csp_Example",
+      "ext": "https://api-c.example.com/",
+      "priority": 3,
+      "tags": [
+        "蜘蛛"
+      ],
+      "enabled": false
+    }
+  ],
+  "lives": [
+    {
+      "name": "自建直播源",
+      "type": 0,
+      "url": "https://YOUR-DOMAIN.com/tvbox/live.m3u",
+      "playerType": 1,
+      "enabled": false
+    }
+  ],
+  "parses": [
+    {
+      "name": "自建解析",
+      "type": 1,
+      "url": "https://YOUR-DOMAIN.com/tvbox/parse?url=",
+      "flag": [
+        "qq",
+        "youku",
+        "iqiyi",
+        "mgtv"
+      ],
+      "enabled": false
+    }
+  ]
 }
