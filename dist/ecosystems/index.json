@@ -1,0 +1,160 @@
+{
+ "generated_at": "2026-12-09",
+ "scope": "video source versions per client ecosystem",
+ "clients": {
+  "tvbox": {
+   "files": [
+    "tvbox/video-recommended.json",
+    "tvbox/video-full.json"
+   ],
+   "forms": [
+    "CMS JSON/XML",
+    "Spider/CSP",
+    "DRPY",
+    "live/parses"
+   ],
+   "counts": {
+    "recommended": 10,
+    "full": 149
+   },
+   "note": "通用 TVBox 单仓配置"
+  },
+  "yingcang": {
+   "files": [
+    "yingcang/video-recommended.json",
+    "yingcang/video-full.json"
+   ],
+   "forms": [
+    "CMS JSON/XML",
+    "Spider/CSP",
+    "DRPY",
+    "live",
+    "multi-repo 可另包"
+   ],
+   "counts": {
+    "recommended": 10,
+    "full": 149
+   },
+   "note": "与 TVBox 同结构；多仓需把单仓文件再包一层 urls/store"
+  },
+  "fongmi": {
+   "files": [
+    "fongmi/video-recommended.json",
+    "fongmi/video-full.json"
+   ],
+   "forms": [
+    "TVBox interface",
+    "CMS JSON/XML",
+    "Spider/CSP",
+    "DRPY",
+    "live"
+   ],
+   "counts": {
+    "recommended": 10,
+    "full": 149
+   },
+   "note": "Java/Python 构建均可读取这些源；当前无 py 专用源"
+  },
+  "ok": {
+   "files": [
+    "ok/video-recommended.json",
+    "ok/video-full.json"
+   ],
+   "forms": [
+    "TVBox interface",
+    "CMS JSON/XML",
+    "Spider/CSP",
+    "DRPY",
+    "live"
+   ],
+   "counts": {
+    "recommended": 10,
+    "full": 149
+   },
+   "note": "OK影视 = FongMi 蜂蜜版 + 新功能，源能力同 FongMi"
+  },
+  "picktv": {
+   "files": [
+    "picktv/video-recommended.json",
+    "picktv/video-full.json"
+   ],
+   "forms": [
+    "TVBox interface",
+    "CMS JSON/XML",
+    "Spider/CSP",
+    "DRPY",
+    "type4"
+   ],
+   "counts": {
+    "recommended": 10,
+    "full": 149
+   },
+   "note": "TVBox 兼容；type 语义按 PickTV 校准后使用"
+  },
+  "zyplayer": {
+   "files": [
+    "zyplayer/video-recommended.json",
+    "zyplayer/video-full.json"
+   ],
+   "forms": [
+    "TVBox interface",
+    "CMS JSON/XML",
+    "Spider/CSP",
+    "DRPY"
+   ],
+   "counts": {
+    "recommended": 10,
+    "full": 149
+   },
+   "note": "TVBox 兼容；导入前按 ZyPlayer 版本核对 type"
+  },
+  "marcomovie": {
+   "files": [
+    "marcomovie/video-recommended.json",
+    "marcomovie/video-full.json"
+   ],
+   "forms": [
+    "JSON CMS",
+    "CatVod",
+    "DRPY",
+    "Python Spider"
+   ],
+   "counts": {
+    "recommended": 10,
+    "full": 149
+   },
+   "note": "TVBox 单仓结构可用；Python/CatVod 通道另测"
+  },
+  "catvod": {
+   "files": [
+    "catvod/index.json",
+    "catvod/catvod-14d8dcfe.json",
+    "catvod/catvod-18b5e76c.json",
+    "catvod/catvod-14e0454f.json",
+    "catvod/catvod-5ec1bce1.json",
+    "catvod/catvod-global-c5.json",
+    "catvod/catvod-global-c3plus.json"
+   ],
+   "forms": [
+    "Spider JAR/CSP"
+   ],
+   "groups": 4,
+   "sites": 16,
+   "global": [
+    {
+     "file": "catvod/catvod-global-c5.json",
+     "spider": "./deps/wex/newwex/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg;md5;fc8f993c9297d38139363cd0e3db9853",
+     "count": 77,
+     "level": "c5"
+    },
+    {
+     "file": "catvod/catvod-global-c3plus.json",
+     "spider": "./deps/wex/newwex/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg;md5;fc8f993c9297d38139363cd0e3db9853",
+     "count": 130,
+     "level": "c3plus"
+    }
+   ],
+   "note": "猫影视不吃 CMS JSON/XML/DRPY。全局版用 tvbox.json 顶层 spider 挂 C5/C3+；单站自带 jar 的另出 per-jar 分组"
+  }
+ }
+}

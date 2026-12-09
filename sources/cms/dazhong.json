@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "id": "dazhong",
+ "name": "大众",
+ "form": "cms_json",
+ "endpoint": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
+ "family": "dazhong",
+ "role": "fallback",
+ "site": {
+  "key": "大众-2",
+  "name": "大众",
+  "type": 1,
+  "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "group": "综合-采集站"
+ },
+ "capabilities": [
+  "list",
+  "search",
+  "detail",
+  "play",
+  "media"
+ ],
+ "qualities": {
+  "max_verified": "720P",
+  "bitrate_kbps": 834.6
+ },
+ "speed": {
+  "startup_ms": 2773,
+  "speed_ratio": 1.83
+ },
+ "gateways": [],
+ "second_title": [
+  {
+   "label": "FAIL",
+   "tier": "",
+   "bitrate_kbps": 0,
+   "startup_ms": null,
+   "speed_ratio": 0,
+   "query": "流浪地球2",
+   "fail": "no-video"
+  },
+  {
+   "label": "FAIL",
+   "tier": "",
+   "bitrate_kbps": 0,
+   "startup_ms": null,
+   "speed_ratio": 0,
+   "query": "哪吒之魔童降世",
+   "fail": "no-video"
+  }
+ ],
+ "adult": false,
+ "lifecycle": "active",
+ "evidence": [
+  "probe/type1_catalog.json",
+  "probe/vod_second_title.json"
+ ]
+}

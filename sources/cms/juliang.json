@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "id": "juliang",
+ "name": "巨量",
+ "form": "cms_json",
+ "endpoint": "https://api.juliang.live/api/provide/vod/?ac=detail",
+ "family": "juliang",
+ "role": "core",
+ "site": {
+  "key": "巨量",
+  "name": "巨量",
+  "type": 1,
+  "api": "https://api.juliang.live/api/provide/vod/?ac=detail",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "group": "综合-采集站"
+ },
+ "capabilities": [
+  "list",
+  "search",
+  "detail",
+  "play",
+  "media"
+ ],
+ "qualities": {
+  "max_verified": "1080P",
+  "bitrate_kbps": 2769.5
+ },
+ "speed": {
+  "startup_ms": 2069,
+  "speed_ratio": 3.14
+ },
+ "gateways": [],
+ "second_title": [
+  {
+   "label": "RECOMMENDED",
+   "tier": "720P",
+   "bitrate_kbps": 826.4,
+   "startup_ms": 3215,
+   "speed_ratio": 3.22,
+   "query": "流浪地球2",
+   "fail": ""
+  }
+ ],
+ "adult": false,
+ "lifecycle": "active",
+ "evidence": [
+  "probe/type1_catalog.json",
+  "probe/vod_second_title.json"
+ ]
+}

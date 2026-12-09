@@ -1,0 +1,465 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-09",
+ "scope": "CMS sources (JSON/XML), non-adult",
+ "corpus": [
+  "庆余年",
+  "流浪地球2",
+  "哪吒之魔童降世"
+ ],
+ "gates": {
+  "speed_ratio_min": 1.2,
+  "startup_ms_max": 6000,
+  "bitrate_floor_kbps": {
+   "720P": 700,
+   "1080P": 1800,
+   "4K": 8000
+  }
+ },
+ "records": [
+  {
+   "schema": 1,
+   "id": "juliang",
+   "name": "巨量",
+   "form": "cms_json",
+   "endpoint": "https://api.juliang.live/api/provide/vod/?ac=detail",
+   "family": "juliang",
+   "role": "core",
+   "site": {
+    "key": "巨量",
+    "name": "巨量",
+    "type": 1,
+    "api": "https://api.juliang.live/api/provide/vod/?ac=detail",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "group": "综合-采集站"
+   },
+   "capabilities": [
+    "list",
+    "search",
+    "detail",
+    "play",
+    "media"
+   ],
+   "qualities": {
+    "max_verified": "1080P",
+    "bitrate_kbps": 2769.5
+   },
+   "speed": {
+    "startup_ms": 2069,
+    "speed_ratio": 3.14
+   },
+   "gateways": [],
+   "second_title": [
+    {
+     "label": "RECOMMENDED",
+     "tier": "720P",
+     "bitrate_kbps": 826.4,
+     "startup_ms": 3215,
+     "speed_ratio": 3.22,
+     "query": "流浪地球2",
+     "fail": ""
+    }
+   ],
+   "adult": false,
+   "lifecycle": "active",
+   "evidence": [
+    "probe/type1_catalog.json",
+    "probe/vod_second_title.json"
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "xigua",
+   "name": "西瓜",
+   "form": "cms_json",
+   "endpoint": "https://caiji.xgzyapi.com/api.php/provide/vod/?from=xiguam3u8",
+   "family": "xigua",
+   "role": "core",
+   "site": {
+    "key": "cms_西瓜",
+    "name": "西瓜",
+    "type": 1,
+    "api": "https://caiji.xgzyapi.com/api.php/provide/vod/?from=xiguam3u8",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0,
+    "changeable": 1,
+    "categories": [
+     "动作片",
+     "喜剧片",
+     "爱情片",
+     "科幻片",
+     "恐怖片",
+     "剧情片",
+     "战争片",
+     "记录片",
+     "国产剧",
+     "香港剧",
+     "台湾剧",
+     "韩国剧",
+     "日本剧",
+     "欧美剧",
+     "大陆综艺",
+     "日韩综艺",
+     "国产动漫",
+     "日韩动漫",
+     "动画片",
+     "短剧",
+     "伦理片"
+    ],
+    "group": "综合-采集站"
+   },
+   "capabilities": [
+    "list",
+    "search",
+    "detail",
+    "play",
+    "media"
+   ],
+   "qualities": {
+    "max_verified": "1080P",
+    "bitrate_kbps": 1857.8
+   },
+   "speed": {
+    "startup_ms": 2998,
+    "speed_ratio": 2.93
+   },
+   "gateways": [],
+   "second_title": [
+    {
+     "label": "RECOMMENDED",
+     "tier": "720P",
+     "bitrate_kbps": 1134.5,
+     "startup_ms": 4008,
+     "speed_ratio": 1.53,
+     "query": "流浪地球2",
+     "fail": ""
+    }
+   ],
+   "adult": false,
+   "lifecycle": "active",
+   "evidence": [
+    "probe/type1_catalog.json",
+    "probe/vod_second_title.json"
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "modu",
+   "name": "34-魔都",
+   "form": "cms_json",
+   "endpoint": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "family": "modu",
+   "role": "fallback",
+   "site": {
+    "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+    "key": "0be92695deec6ee83ef66a6fca1e88e4",
+    "name": "34-魔都",
+    "type": 1,
+    "group": "综合-采集站",
+    "searchable": 1
+   },
+   "capabilities": [
+    "list",
+    "search",
+    "detail",
+    "play",
+    "media"
+   ],
+   "qualities": {
+    "max_verified": "1080P",
+    "bitrate_kbps": 1550.0
+   },
+   "speed": {
+    "startup_ms": 2800,
+    "speed_ratio": 1.93
+   },
+   "gateways": [],
+   "second_title": [
+    {
+     "label": "FAIL",
+     "tier": "",
+     "bitrate_kbps": 0,
+     "startup_ms": null,
+     "speed_ratio": 0,
+     "query": "",
+     "fail": "api-0"
+    },
+    {
+     "label": "FAIL",
+     "tier": "",
+     "bitrate_kbps": 0,
+     "startup_ms": null,
+     "speed_ratio": 0,
+     "query": "",
+     "fail": "api-0"
+    }
+   ],
+   "adult": false,
+   "lifecycle": "active",
+   "evidence": [
+    "probe/type1_catalog.json",
+    "probe/vod_second_title.json"
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "360",
+   "name": "360资源",
+   "form": "cms_json",
+   "endpoint": "https://360zy.com/api.php/provide/vod/at/json",
+   "family": "360",
+   "role": "core",
+   "site": {
+    "key": "zy360",
+    "name": "360资源",
+    "type": 1,
+    "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "categories": [
+     "短剧",
+     "国产剧",
+     "动作片",
+     "喜剧片",
+     "科幻片",
+     "爱情片",
+     "纪录片",
+     "动画片",
+     "欧美剧",
+     "香港剧"
+    ],
+    "group": "综合-采集站"
+   },
+   "capabilities": [
+    "list",
+    "search",
+    "detail",
+    "play",
+    "media"
+   ],
+   "qualities": {
+    "max_verified": "720P",
+    "bitrate_kbps": 703.1
+   },
+   "speed": {
+    "startup_ms": 2644,
+    "speed_ratio": 3.34
+   },
+   "gateways": [
+    "360zy.tv",
+    "360zyzz.com",
+    "卫视采集"
+   ],
+   "second_title": [],
+   "adult": false,
+   "lifecycle": "active",
+   "evidence": [
+    "probe/type1_catalog.json",
+    "probe/vod_second_title.json"
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "dazhong",
+   "name": "大众",
+   "form": "cms_json",
+   "endpoint": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
+   "family": "dazhong",
+   "role": "fallback",
+   "site": {
+    "key": "大众-2",
+    "name": "大众",
+    "type": 1,
+    "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "group": "综合-采集站"
+   },
+   "capabilities": [
+    "list",
+    "search",
+    "detail",
+    "play",
+    "media"
+   ],
+   "qualities": {
+    "max_verified": "720P",
+    "bitrate_kbps": 834.6
+   },
+   "speed": {
+    "startup_ms": 2773,
+    "speed_ratio": 1.83
+   },
+   "gateways": [],
+   "second_title": [
+    {
+     "label": "FAIL",
+     "tier": "",
+     "bitrate_kbps": 0,
+     "startup_ms": null,
+     "speed_ratio": 0,
+     "query": "流浪地球2",
+     "fail": "no-video"
+    },
+    {
+     "label": "FAIL",
+     "tier": "",
+     "bitrate_kbps": 0,
+     "startup_ms": null,
+     "speed_ratio": 0,
+     "query": "哪吒之魔童降世",
+     "fail": "no-video"
+    }
+   ],
+   "adult": false,
+   "lifecycle": "active",
+   "evidence": [
+    "probe/type1_catalog.json",
+    "probe/vod_second_title.json"
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "jinying",
+   "name": "金鹰",
+   "form": "cms_json",
+   "endpoint": "https://jyzyapi.com/provide/vod/?from=jinyingm3u8",
+   "family": "jinying",
+   "role": "balanced",
+   "site": {
+    "key": "cms_jinying",
+    "name": "金鹰",
+    "type": 1,
+    "api": "https://jyzyapi.com/provide/vod/?from=jinyingm3u8",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0,
+    "changeable": 1,
+    "categories": [
+     "动作片",
+     "喜剧片",
+     "爱情片",
+     "科幻片",
+     "恐怖片",
+     "剧情片",
+     "战争片",
+     "记录片",
+     "内地剧",
+     "香港剧",
+     "台湾剧",
+     "韩剧",
+     "日剧",
+     "欧美剧",
+     "大陆综艺",
+     "日韩综艺",
+     "中国动漫",
+     "日本动漫",
+     "动画片",
+     "伦理片"
+    ],
+    "group": "综合-采集站"
+   },
+   "capabilities": [
+    "list",
+    "search",
+    "detail",
+    "play",
+    "media"
+   ],
+   "qualities": {
+    "max_verified": "720P",
+    "bitrate_kbps": 373.9
+   },
+   "speed": {
+    "startup_ms": 1778,
+    "speed_ratio": 5.0
+   },
+   "gateways": [
+    "jinyingzy.com",
+    "huyaapi.com",
+    "hhzyapi.com"
+   ],
+   "second_title": [
+    {
+     "label": "RECOMMENDED",
+     "tier": "720P",
+     "bitrate_kbps": 825.5,
+     "startup_ms": 2273,
+     "speed_ratio": 1.94,
+     "query": "流浪地球2",
+     "fail": ""
+    }
+   ],
+   "adult": false,
+   "lifecycle": "active",
+   "evidence": [
+    "probe/type1_catalog.json",
+    "probe/vod_second_title.json"
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "xml_590ms_5",
+   "name": "[590ms|5] U酷影视",
+   "form": "cms_xml",
+   "endpoint": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+   "family": "type0_xml",
+   "role": "candidate",
+   "site": {
+    "key": "U酷影视",
+    "name": "[590ms|5] U酷影视",
+    "type": 0,
+    "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "group": "综合-采集站"
+   },
+   "capabilities": [
+    "list",
+    "play"
+   ],
+   "qualities": {
+    "max_verified": null,
+    "bitrate_kbps": null,
+    "note": "XML 列表/播放地址已找到，媒体画质未测"
+   },
+   "speed": {
+    "startup_ms": null,
+    "speed_ratio": null
+   },
+   "gateways": [],
+   "adult": false,
+   "lifecycle": "canary",
+   "evidence": [
+    "probe/type0_probe.json"
+   ]
+  }
+ ],
+ "excluded": {
+  "type0_duplicates": [
+   "59-闪电",
+   "[322ms|我的] OK资源",
+   "[322ms|我的] 牛牛资源",
+   "[322ms|我的] 豆瓣采集",
+   "[322ms|我的] 闪电资源",
+   "[322ms|我的] 鸭鸭资源2",
+   "[590ms|5] iKun资源",
+   "[590ms|5] 暴风影视",
+   "[590ms|5] 非凡影视",
+   "爱奇艺",
+   "牛牛",
+   "茅台｜采集",
+   "非凡",
+   "💖分享非凡",
+   "💝分享百度",
+   "🥇💢魔都✨"
+  ]
+ },
+ "note": "cms-recommended = core；cms-fast = balanced+fallback（低码率/内容覆盖有限）；cms-full = 全部已验证 CMS；type0 XML 仅 U酷 进入 canary，画质未测。"
+}

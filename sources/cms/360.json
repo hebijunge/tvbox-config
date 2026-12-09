@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "id": "360",
+ "name": "360资源",
+ "form": "cms_json",
+ "endpoint": "https://360zy.com/api.php/provide/vod/at/json",
+ "family": "360",
+ "role": "core",
+ "site": {
+  "key": "zy360",
+  "name": "360资源",
+  "type": 1,
+  "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "categories": [
+   "短剧",
+   "国产剧",
+   "动作片",
+   "喜剧片",
+   "科幻片",
+   "爱情片",
+   "纪录片",
+   "动画片",
+   "欧美剧",
+   "香港剧"
+  ],
+  "group": "综合-采集站"
+ },
+ "capabilities": [
+  "list",
+  "search",
+  "detail",
+  "play",
+  "media"
+ ],
+ "qualities": {
+  "max_verified": "720P",
+  "bitrate_kbps": 703.1
+ },
+ "speed": {
+  "startup_ms": 2644,
+  "speed_ratio": 3.34
+ },
+ "gateways": [
+  "360zy.tv",
+  "360zyzz.com",
+  "卫视采集"
+ ],
+ "second_title": [],
+ "adult": false,
+ "lifecycle": "active",
+ "evidence": [
+  "probe/type1_catalog.json",
+  "probe/vod_second_title.json"
+ ]
+}

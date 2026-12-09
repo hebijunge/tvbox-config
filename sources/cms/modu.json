@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "id": "modu",
+ "name": "34-魔都",
+ "form": "cms_json",
+ "endpoint": "https://caiji.moduapi.cc/api.php/provide/vod/",
+ "family": "modu",
+ "role": "fallback",
+ "site": {
+  "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+  "key": "0be92695deec6ee83ef66a6fca1e88e4",
+  "name": "34-魔都",
+  "type": 1,
+  "group": "综合-采集站",
+  "searchable": 1
+ },
+ "capabilities": [
+  "list",
+  "search",
+  "detail",
+  "play",
+  "media"
+ ],
+ "qualities": {
+  "max_verified": "1080P",
+  "bitrate_kbps": 1550.0
+ },
+ "speed": {
+  "startup_ms": 2800,
+  "speed_ratio": 1.93
+ },
+ "gateways": [],
+ "second_title": [
+  {
+   "label": "FAIL",
+   "tier": "",
+   "bitrate_kbps": 0,
+   "startup_ms": null,
+   "speed_ratio": 0,
+   "query": "",
+   "fail": "api-0"
+  },
+  {
+   "label": "FAIL",
+   "tier": "",
+   "bitrate_kbps": 0,
+   "startup_ms": null,
+   "speed_ratio": 0,
+   "query": "",
+   "fail": "api-0"
+  }
+ ],
+ "adult": false,
+ "lifecycle": "active",
+ "evidence": [
+  "probe/type1_catalog.json",
+  "probe/vod_second_title.json"
+ ]
+}

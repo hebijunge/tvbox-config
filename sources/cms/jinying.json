@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "id": "jinying",
+ "name": "金鹰",
+ "form": "cms_json",
+ "endpoint": "https://jyzyapi.com/provide/vod/?from=jinyingm3u8",
+ "family": "jinying",
+ "role": "balanced",
+ "site": {
+  "key": "cms_jinying",
+  "name": "金鹰",
+  "type": 1,
+  "api": "https://jyzyapi.com/provide/vod/?from=jinyingm3u8",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 0,
+  "changeable": 1,
+  "categories": [
+   "动作片",
+   "喜剧片",
+   "爱情片",
+   "科幻片",
+   "恐怖片",
+   "剧情片",
+   "战争片",
+   "记录片",
+   "内地剧",
+   "香港剧",
+   "台湾剧",
+   "韩剧",
+   "日剧",
+   "欧美剧",
+   "大陆综艺",
+   "日韩综艺",
+   "中国动漫",
+   "日本动漫",
+   "动画片",
+   "伦理片"
+  ],
+  "group": "综合-采集站"
+ },
+ "capabilities": [
+  "list",
+  "search",
+  "detail",
+  "play",
+  "media"
+ ],
+ "qualities": {
+  "max_verified": "720P",
+  "bitrate_kbps": 373.9
+ },
+ "speed": {
+  "startup_ms": 1778,
+  "speed_ratio": 5.0
+ },
+ "gateways": [
+  "jinyingzy.com",
+  "huyaapi.com",
+  "hhzyapi.com"
+ ],
+ "second_title": [
+  {
+   "label": "RECOMMENDED",
+   "tier": "720P",
+   "bitrate_kbps": 825.5,
+   "startup_ms": 2273,
+   "speed_ratio": 1.94,
+   "query": "流浪地球2",
+   "fail": ""
+  }
+ ],
+ "adult": false,
+ "lifecycle": "active",
+ "evidence": [
+  "probe/type1_catalog.json",
+  "probe/vod_second_title.json"
+ ]
+}
