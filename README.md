@@ -30,6 +30,8 @@ https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/mai
 
 猫影视 CatVod 画质池：`dist/ecosystems/catvod/catvod-720p.json`（4 站）、`dist/ecosystems/catvod/catvod-sd.json`（49 站）。
 
+4K 池暂缺：本轮 25 个 4K 命名源 + 6 个 CMS 用《流浪地球2》复测，未出现 2160p（最高 1080x608），暂不建 4K 池。
+
 把 `tvbox` 换成 `yingcang` / `fongmi` / `ok` / `picktv` / `zyplayer` / `marcomovie` 即可得到对应客户端版本：
 
 | 客户端 | 推荐版 | 全量版 |
