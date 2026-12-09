@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视频源订阅站 · TVBox / 影视仓 / FongMi / OK / 猫影视</title>
+<meta name="description" content="按客户端软件分版的视频源订阅站：TVBox、影视仓、FongMi、OK影视、PickTV、ZyPlayer、MarcoMovie、猫影视。">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1d1b17;--muted:#6f6a60;--line:#e8e0d2;--accent:#b5472a;--accent2:#1f6f5c;--chip:#efe8da}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",sans-serif}
+a{color:var(--accent);text-decoration:none}.wrap{max-width:1080px;margin:0 auto;padding:28px 18px 90px}
+.hero{padding:26px 0 18px;border-bottom:1px solid var(--line)}
+.kicker{font-size:12px;letter-spacing:.18em;color:var(--accent2);text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:10px 0 8px;letter-spacing:-.03em}
+h1 .mark{color:var(--accent)}
+.sub{color:var(--muted);max-width:760px;margin:0}
+.routes{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.routes button,.tabs button,.copy{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer}
+.routes button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.routes .hint{font-size:12px;color:var(--muted);align-self:center}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}
+.tabs button{padding:9px 14px}.tabs button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.pane{display:none}.pane.active{display:block}
+.pane-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:12px}
+.pane-head h2{margin:0;font-size:24px}.pane-head p{margin:0;color:var(--muted);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(60,40,20,.05)}
+.card h3{margin:0 0 4px;font-size:18px}.card .tag{display:inline-block;font-size:11px;background:var(--chip);color:var(--muted);border-radius:999px;padding:2px 8px;margin-bottom:10px}
+.card p{margin:0 0 12px;color:var(--muted);font-size:13px}.card code{display:block;font-size:12px;background:#f7f2e8;border:1px dashed var(--line);padding:8px 10px;border-radius:8px;word-break:break-all;margin-bottom:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.copy{background:var(--accent);color:#fff;border-color:var(--accent);font-size:12px;padding:7px 11px}.open{font-size:12px;padding:7px 11px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink)}
+.note{margin-top:16px;background:#fff8ee;border:1px solid #efdcc4;border-radius:12px;padding:12px 14px;color:#6a5740;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px}.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}.step b{display:inline-flex;width:22px;height:22px;align-items:center;justify-content:center;border-radius:50%;background:var(--accent2);color:#fff;font-size:12px;margin-right:6px}
+footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+@media (max-width:640px){.wrap{padding:18px 14px 70px}.card{padding:15px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="kicker">VIDEO SOURCE HUB · 2026-12-09</div>
+    <h1>选好客户端，<br>一键拿<span class="mark">视频源订阅</span>。</h1>
+    <p class="sub">同一批实测源，按客户端软件分版输出：TVBox、影视仓、FongMi/蜂蜜、OK影视、PickTV、ZyPlayer、MarcoMovie，以及 spider-only 的猫影视 CatVod。</p>
+    <div class="routes" id="routes">
+      <button data-route="ghproxy" class="active">ghproxy</button>
+      <button data-route="raw">raw</button>
+      <button data-route="jsdelivr">jsDelivr</button>
+      <button data-route="pages">GitHub Pages</button>
+      <span class="hint">含本地 deps 的版本请优先 raw/jsDelivr/ghproxy；Pages 通道未携带 deps。</span>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs"></nav>
+  <main id="panes"></main>
+
+  <section class="steps">
+    <div class="step"><b>1</b><strong>选客户端</strong><br>点上方页签，选你正在用的软件。</div>
+    <div class="step"><b>2</b><strong>复制推荐版</strong><br>先试 10 站推荐版；不够再换全量版。</div>
+    <div class="step"><b>3</b><strong>导入</strong><br>TVBox 系：设置 → 点播/配置地址 → 粘贴。猫影视：只接受 spider 版。</div>
+  </section>
+
+  <section class="note">
+    <strong>口径：</strong>推荐版只放跨标题/画质验证过的源；全量版包含 C3+/D3+ 等更多源，体感可能参差。
+    type 数字在不同客户端版本含义不完全一致，导入后请先用「搜索 + 播放」验证；猫影视不吃 CMS JSON/XML 和 DRPY。
+    所有版本非成人；成人线单独维护，不进入此页。
+    Pages 通道不带 `deps/`，含 DRPY/Spider/CatVod 的版本请使用 raw / jsDelivr / ghproxy；CMS-only 版本可用 Pages。
+  </section>
+
+  <footer>视频源订阅站 · 按客户端分版 · <a href="https://github.com/hebijunge/tvbox-config" target="_blank" rel="noopener">GitHub</a> · <a href="https://hebijunge.github.io/tvbox-config/">返回主站</a><br><span id="updated"></span></footer>
+</div>
+<script>
+const CLIENTS = {
+  tvbox:{name:"TVBox",forms:"CMS JSON/XML · Spider/CSP · DRPY",desc:"通用 TVBox 单仓配置，兼容 TVBoxOSC / takagen / 于俊版等。"},
+  yingcang:{name:"影视仓",forms:"CMS · Spider · DRPY · 多仓",desc:"与 TVBox 同结构；单仓可直接用，多仓需再包 urls/store。"},
+  fongmi:{name:"FongMi / 蜂蜜",forms:"TVBox 接口 · CMS · Spider · DRPY",desc:"Java/Python 构建都可读这些源；当前无 py 专用源。"},
+  ok:{name:"OK影视",forms:"同 FongMi + 新功能",desc:"OK影视 = FongMi 蜂蜜版 + 新功能，源能力同 FongMi。"},
+  picktv:{name:"PickTV",forms:"TVBox 兼容 · CMS · Spider",desc:"type 语义按 PickTV 版本校准后使用。"},
+  zyplayer:{name:"ZyPlayer",forms:"TVBox 兼容 · CMS · Spider · DRPY",desc:"导入前核对 ZyPlayer 版本的 type 处理。"},
+  marcomovie:{name:"MarcoMovie",forms:"JSON CMS · CatVod · DRPY",desc:"TVBox 单仓结构可用；Python/CatVod 通道另测。"},
+  catvod:{name:"猫影视 CatVod",forms:"仅 Spider JAR/CSP",desc:"不吃 CMS JSON/XML、DRPY；全局版用顶层 spider，单站自带 jar 的走 per-jar 分组。",special:true}
+};
+const BASE = {
+  pages:"https://hebijunge.github.io/tvbox-config/ecosystems/",
+  raw:"https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/",
+  jsdelivr:"https://cdn.jsdelivr.net/gh/hebijunge/tvbox-config@main/dist/ecosystems/",
+  ghproxy:"https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/"
+};
+let route="ghproxy", active="tvbox";
+function url(path){return BASE[route]+path}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function files(c){
+  if(c==="catvod") return [
+    {label:"全局 C5 · 77 站",file:"catvod/catvod-global-c5.json",note:"顶层 spider + C5 csp 源"},
+    {label:"全局 C3+ · 130 站",file:"catvod/catvod-global-c3plus.json",note:"范围更大，体感参差"},
+    {label:"per-jar 分组索引",file:"catvod/index.json",note:"单站自带 jar 的分组配置"}
+  ];
+  return [
+    {label:"推荐版 · 10 站",file:c+"/video-recommended.json",note:"CMS core + DRPY D5 + Spider 720P"},
+    {label:"全量版 · 149 站",file:c+"/video-full.json",note:"CMS 7 + DRPY 12 + Spider 130"}
+  ];
+}
+function card(c){
+  const x=CLIENTS[c];
+  const items=files(c).map(f=>`<div class="card"><span class="tag">${esc(f.note)}</span><h3>${esc(f.label)}</h3><code>${esc(url(f.file))}</code><div class="row"><button class="copy" data-copy="${esc(url(f.file))}">复制链接</button><a class="open" href="${esc(url(f.file))}" target="_blank" rel="noopener">打开</a></div></div>`).join("");
+  return `<div class="pane ${c===active?"active":""}" id="pane-${c}"><div class="pane-head"><h2>${esc(x.name)}</h2><p>${esc(x.forms)}</p></div><div class="cards">${items}</div><p class="note">${esc(x.desc)}</p></div>`;
+}
+function render(){
+  document.getElementById("tabs").innerHTML=Object.keys(CLIENTS).map(c=>`<button data-c="${c}" class="${c===active?"active":""}">${esc(CLIENTS[c].name)}</button>`).join("");
+  document.getElementById("panes").innerHTML=Object.keys(CLIENTS).map(card).join("");
+  document.getElementById("updated").textContent="更新："+new Date().toLocaleDateString("zh-CN");
+  bind();
+}
+function bind(){
+  document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{active=b.dataset.c;render()});
+  document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{
+    const t=b.dataset.copy;
+    try{await navigator.clipboard.writeText(t)}catch(e){
+      const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();
+    }
+    const old=b.textContent;b.textContent="已复制";setTimeout(()=>b.textContent=old,1200);
+  });
+  document.querySelectorAll("#routes button").forEach(b=>b.onclick=()=>{
+    route=b.dataset.route;
+    document.querySelectorAll("#routes button").forEach(x=>x.classList.toggle("active",x===b));
+    render();
+  });
+}
+render();
+</script>
+</body>
+</html>

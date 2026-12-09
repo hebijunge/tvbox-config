@@ -26,6 +26,7 @@ on:
       - "packs/**"
       - "dist/**"
       - "ecosystems/**"
+      - "ecosystems.html"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -87,6 +88,7 @@ jobs:
           mkdir -p site/ecosystems
           cp -r dist/ecosystems/. site/ecosystems/
           cp ecosystems/index.html site/ecosystems/
+          [ -f ecosystems.html ] && cp ecosystems.html site/
           # 双保险：即使上游误放，adult 系产物也绝不进入 Pages
           find site -iname '*adult*' -delete -print
           echo "---- site 目录 ----"
