@@ -10,7 +10,7 @@
 
 ### TVBox / 影视仓 / FongMi / OK影视 / PickTV / ZyPlayer / MarcoMovie
 
-推荐版（5 站：CMS，均有分类 + 搜索；金鹰为低码率快速备选）：
+推荐版（4 站：CMS，均有分类 + 搜索；金鹰为低码率快速备选）：
 
 ```text
 https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-recommended.json
