@@ -24,6 +24,8 @@ on:
       - "lives/**"
       - "stores/pan_ck.json"
       - "packs/**"
+      - "dist/**"
+      - "ecosystems/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -81,6 +83,10 @@ jobs:
           fi
           [ -f packs/pack_report.json ] && cp packs/pack_report.json site/packs/ || true
           [ -f stores/pan_ck.json ] && cp stores/pan_ck.json site/stores/ || true
+          # 视频源分客户端版本 + 订阅页
+          mkdir -p site/ecosystems
+          cp -r dist/ecosystems/. site/ecosystems/
+          cp ecosystems/index.html site/ecosystems/
           # 双保险：即使上游误放，adult 系产物也绝不进入 Pages
           find site -iname '*adult*' -delete -print
           echo "---- site 目录 ----"
