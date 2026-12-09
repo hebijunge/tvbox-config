@@ -1,15 +1,15 @@
 # 每日健康日报（人读版）
 
-生成时间：2026-12-08T13:53:12
+生成时间：2026-12-09T04:49:52
 
 ## 总览
 
 | 类别 | 总量 | healthy | degraded | unknown | dead |
 |---|---|---|---|---|---|
-| 点播 | 5247 | 159 | 1469 | 3189 | 430 |
-| 直播 | 1156 | 262 | 483 | 378 | 33 |
+| 点播 | 6235 | 171 | 1497 | 4136 | 431 |
+| 直播 | 1205 | 290 | 494 | 385 | 36 |
 
-较上轮变化：新增 1046｜掉线 75｜恢复 22｜移除 1809（点播）；新增 84｜掉线 6｜恢复 1｜移除 0（直播）
+较上轮变化：新增 443｜掉线 74｜恢复 21｜移除 0（点播）；新增 49｜掉线 0｜恢复 0｜移除 0（直播）
 
 ## 点播掉线（前 10）
 
@@ -21,8 +21,8 @@
 - 饭团（degraded → dead）
 - 🐞厂长资源（degraded → dead）
 - 👼┃七新┃2K（degraded → dead）
-- 荐片|弹幕（healthy → dead）
 - 🥝农民（degraded → dead）
+- ☀猪猪🔹在线（healthy → dead）
 
 ## 点播恢复（前 10）
 
@@ -39,22 +39,13 @@
 
 ## 点播新增（前 10）
 
-- 新4K采集（unknown）
-- 🧀未来┃4K（unknown）
-- 30-无尽（healthy）
-- 最大(切)（healthy）
-- 🐉┃索尼┃高清（healthy）
-- 滴滴 | 采集（healthy）
-- [137ms|zy] 🍊滴滴（healthy）
-- ❤无尽资源（healthy）
-- 28-无尽（healthy）
-- 无水印（healthy）
-
-## 直播掉线（前 10）
-
-- 夜空1（degraded → dead）
-- 天才直播（degraded → dead）
-- 广西移动（healthy → dead）
-- 飞快线（degraded → dead）
-- 嘉禾直播（degraded → dead）
-- Gather「果」（degraded → dead）
+- 09蓝光影视（unknown）
+- 8k影视（unknown）
+- 喵派对蓝光（unknown）
+- 苗点蓝光（unknown）
+- 🌅豪华hh（healthy）
+- [137ms|zy] 🍏虎牙（healthy）
+- [137ms|zy] 🍊黑料（degraded）
+- 😰金鹰影视（healthy）
+- 33-墨斗（healthy）
+- 虎牙（degraded）
