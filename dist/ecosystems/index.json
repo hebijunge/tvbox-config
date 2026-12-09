@@ -5,7 +5,10 @@
   "tvbox": {
    "files": [
     "tvbox/video-recommended.json",
-    "tvbox/video-full.json"
+    "tvbox/video-full.json",
+    "tvbox/video-1080p.json",
+    "tvbox/video-720p.json",
+    "tvbox/video-sd.json"
    ],
    "forms": [
     "CMS JSON/XML",
@@ -15,14 +18,20 @@
    ],
    "counts": {
     "recommended": 4,
-    "full": 149
+    "full": 149,
+    "q1080": 6,
+    "q720": 7,
+    "qsd": 49
    },
    "note": "通用 TVBox 单仓配置"
   },
   "yingcang": {
    "files": [
     "yingcang/video-recommended.json",
-    "yingcang/video-full.json"
+    "yingcang/video-full.json",
+    "yingcang/video-1080p.json",
+    "yingcang/video-720p.json",
+    "yingcang/video-sd.json"
    ],
    "forms": [
     "CMS JSON/XML",
@@ -33,14 +42,20 @@
    ],
    "counts": {
     "recommended": 4,
-    "full": 149
+    "full": 149,
+    "q1080": 6,
+    "q720": 7,
+    "qsd": 49
    },
    "note": "与 TVBox 同结构；多仓需把单仓文件再包一层 urls/store"
   },
   "fongmi": {
    "files": [
     "fongmi/video-recommended.json",
-    "fongmi/video-full.json"
+    "fongmi/video-full.json",
+    "fongmi/video-1080p.json",
+    "fongmi/video-720p.json",
+    "fongmi/video-sd.json"
    ],
    "forms": [
     "TVBox interface",
@@ -51,14 +66,20 @@
    ],
    "counts": {
     "recommended": 4,
-    "full": 149
+    "full": 149,
+    "q1080": 6,
+    "q720": 7,
+    "qsd": 49
    },
    "note": "Java/Python 构建均可读取这些源；当前无 py 专用源"
   },
   "ok": {
    "files": [
     "ok/video-recommended.json",
-    "ok/video-full.json"
+    "ok/video-full.json",
+    "ok/video-1080p.json",
+    "ok/video-720p.json",
+    "ok/video-sd.json"
    ],
    "forms": [
     "TVBox interface",
@@ -69,14 +90,20 @@
    ],
    "counts": {
     "recommended": 4,
-    "full": 149
+    "full": 149,
+    "q1080": 6,
+    "q720": 7,
+    "qsd": 49
    },
    "note": "OK影视 = FongMi 蜂蜜版 + 新功能，源能力同 FongMi"
   },
   "picktv": {
    "files": [
     "picktv/video-recommended.json",
-    "picktv/video-full.json"
+    "picktv/video-full.json",
+    "picktv/video-1080p.json",
+    "picktv/video-720p.json",
+    "picktv/video-sd.json"
    ],
    "forms": [
     "TVBox interface",
@@ -87,14 +114,20 @@
    ],
    "counts": {
     "recommended": 4,
-    "full": 149
+    "full": 149,
+    "q1080": 6,
+    "q720": 7,
+    "qsd": 49
    },
    "note": "TVBox 兼容；type 语义按 PickTV 校准后使用"
   },
   "zyplayer": {
    "files": [
     "zyplayer/video-recommended.json",
-    "zyplayer/video-full.json"
+    "zyplayer/video-full.json",
+    "zyplayer/video-1080p.json",
+    "zyplayer/video-720p.json",
+    "zyplayer/video-sd.json"
    ],
    "forms": [
     "TVBox interface",
@@ -104,14 +137,20 @@
    ],
    "counts": {
     "recommended": 4,
-    "full": 149
+    "full": 149,
+    "q1080": 6,
+    "q720": 7,
+    "qsd": 49
    },
    "note": "TVBox 兼容；导入前按 ZyPlayer 版本核对 type"
   },
   "marcomovie": {
    "files": [
     "marcomovie/video-recommended.json",
-    "marcomovie/video-full.json"
+    "marcomovie/video-full.json",
+    "marcomovie/video-1080p.json",
+    "marcomovie/video-720p.json",
+    "marcomovie/video-sd.json"
    ],
    "forms": [
     "JSON CMS",
@@ -121,7 +160,10 @@
    ],
    "counts": {
     "recommended": 4,
-    "full": 149
+    "full": 149,
+    "q1080": 6,
+    "q720": 7,
+    "qsd": 49
    },
    "note": "TVBox 单仓结构可用；Python/CatVod 通道另测"
   },
@@ -133,7 +175,9 @@
     "catvod/catvod-14e0454f.json",
     "catvod/catvod-5ec1bce1.json",
     "catvod/catvod-global-c5.json",
-    "catvod/catvod-global-c3plus.json"
+    "catvod/catvod-global-c3plus.json",
+    "catvod/catvod-720p.json",
+    "catvod/catvod-sd.json"
    ],
    "forms": [
     "Spider JAR/CSP"
@@ -152,6 +196,20 @@
      "spider": "./deps/wex/newwex/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg;md5;fc8f993c9297d38139363cd0e3db9853",
      "count": 130,
      "level": "c3plus"
+    }
+   ],
+   "tiers": [
+    {
+     "file": "catvod/catvod-720p.json",
+     "spider": "./deps/wex/newwex/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg;md5;fc8f993c9297d38139363cd0e3db9853",
+     "count": 4,
+     "tier": "720p"
+    },
+    {
+     "file": "catvod/catvod-sd.json",
+     "spider": "./deps/wex/newwex/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg;md5;fc8f993c9297d38139363cd0e3db9853",
+     "count": 49,
+     "tier": "sd"
     }
    ],
    "note": "猫影视不吃 CMS JSON/XML/DRPY。全局版用 tvbox.json 顶层 spider 挂 C5/C3+；单站自带 jar 的另出 per-jar 分组"

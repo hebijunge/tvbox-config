@@ -60,7 +60,7 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
   </section>
 
   <section class="note">
-    <strong>口径：</strong>推荐版只放通过「分类 + 搜索」实测的 CMS 站；画质分级见全量（金鹰为低码率快速备选）。全量版包含 DRPY/Spider/短剧等更多源，type 语义与能力因客户端而异，体感可能参差。
+    <strong>口径：</strong>推荐版只放通过「分类 + 搜索」实测的 CMS 站；按画质分档见下方备选池（1080P/720P/SD，池内按码率+起播排序，站点名改为「档位+序号」如 1080P①）。未测画质的源只在全量版；全量版包含 DRPY/Spider/短剧等，type 语义与能力因客户端而异。
     type 数字在不同客户端版本含义不完全一致，导入后请先用「搜索 + 播放」验证；猫影视不吃 CMS JSON/XML 和 DRPY。
     所有版本非成人；成人线单独维护，不进入此页。
     Pages 通道不带 `deps/`，含 DRPY/Spider/CatVod 的版本请使用 raw / jsDelivr / ghproxy；CMS-only 版本可用 Pages。
@@ -96,11 +96,16 @@ function files(c){
   if(c==="catvod") return [
     {label:"全局 C5 · 77 站",file:"catvod/catvod-global-c5.json",note:"顶层 spider + C5 csp 源"},
     {label:"全局 C3+ · 130 站",file:"catvod/catvod-global-c3plus.json",note:"范围更大，体感参差"},
+    {label:"720P 备选池 · 4 站",file:"catvod/catvod-720p.json",note:"实测 720P；spider/CSP"},
+    {label:"SD 备选池 · 49 站",file:"catvod/catvod-sd.json",note:"实测标清；spider/CSP"},
     {label:"per-jar 分组索引",file:"catvod/index.json",note:"单站自带 jar 的分组配置"}
   ];
   return [
     {label:"推荐版 · 4 站",file:c+"/video-recommended.json",note:"CMS：巨量/西瓜/大众/金鹰（均有分类+搜索；金鹰低码率）"},
-    {label:"全量版 · 149 站",file:c+"/video-full.json",note:"CMS 7 + DRPY 12 + Spider 130（能力参差）"}
+    {label:"全量版 · 149 站",file:c+"/video-full.json",note:"CMS 7 + DRPY 12 + Spider 130（能力参差）"},
+    {label:"1080P 备选池 · 6 站",file:c+"/video-1080p.json",note:"实测 1080P；池内按码率/起播排序"},
+    {label:"720P 备选池 · 7 站",file:c+"/video-720p.json",note:"实测 720P；CMS + CSP"},
+    {label:"SD 备选池 · 49 站",file:c+"/video-sd.json",note:"实测标清；含短剧/教育"}
   ];
 }
 function card(c){

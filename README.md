@@ -22,6 +22,14 @@ https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/mai
 https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-full.json
 ```
 
+按画质备选池（按实测分辨率分档；池内站点名已改为 `1080P①` / `720P①` / `SD①`，按码率+起播排序）：
+
+- 1080P（6 站）：`dist/ecosystems/tvbox/video-1080p.json`
+- 720P（7 站）：`dist/ecosystems/tvbox/video-720p.json`
+- SD（49 站）：`dist/ecosystems/tvbox/video-sd.json`
+
+猫影视 CatVod 画质池：`dist/ecosystems/catvod/catvod-720p.json`（4 站）、`dist/ecosystems/catvod/catvod-sd.json`（49 站）。
+
 把 `tvbox` 换成 `yingcang` / `fongmi` / `ok` / `picktv` / `zyplayer` / `marcomovie` 即可得到对应客户端版本：
 
 | 客户端 | 推荐版 | 全量版 |
