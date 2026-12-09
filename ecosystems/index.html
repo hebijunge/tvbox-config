@@ -60,7 +60,7 @@ footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);color:v
   </section>
 
   <section class="note">
-    <strong>口径：</strong>推荐版只放同时通过「分类 + 搜索 + 画质」验证的 CMS 站；全量版包含 DRPY/Spider/短剧等更多源，type 语义与能力因客户端而异，体感可能参差。
+    <strong>口径：</strong>推荐版只放通过「分类 + 搜索」实测的 CMS 站；画质分级见全量（金鹰为低码率快速备选）。全量版包含 DRPY/Spider/短剧等更多源，type 语义与能力因客户端而异，体感可能参差。
     type 数字在不同客户端版本含义不完全一致，导入后请先用「搜索 + 播放」验证；猫影视不吃 CMS JSON/XML 和 DRPY。
     所有版本非成人；成人线单独维护，不进入此页。
     Pages 通道不带 `deps/`，含 DRPY/Spider/CatVod 的版本请使用 raw / jsDelivr / ghproxy；CMS-only 版本可用 Pages。
@@ -99,7 +99,7 @@ function files(c){
     {label:"per-jar 分组索引",file:"catvod/index.json",note:"单站自带 jar 的分组配置"}
   ];
   return [
-    {label:"推荐版 · 5 站",file:c+"/video-recommended.json",note:"CMS：巨量/西瓜/360/大众/金鹰（均有分类+搜索）"},
+    {label:"推荐版 · 5 站",file:c+"/video-recommended.json",note:"CMS：巨量/西瓜/360/大众/金鹰（均有分类+搜索；金鹰低码率）"},
     {label:"全量版 · 149 站",file:c+"/video-full.json",note:"CMS 7 + DRPY 12 + Spider 130（能力参差）"}
   ];
 }

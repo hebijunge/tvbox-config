@@ -10,7 +10,7 @@
 
 ### TVBox / 影视仓 / FongMi / OK影视 / PickTV / ZyPlayer / MarcoMovie
 
-推荐版（5 站：CMS，均有分类 + 搜索 + 画质验证）：
+推荐版（5 站：CMS，均有分类 + 搜索；金鹰为低码率快速备选）：
 
 ```text
 https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-recommended.json
@@ -72,7 +72,7 @@ https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/mai
 
 - **只认实测**：不是 HTTP 200 就算可用；CMS 走搜索 → 详情 → 取链 → 媒体探测；Spider/CSP 走真机五关；DRPY 走 Node 沙箱五关。
 - **画质/速度**：媒体用 ffprobe 实测分辨率/码率，首片测速度比与起播；画质随片源变化，目录标“最高实测/典型”，不外推全站。
-- **推荐版**只放同时通过「分类 + 搜索 + 画质」验证的 CMS 站；**全量版**包含 DRPY/Spider/短剧等更多源，type 语义与能力因客户端而异，体感可能参差。
+- **推荐版**只放通过「分类 + 搜索」实测的 CMS 站，画质分级见全量；**全量版**包含 DRPY/Spider/短剧等更多源，type 语义与能力因客户端而异，体感可能参差。
 - **成人线单独维护**，不进入本仓库版本；如发现源名干净但内容涉黄，直接剔除。
 - **安全**：jar/js/py 都是可执行代码，只收可信来源；公共推荐不自动加载陌生 spider 包。
 
