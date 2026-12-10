@@ -46,6 +46,19 @@ class TestExtract(unittest.TestCase):
         self.assertEqual(mp._host_of("https://A.X.Com/something"), "a.x.com")
         self.assertEqual(mp._host_of(None), "")
 
+    def test_removed_mirror_never_reenters_pool(self):
+        # 维护者 2026-12-09 请求移除：既不能进固定池，也不能被上游账本/公网发现捞回
+        removed = "ghproxy.imciel.com"
+        self.assertNotIn(removed, {mp._host_of(p) for p in mp.CANDIDATES})
+        self.assertIn(removed, mp.PREFIX_HOST_DENY)
+        text = ("https://%s/https://raw.githubusercontent.com/a/b/main/c.json "
+                "https://%s/https://github.com/a/b/releases/download/v1/f.jar" % (removed, removed))
+        self.assertEqual(dict(mp.extract_prefix_hosts(text)), {})
+        picked = mp.discover_hosts(set(), [], {},
+                                   proven=collections.Counter({removed: 99}),
+                                   web=collections.Counter({removed: 99}))
+        self.assertNotIn(removed, [mp._host_of(p) for p, _n, _o in picked])
+
 
 class TestUpstreamLedger(unittest.TestCase):
     """路 0：管线自己拉成功过的前缀，取自上流账本。"""

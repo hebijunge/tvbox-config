@@ -91,7 +91,6 @@ CANDIDATES = [
     "https://ghproxy.felicity.land/",
     "https://gh.927223.xyz/",
     "https://30006000.xyz/",
-    "https://ghproxy.imciel.com/",
     "https://wget.la/",
     "https://gh.dpik.top/",
     "https://github.tbap.top/",
@@ -158,8 +157,10 @@ PREFIX_PAT = re.compile(
     r"(?:[^\s\"'<>\\)/]{0,60}/)?(?:https?://)?"
     r"(?:raw\.githubusercontent\.com|github\.com|codeload\.github\.com)/")
 # 明显不是镜像的：被代理的源站本身与短链服务
+# ghproxy.imciel.com：维护者 2026-12-09 请求移除（免费套餐超限、已收紧限流），
+# 不进发现池，避免被上游账本/公网搜索重新捞回来。
 PREFIX_HOST_DENY = {"raw.githubusercontent.com", "bit.ly", "t.ly", "github.com",
-                    "githubusercontent.com"}
+                    "githubusercontent.com", "ghproxy.imciel.com"}
 
 
 def extract_prefix_hosts(text):
