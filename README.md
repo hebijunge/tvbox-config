@@ -24,8 +24,8 @@ https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/mai
 
 按画质备选池（按实测分辨率分档；池内站点名已改为 `1080P①` / `720P①` / `SD①`，按码率+起播排序）：
 
-- 1080P（6 站）：`dist/ecosystems/tvbox/video-1080p.json`
-- 720P（7 站）：`dist/ecosystems/tvbox/video-720p.json`
+- 1080P（4 站，2026-12-12 全量实测刷新）：`dist/ecosystems/tvbox/video-1080p.json`
+- 720P（4 站，2026-12-12 全量实测刷新）：`dist/ecosystems/tvbox/video-720p.json`
 - SD（49 站）：`dist/ecosystems/tvbox/video-sd.json`
 
 猫影视 CatVod 画质池：`dist/ecosystems/catvod/catvod-720p.json`（4 站）、`dist/ecosystems/catvod/catvod-sd.json`（49 站）。
