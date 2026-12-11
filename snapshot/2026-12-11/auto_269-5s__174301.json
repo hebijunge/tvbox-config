@@ -1,0 +1,50 @@
+{
+  "spider": "./jar/pg.jar;md5;abc123",
+  "logo": "http://img.example.com/logo.png",
+  "sites": [
+    {
+      "key": "a1",
+      "name": "A1影视",
+      "type": 3,
+      "api": "csp_AppYsV2",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": { "siteId": "1" }
+    },
+    {
+      "key": "a2",
+      "name": "A2点播",
+      "type": 1,
+      "api": "http://api.example.com/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dup",
+      "name": "撞了key的站点",
+      "type": 1,
+      "api": "http://a.example.com/api.php/provide/vod/"
+    },
+    {
+      "key": "local",
+      "name": "本地接口",
+      "type": 1,
+      "api": "http://127.0.0.1:8080/api.php/provide/vod/"
+    },
+    {
+      "key": "a3",
+      "name": "A3套娃",
+      "type": 3,
+      "api": "csp_XPathMac",
+      "jar": "./jar/xpath.jar",
+      "searchable": 1
+    }
+  ],
+  "lives": [
+    { "name": "央视一套", "url": "http://live.example.com/cctv1.m3u8", "group": "央视" }
+  ],
+  "parses": [{ "name": "解析线路1", "type": 1, "url": "https://jx.example.com/1" }],
+  "flags": ["youku", "qq"]
+}

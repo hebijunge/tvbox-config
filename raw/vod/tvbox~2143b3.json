@@ -1,94 +1,85 @@
 {
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/test/spider-20261117c.jar;md5;dacb25969d2e4fb9c8af056879b9f8d6",
+  "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/icons/kishuto-live2.gif?d=20261211",
+  "icon": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/icons/kishuto-live2.gif?d=20261211",
   "sites": [
     {
-      "key": "应用多多",
-      "name": "应用多多",
+      "key": "agg4k",
+      "name": "Kishuto 4K",
       "type": 3,
-      "api": "https://jihulab.com/duomv/apps/-/raw/main/fast.json",
+      "api": "csp_Agg4K",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1,
+      "ext": {
+        "timeout": 60
+      }
     },
     {
-      "key": "多仓",
-      "name": "多仓",
+      "key": "kishuto_py",
+      "name": "Kishuto 4K .py（Win和Android可用）",
       "type": 3,
-      "api": "https://cyuan.netlify.app/tvbox/duo.json",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/test/Kishuto.py",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1,
+      "ext": ""
     },
     {
-      "key": "挺好分享多仓",
-      "name": "挺好分享多仓",
+      "key": "xifan",
+      "name": "稀饭动漫",
       "type": 3,
-      "api": "http://ztha.top/TVBox/GYCK.json",
+      "api": "csp_XifanTemplate",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1,
+      "ext": {
+        "timeout": 10
+      }
     },
     {
-      "key": "小盒子多仓（备）",
-      "name": "小盒子多仓（备）",
+      "key": "girigiri",
+      "name": "GiriGiri爱",
       "type": 3,
-      "api": "http://xhztv.top/DC.txt",
+      "api": "csp_GiriGiriLove",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1,
+      "ext": {
+        "timeout": 10
+      }
     },
     {
-      "key": "小盒子多仓",
-      "name": "小盒子多仓",
+      "key": "aki",
+      "name": "Aki动漫",
       "type": 3,
-      "api": "http://xhztv.top/dc",
+      "api": "csp_AkiAnime",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "游魂多仓",
-      "name": "游魂多仓",
-      "type": 3,
-      "api": "https://www.iyouhun.com/tv/dc",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "游魂多仓（备）",
-      "name": "游魂多仓（备）",
-      "type": 3,
-      "api": "https://www.iyouhun.com/tv/yh",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "讴歌",
-      "name": "讴歌",
-      "type": 3,
-      "api": "http://tv.nxog.top/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "俊佬线路",
-      "name": "俊佬线路",
-      "type": 3,
-      "api": "http://home.jundie.top:81/top98.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "蜂蜜线路",
-      "name": "蜂蜜线路",
-      "type": 3,
-      "api": "https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1,
+      "ext": {
+        "timeout": 15
+      }
     }
-  ]
+  ],
+  "parses": [
+    {
+      "name": "聚合",
+      "type": 3,
+      "url": "Web"
+    }
+  ],
+  "flags": [
+    "qq",
+    "qiyi",
+    "youku",
+    "mgtv",
+    "bilibili",
+    "优酷",
+    "腾讯",
+    "爱奇艺",
+    "芒果",
+    "哔哩"
+  ],
+  "lives": []
 }
