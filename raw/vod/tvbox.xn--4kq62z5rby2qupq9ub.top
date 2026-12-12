@@ -1,5 +1,5 @@
 {
-    "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
+    "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1",
     "wallpaper": "https://www.loliapi.com/acg/",
     "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
     "sites": [
@@ -15,7 +15,7 @@
             "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
         }, {
             "key": "Doubanaaaa",
-            "name": "🐮【更新日期:20261208】🐮",
+            "name": "🐮【更新日期:20261212】🐮",
             "type": 3,
             "api": "csp_NewDouBanGuard",
             "indexs": 1,
