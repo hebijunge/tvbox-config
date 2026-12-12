@@ -1,78 +1,46 @@
 {
-  "_comment": "源注册表 —— 你只需要维护这个文件。把 api 换成你自己有权使用的资源站点接口。",
-  "version": "1.0",
-  "spider": {
-    "url": "https://YOUR-DOMAIN.com/tvbox/spider.jar",
-    "md5": ""
-  },
-  "wallpaper": "https://YOUR-DOMAIN.com/tvbox/wallpaper.jpg",
-  "logo": "https://YOUR-DOMAIN.com/tvbox/logo.png",
+  "note": "候选源池。加站直接往 sites 里加 {key,name,api}，脚本每次都会重测，死的自动被剔除。excludeKeys = 你自己网络实测连不上、要求永远不要出现的站（按 key）；adultWords = 命中名字或分类就整站剔除的词。",
+  "searchKeyword": "流浪地球",
+  "mirrorPrefix": "https://ghproxy.net/",
+  "excludeKeys": ["bfzy", "lzi", "subo", "dyttzy", "uku"],
+  "adultWords": ["无码", "有码", "麻豆", "蜜桃", "水果派", "91制片", "主播视讯", "成人", "自拍", "偷拍", "三级片", "情色", "写真", "里番", "福利视频", "国产专区", "中文字幕", "精东", "swag"],
   "sites": [
+    { "key": "ffzy",    "name": "非凡资源",     "api": "https://api.ffzyapi.com/api.php/provide/vod" },
+    { "key": "wujin",   "name": "无尽资源",     "api": "https://api.wujinapi.com/api.php/provide/vod" },
+    { "key": "bdzy",    "name": "百度云资源",   "api": "https://api.apibdzy.com/api.php/provide/vod" },
+    { "key": "guangsu", "name": "光速资源",     "api": "https://api.guangsuapi.com/api.php/provide/vod" },
+    { "key": "jyzy",    "name": "金鹰资源",     "api": "https://jyzyapi.com/api.php/provide/vod" },
+    { "key": "uku",     "name": "U酷资源",      "api": "https://api.ukuapi.com/api.php/provide/vod" },
+    { "key": "hsy",     "name": "海棠资源",     "api": "https://api.hsyzy.cn/api.php/provide/vod" },
+    { "key": "wwzy",    "name": "旺旺资源",     "api": "https://api.wwzy.tv/api.php/provide/vod" },
+    { "key": "lzi",     "name": "量子资源",     "api": "https://cj.lziapi.com/api.php/provide/vod" },
+    { "key": "dyttzy",  "name": "电影天堂资源", "api": "https://caiji.dyttzyapi.com/api.php/provide/vod" },
+    { "key": "subo",    "name": "素博资源",     "api": "https://subocaiji.com/api.php/provide/vod" },
+    { "key": "bfzy",    "name": "暴风资源",     "api": "https://bfzyapi.com/api.php/provide/vod" },
+    { "key": "tiankong","name": "天空资源",     "api": "https://api.tiankongapi.com/api.php/provide/vod" },
+    { "key": "kczy",    "name": "快车资源",     "api": "https://caiji.kczyapi.com/api.php/provide/vod" },
+    { "key": "wlzy",    "name": "卧龙资源",     "api": "https://cj.wlzy.tv/api.php/provide/vod" },
+    { "key": "yzzy",    "name": "优质资源",     "api": "https://api.yzzyapi.com/api.php/provide/vod" },
+    { "key": "1080zyk", "name": "1080资源",     "api": "https://api.1080zyk.com/api.php/provide/vod" },
+    { "key": "hongniu", "name": "红牛资源",     "api": "https://api.hongniuzy2.com/api.php/provide/vod" },
+    { "key": "mdzy",    "name": "魔都资源",     "api": "https://api.mdzyapi.com/api.php/provide/vod" },
+    { "key": "jisu",    "name": "极速资源",     "api": "https://api.jisuzyapi.com/api.php/provide/vod" },
+    { "key": "fqzy",    "name": "番茄资源",     "api": "http://api.fqzy.cc/api.php/provide/vod" },
+    { "key": "qilin",   "name": "麒麟资源",     "api": "https://www.qilinzyz.com/api.php/provide/vod" }
+  ],
+  "remoteLists": [
     {
-      "name": "我的自建媒体库",
-      "type": 1,
-      "api": "http://127.0.0.1:19999/api.php/provide/vod/",
-      "priority": 1,
-      "skipCheck": true,
-      "tags": [
-        "自建",
-        "自有版权"
-      ],
-      "enabled": true
-    },
-    {
-      "name": "示例源A（替换为你的自有源后再启用）",
-      "type": 1,
-      "api": "https://api-a.example.com/api.php/provide/vod/",
-      "priority": 1,
-      "tags": [
-        "点播"
-      ],
-      "enabled": false
-    },
-    {
-      "name": "示例源B（替换为你的自有源后再启用）",
-      "type": 1,
-      "api": "https://api-b.example.com/api.php/provide/vod/",
-      "priority": 2,
-      "tags": [
-        "点播"
-      ],
-      "enabled": false
-    },
-    {
-      "name": "示例蜘蛛源（替换为你的自有源后再启用）",
-      "type": 3,
-      "api": "csp_Example",
-      "ext": "https://api-c.example.com/",
-      "priority": 3,
-      "tags": [
-        "蜘蛛"
-      ],
-      "enabled": false
+      "name": "tvbox-desktop 官方示例清单",
+      "url": "https://raw.githubusercontent.com/hgtuj5688/tvbox-desktop/main/samples/public-sources.json"
     }
   ],
-  "lives": [
-    {
-      "name": "自建直播源",
-      "type": 0,
-      "url": "https://YOUR-DOMAIN.com/tvbox/live.m3u",
-      "playerType": 1,
-      "enabled": false
-    }
-  ],
-  "parses": [
-    {
-      "name": "自建解析",
-      "type": 1,
-      "url": "https://YOUR-DOMAIN.com/tvbox/parse?url=",
-      "flag": [
-        "qq",
-        "youku",
-        "iqiyi",
-        "mgtv"
-      ],
-      "enabled": false
-    }
+  "repoLists": [
+    { "repo": "qist/tvbox", "name": "qist 多仓合集" },
+    { "repo": "gaotianliuyun/gao", "name": "gao 配置合集" },
+    { "repo": "xiongjian83/TvBox", "name": "xiongjian83 合集" },
+    { "repo": "hd9211/Tvbox1", "name": "hd9211 合集" },
+    { "repo": "cluntop/tvbox", "name": "cluntop 合集" },
+    { "repo": "noimank/tvbox", "name": "noimank 合集" },
+    { "repo": "Dong-learn9/TVBox-zyjk", "name": "Dong-learn9 合集" }
   ]
 }

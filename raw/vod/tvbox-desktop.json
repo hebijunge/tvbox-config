@@ -1,0 +1,129 @@
+{
+  "format": "tvbox-desktop/1",
+  "name": "自动测活源（周更）",
+  "note": "2026-12-09 10:02 (CST) 自动抓取+测活生成。判定：列表返回合法 JSON 且有数据、详情能解析出播放地址；搜索只加分不淘汰。抓取源：固定池 22 个、清单 1 份、仓库 7 个，去重后 197 个候选。已按排除名单跳过 5 个：bfzy、lzi、subo、dyttzy、uku。",
+  "sites": [
+    {
+      "key": "wujin",
+      "name": "无尽资源",
+      "type": "cms",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1
+    },
+    {
+      "key": "ffzy",
+      "name": "非凡资源",
+      "type": "cms",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "searchable": 1
+    },
+    {
+      "key": "guangsu",
+      "name": "光速资源",
+      "type": "cms",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "searchable": 1
+    },
+    {
+      "key": "jyzy",
+      "name": "金鹰资源",
+      "type": "cms",
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "searchable": 1
+    },
+    {
+      "key": "bdzy",
+      "name": "百度云资源",
+      "type": "cms",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1
+    },
+    {
+      "key": "zuid",
+      "name": "最大资源",
+      "type": "cms",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "searchable": 1
+    },
+    {
+      "key": "新浪资源",
+      "name": "新浪资源",
+      "type": "cms",
+      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "searchable": 1
+    },
+    {
+      "key": "红牛资源",
+      "name": "红牛资源",
+      "type": "cms",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1
+    },
+    {
+      "key": "豪华资源",
+      "name": "豪华资源",
+      "type": "cms",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1
+    },
+    {
+      "key": "虎牙资源",
+      "name": "虎牙资源",
+      "type": "cms",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "searchable": 1
+    },
+    {
+      "key": "极速资源",
+      "name": "影视 • 极速[直连]",
+      "type": "cms",
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1
+    },
+    {
+      "key": "优质资源库",
+      "name": "优质资源库",
+      "type": "cms",
+      "api": "https://api.yzzy-api.com/inc/api_mac10.php",
+      "searchable": 1
+    }
+  ],
+  "lives": [
+    {
+      "name": "中文直播源·每日更新（m3u）",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/meirichao/tvbox-pipeline/main/live/result.m3u"
+    },
+    {
+      "name": "公开直播源·IPv4（txt）",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.txt"
+    }
+  ],
+  "tvboxDesktop": {
+    "home": {
+      "sections": [
+        {
+          "title": "推荐 · 无尽资源",
+          "site": "wujin"
+        },
+        {
+          "title": "推荐 · 非凡资源",
+          "site": "ffzy"
+        },
+        {
+          "title": "推荐 · 光速资源",
+          "site": "guangsu"
+        },
+        {
+          "title": "推荐 · 金鹰资源",
+          "site": "jyzy"
+        },
+        {
+          "title": "推荐 · 百度云资源",
+          "site": "bdzy"
+        }
+      ]
+    }
+  }
+}
