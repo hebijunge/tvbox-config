@@ -4,7 +4,8 @@
 
 - 推荐版 / 1080P / 720P：以 state/quality_pools.json 为事实源，构建前按
   state/sites_state.json 做存活校验（removed 或连续失败 >=3 的成员剔除并记录）。
-- 全量 / SD：暂按现有产物原样复制（Stage 2 再接入 probe 证据重建）。
+- 全量：以上版为基底，逐站按 probe（CSP C3+ / DRPY D3+）与 sites_state 校验，
+  死的按同形态候补换血；SD 暂按现有产物复制。
 - 产物：dist/ecosystems/<client>/*.json、index.json、versions.json、
   state/dist_build_report.json。
 """
@@ -22,6 +23,87 @@ def load(path, default=None):
         return json.load(open(path, encoding="utf-8"))
     except Exception:
         return default
+
+
+def form_of(site):
+    api = str(site.get("api") or "")
+    if site.get("type") in (0, 1):
+        return "cms"
+    if api.startswith("csp_") or site.get("jar"):
+        return "csp"
+    if "drpy" in api or str(site.get("ext", "")).endswith(".js"):
+        return "drpy"
+    return "other"
+
+
+def rebuild_full(root, tv_sites, verdicts, sites_by_key):
+    """保持现有 full 形态：逐站校验证据，死的按同形态候补换血。"""
+    full_path = os.path.join(root, "dist", "video", "video-full.json")
+    base = load(full_path)
+    if not base:
+        return None, {"error": "missing_full"}
+    csp_probe = {x.get("key"): x for x in (load(os.path.join(root, "probe", "csp_probe.json"), {}) or {}).get("sites", [])}
+    drpy_probe = {x.get("key"): x for x in (load(os.path.join(root, "probe", "drpy_probe.json"), {}) or {}).get("sites", [])}
+    kept, dropped = [], []
+    quota = {"cms": 0, "csp": 0, "drpy": 0, "other": 0}
+    for site in base.get("sites", []):
+        f = form_of(site)
+        quota[f] += 1
+        st = verdicts.get(site.get("key")) or {}
+        reason = None
+        if st.get("removed") or int(st.get("fails") or 0) >= 3:
+            reason = "verdict_dead"
+        elif f == "csp":
+            pr = csp_probe.get(site.get("key"))
+            if pr and pr.get("level") in ("C0", "C1", "C2"):
+                reason = "probe_" + str(pr.get("level"))
+        elif f == "drpy":
+            pr = drpy_probe.get(site.get("key"))
+            if pr and pr.get("level") in ("D0", "D1", "D2"):
+                reason = "probe_" + str(pr.get("level"))
+        if reason:
+            dropped.append({"key": site.get("key"), "form": f, "reason": reason})
+        else:
+            kept.append(site)
+    have = {s.get("key") for s in kept}
+    added = []
+    # 同形态候补
+    csp_cands = sorted([x for x in csp_probe.values() if x.get("level") in ("C5", "C4", "C3")],
+                       key=lambda x: ({"C5": 0, "C4": 1, "C3": 2}[x["level"]], x.get("ms") or 0))
+    drpy_cands = sorted([x for x in drpy_probe.values() if x.get("level") in ("D5", "D4", "D3")],
+                        key=lambda x: ({"D5": 0, "D4": 1, "D3": 2}[x["level"]], x.get("ms") or 0))
+    for f, cands, label in (("csp", csp_cands, "key"), ("drpy", drpy_cands, "key")):
+        need = quota[f] - sum(1 for x in kept if form_of(x) == f)
+        for c in cands:
+            if need <= 0:
+                break
+            site = sites_by_key.get(c.get("key"))
+            if not site or site.get("key") in have:
+                continue
+            st = verdicts.get(site.get("key")) or {}
+            if st.get("removed") or int(st.get("fails") or 0) >= 3:
+                continue
+            kept.append(site)
+            have.add(site.get("key"))
+            added.append({"key": site.get("key"), "form": f})
+            need -= 1
+    # CMS 候补
+    need = quota["cms"] - sum(1 for x in kept if form_of(x) == "cms")
+    for site in tv_sites:
+        if need <= 0:
+            break
+        if form_of(site) != "cms" or not site.get("searchable"):
+            continue
+        st = verdicts.get(site.get("key")) or {}
+        if st.get("removed") or int(st.get("fails") or 0) >= 3 or site.get("key") in have:
+            continue
+        kept.append(site)
+        have.add(site.get("key"))
+        added.append({"key": site.get("key"), "form": "cms"})
+        need -= 1
+    full = {"sites": kept, "lives": base.get("lives") or [], "parses": base.get("parses") or []}
+    return full, {"before": len(base.get("sites") or []), "after": len(kept),
+                  "dropped": dropped, "added": added}
 
 
 def dump(path, data):
@@ -102,7 +184,7 @@ def main():
     p720 = build_pool(pools.get("p720") or [], sites_by_key, sites_by_api,
                       verdicts, "720P", dropped, "p720", synthesized=synth)
 
-    full = load(os.path.join(root, "dist", "video", "video-full.json"))
+    full, full_report = rebuild_full(root, tv.get("sites", []), verdicts, sites_by_key)
     sd = load(os.path.join(root, "dist", "ecosystems", "tvbox", "video-sd.json"))
     if not full or not sd:
         raise SystemExit("missing dist/video/video-full.json or dist/ecosystems/tvbox/video-sd.json")
@@ -146,6 +228,7 @@ def main():
         "counts": {"recommended": len(recommended), "p1080": len(p1080), "p720": len(p720)},
         "dropped": dropped,
         "synthesized": synth,
+        "full": full_report,
     }
     rp = os.path.join(root, "state", "dist_build_report.json")
     old = load(rp) or {}

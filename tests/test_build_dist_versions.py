@@ -37,9 +37,23 @@ class BuildDistTest(unittest.TestCase):
         })
         dump(os.path.join(r, "tvbox.json"), {"sites": [
             site("a", "https://a.example/api"), site("c", "https://c.example/api"),
-            site("d", "https://d.example/api"), site("f", "https://f.example/api")]})
+            site("d", "https://d.example/api"), site("f", "https://f.example/api"),
+            site("c1", "https://c1.example/api"),
+            dict(site("g1", "csp_G1"), jar="./x.jar"), dict(site("g2", "csp_G2"), jar="./x.jar"),
+            dict(site("g3", "csp_G3"), jar="./x.jar"),
+            dict(site("d1", "./deps/drpy2.min.js"), ext="./r/d1.js"),
+            dict(site("d2", "./deps/drpy2.min.js"), ext="./r/d2.js")]})
+        dump(os.path.join(r, "probe", "csp_probe.json"), {"sites": [
+            {"key": "g1", "level": "C1"}, {"key": "g2", "level": "C?"},
+            {"key": "g3", "level": "C5", "ms": 100}]})
+        dump(os.path.join(r, "probe", "drpy_probe.json"), {"sites": [
+            {"key": "d1", "level": "D1"}, {"key": "d2", "level": "D5", "ms": 200}]})
         dump(os.path.join(r, "state", "sites_state.json"), {"c": {"removed": True, "fails": 0}})
-        dump(os.path.join(r, "dist", "video", "video-full.json"), {"sites": [{"key": "full1"}]})
+        dump(os.path.join(r, "dist", "video", "video-full.json"),
+             {"sites": [{"key": "c1", "type": 1, "api": "https://c1.example/api"},
+                        {"key": "g1", "type": 3, "api": "csp_G1", "jar": "./x.jar"},
+                        {"key": "g2", "type": 3, "api": "csp_G2", "jar": "./x.jar"},
+                        {"key": "d1", "type": 3, "api": "./deps/drpy2.min.js", "ext": "./r/d1.js"}]})
         dump(os.path.join(r, "dist", "ecosystems", "tvbox", "video-sd.json"),
              {"sites": [{"key": "sd1"}]})
         dump(os.path.join(r, "dist", "ecosystems", "index.json"),
@@ -68,7 +82,15 @@ class BuildDistTest(unittest.TestCase):
         self.assertIn({"group": "p1080", "key": "c", "reason": "verdict_dead"}, rep["dropped"])
         idx = json.load(open(os.path.join(r, "dist", "ecosystems", "index.json"), encoding="utf-8"))
         self.assertEqual(idx["clients"]["tvbox"]["counts"],
-                         {"recommended": 2, "full": 1, "q1080": 1, "q720": 2, "qsd": 1})
+                         {"recommended": 2, "full": 4, "q1080": 1, "q720": 2, "qsd": 1})
+        full = json.load(open(os.path.join(r, "dist", "ecosystems", "tvbox",
+                                           "video-full.json"), encoding="utf-8"))
+        self.assertEqual([x["key"] for x in full["sites"]], ["c1", "g2", "g3", "d2"])
+        fres = rep.get("full") or {}
+        self.assertEqual(fres["before"], 4)
+        self.assertIn({"key": "g1", "form": "csp", "reason": "probe_C1"}, fres["dropped"])
+        self.assertIn({"key": "d1", "form": "drpy", "reason": "probe_D1"}, fres["dropped"])
+        self.assertIn({"key": "g3", "form": "csp"}, fres["added"])
         # 7 客户端产物语义一致
         for name in ("video-recommended.json", "video-1080p.json", "video-720p.json",
                      "video-full.json", "video-sd.json"):
