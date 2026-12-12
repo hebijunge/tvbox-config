@@ -243,8 +243,8 @@ jobs:
         run: python scripts/pack_local.py || true
 
       - name: 生成分客户端版本（dist：推荐/画质池每日重建，state/quality_pools.json 为事实源）
-        # 离线、无网络：按 sites_state 做存活校验，剔除死源并写 state/dist_build_report.json；
-        # 全量/SD 暂按上版复制（Stage 2 再接 probe 证据重建）。
+        # 离线、无网络：推荐/画质池按 sites_state 校验；全量按 csp_probe/drpy_probe 校验并同位补血；
+        # 报告写 state/dist_build_report.json。SD 暂按上版复制。
         run: python scripts/build_dist_versions.py
 
       - name: 成人零泄漏门禁（P0-2 一票否决，exit 2 阻断提交）
