@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12 06:52:12",
+ "generated_at": "2026-12-12 15:58:02",
  "audited": 60,
- "ok": 37,
+ "ok": 32,
  "counts": {
   "recommended": 4,
   "p1080": 4,
@@ -11,11 +11,17 @@
   {
    "key": "官源蓝光",
    "name": "💥官源蓝光💥",
-   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/from/qq/?ac=list",
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/from/qq/",
    "type": 1,
    "hits": 20,
-   "detail": false,
-   "ok": false
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://www.iqiyi.com/v_1slhcllqc9w.html",
+    "ok": false,
+    "ttfb_ms": 255,
+    "error": "unsupported_ctype"
+   }
   },
   {
    "key": "huosuapi",
@@ -28,25 +34,18 @@
   {
    "key": "电影天堂-4",
    "name": "🧞无广┃[采集]",
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/?ac=list",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/",
    "type": 1,
-   "hits": 7,
-   "detail": false,
-   "ok": false
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "16952cefcaeeda11b0bae2529a576e12",
    "name": "11-暴风",
    "api": "http://by.bfzyapi.com/api.php/provide/vod/",
    "type": 1,
-   "hits": 20,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://s3.bfllvip.com/video/qingyuniandiyiji/136c9bdde962/index.m3u8",
-    "ok": false,
-    "error": "<HTTPError 404: 'Not Found'>"
-   }
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "虎牙-4",
@@ -58,18 +57,31 @@
    "ok": true,
    "quality": {
     "url": "https://1080p.huyall.com/play/6dBlmVNa/index.m3u8",
-    "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
+    "ok": true,
+    "ttfb_ms": 784,
+    "encrypted": true,
+    "duration_s": 2730.4,
+    "bitrate_kbps": 507,
+    "dl_kbps": 700
    }
   },
   {
    "key": "大众-2",
    "name": "大众",
-   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
+   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
    "type": 1,
    "hits": 5,
-   "detail": false,
-   "ok": false
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://cdn.dzzybf2.com/20260602/Jgi8E0Ra/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 4795,
+    "encrypted": true,
+    "duration_s": 2623.1,
+    "bitrate_kbps": 1598,
+    "dl_kbps": 444
+   }
   },
   {
    "key": "暴风影视",
@@ -77,37 +89,30 @@
    "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
    "type": 0,
    "ok": false,
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "heimuer",
    "name": "虎牙",
-   "api": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/",
    "type": 1,
    "hits": 8,
-   "detail": false,
-   "ok": false
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://1080p.huyall.com/play/6dBlmVNa",
+    "ok": false,
+    "ttfb_ms": 478,
+    "error": "unsupported_ctype"
+   }
   },
   {
    "key": "77791ef659e8282af587e24e7b0c18a5",
    "name": "33-墨斗",
    "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "type": 1,
-   "hits": 3,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://play.modujx16.com/20241127/yiLl9T4H/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 824,
-    "res": [
-     720,
-     1280
-    ],
-    "duration_s": 71.2,
-    "bitrate_kbps": 1766,
-    "dl_kbps": 24686
-   }
+   "ok": false,
+   "error": "URLError(ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
   },
   {
    "key": "guangsu2",
@@ -120,16 +125,30 @@
    "quality": {
     "url": "https://v.gsuus.com/play/kazVzrma",
     "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
+    "ttfb_ms": 481,
+    "error": "unsupported_ctype"
    }
   },
   {
    "key": "巨量",
    "name": "巨量",
-   "api": "https://api.juliang.live/api/provide/vod/?ac=detail",
+   "api": "https://api.juliang.live/api/provide/vod/",
    "type": 1,
-   "ok": false,
-   "error": "<HTTPError 400: 'Bad Request'>"
+   "hits": 11,
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://jimaoys88.com/public/playback/72a8dc1cd30dccf81bf2f43826cde250/smart.m3u8",
+    "ok": true,
+    "ttfb_ms": 429,
+    "res": [
+     1280,
+     2276
+    ],
+    "duration_s": 276.8,
+    "bitrate_kbps": 1518,
+    "dl_kbps": 848
+   }
   },
   {
    "key": "73b5c89acc8a7c24118857fc514e9218",
@@ -142,7 +161,8 @@
    "quality": {
     "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
     "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
+    "ttfb_ms": 629,
+    "error": "unsupported_ctype"
    }
   },
   {
@@ -156,11 +176,11 @@
    "quality": {
     "url": "https://vod.guoluche.com/20240516/zN7aNzzK/index.m3u8",
     "ok": true,
-    "ttfb_ms": 875,
+    "ttfb_ms": 1101,
     "encrypted": true,
     "duration_s": 2925.2,
     "bitrate_kbps": 550,
-    "dl_kbps": 1424
+    "dl_kbps": 542
    }
   },
   {
@@ -174,7 +194,8 @@
    "quality": {
     "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
     "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
+    "ttfb_ms": 1641,
+    "error": "unsupported_ctype"
    }
   },
   {
@@ -190,57 +211,24 @@
    "name": "新浪",
    "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/josn",
    "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://play.xluuss.com/play/9aAjlRPb",
-    "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
-   }
+   "ok": false,
+   "error": "URLError(ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
   },
   {
    "key": "ckzy",
    "name": "C K 资源",
    "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
    "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://play.xluuss.com/play/9aAjlRPb",
-    "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
-   }
-  },
-  {
-   "key": "金鹰资源",
-   "name": "金鹰资源(切)",
-   "api": "http://jinyingzy.com/provide/vod",
-   "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://hd.kuktxu.com/play/6dBlmVNa",
-    "ok": false,
-    "ttfb_ms": 1461,
-    "error": "unsupported_ctype"
-   }
+   "ok": false,
+   "error": "URLError(ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
   },
   {
    "key": "c175280641d5263f0d0d9cbfab0162c3",
    "name": "13-非凡",
    "api": "http://ffzy5.tv/api.php/provide/vod/",
    "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
-    "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
-   }
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "非凡影视-2",
@@ -261,7 +249,7 @@
    "quality": {
     "url": "https://hd.kuktxu.com/play/6dBlmVNa",
     "ok": false,
-    "ttfb_ms": 4761,
+    "ttfb_ms": 66,
     "error": "unsupported_ctype"
    }
   },
@@ -276,7 +264,7 @@
    "quality": {
     "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
     "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
+    "error": "RemoteDisconnected('Remote end closed connection without response')"
    }
   },
   {
@@ -289,16 +277,8 @@
    "ok": true,
    "quality": {
     "url": "https://v.didibo2.com/20230727/aoziCrab/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 303,
-    "encrypted": true,
-    "res": [
-     720,
-     394
-    ],
-    "duration_s": 1775.5,
-    "bitrate_kbps": 506,
-    "dl_kbps": 7107
+    "ok": false,
+    "error": "URLError(TimeoutError('_ssl.c:983: The handshake operation timed out'))"
    }
   },
   {
@@ -306,14 +286,8 @@
    "name": "2-非凡",
    "api": "http://cj.ffzyapi.com//api.php/provide/vod/",
    "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
-    "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
-   }
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "滴滴-2",
@@ -325,16 +299,9 @@
    "ok": true,
    "quality": {
     "url": "https://v.didibo2.com/20230727/aoziCrab/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 115,
-    "encrypted": true,
-    "res": [
-     720,
-     394
-    ],
-    "duration_s": 1775.5,
-    "bitrate_kbps": 506,
-    "dl_kbps": 6742
+    "ok": false,
+    "ttfb_ms": 3788,
+    "error": "TimeoutError('The read operation timed out')"
    }
   },
   {
@@ -348,7 +315,8 @@
    "quality": {
     "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
     "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
+    "ttfb_ms": 806,
+    "error": "unsupported_ctype"
    }
   },
   {
@@ -369,18 +337,21 @@
    "ok": true,
    "quality": {
     "url": "https://v.gsuus.com/play/kazVzrma/index.m3u8",
-    "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
+    "ok": true,
+    "ttfb_ms": 745,
+    "encrypted": true,
+    "duration_s": 2730.4,
+    "bitrate_kbps": 507,
+    "dl_kbps": 306
    }
   },
   {
    "key": "zy_lziapi",
    "name": "速优",
-   "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/?ac=list",
+   "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/",
    "type": 1,
-   "hits": 20,
-   "detail": false,
-   "ok": false
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "ad1116ca9a9b3057570066086c9c9698",
@@ -393,7 +364,8 @@
    "quality": {
     "url": "https://vip.ffzy-online2.com/share/116b896114ff71245852cace1f9f69c5",
     "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
+    "ttfb_ms": 1433,
+    "error": "unsupported_ctype"
    }
   },
   {
@@ -407,11 +379,11 @@
    "quality": {
     "url": "https://vod2.maowushi.com/20240516/zN7aNzzK/index.m3u8",
     "ok": true,
-    "ttfb_ms": 1055,
+    "ttfb_ms": 4221,
     "encrypted": true,
     "duration_s": 2925.2,
     "bitrate_kbps": 550,
-    "dl_kbps": 1460
+    "dl_kbps": 536
    }
   },
   {
@@ -420,7 +392,7 @@
    "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/from/xlyun/at/xml/",
    "type": 0,
    "ok": false,
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "URLError(ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
   },
   {
    "key": "site_1787074663422",
@@ -435,32 +407,44 @@
    "name": "速博资源",
    "api": "https://subocaiji.com/api.php/provide/vod",
    "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://play.xluuss.com/play/9aAjlRPb",
-    "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
-   }
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "zy360",
    "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+   "api": "https://360zy.com/api.php/provide/vod/",
    "type": 1,
    "hits": 3,
-   "detail": false,
-   "ok": false
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://vod2.maowushi.com/20240516/zN7aNzzK/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 1806,
+    "encrypted": true,
+    "duration_s": 2925.2,
+    "bitrate_kbps": 550,
+    "dl_kbps": 507
+   }
   },
   {
    "key": "360zy",
    "name": "☀三六🔹秒播",
-   "api": "https://360zy.com/api.php/provide/vod?",
+   "api": "https://360zy.com/api.php/provide/vod",
    "type": 1,
    "hits": 3,
-   "detail": false,
-   "ok": false
+   "detail": true,
+   "ok": true,
+   "quality": {
+    "url": "https://vod2.maowushi.com/20240516/zN7aNzzK/index.m3u8",
+    "ok": true,
+    "ttfb_ms": 984,
+    "encrypted": true,
+    "duration_s": 2925.2,
+    "bitrate_kbps": 550,
+    "dl_kbps": 397
+   }
   },
   {
    "key": "site_1787075480731",
@@ -475,23 +459,16 @@
    "name": "[322ms|我的] 速播资源",
    "api": "https://subocaiji.com/api.php/provide/vod/from/subyun/at/json",
    "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://play.xluuss.com/play/9aAjlRPb",
-    "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
-   }
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "csp_xml_非凡资源-2",
    "name": "[367ms|直播] 🐝非凡资源",
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/?ac=list",
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
    "type": 1,
-   "hits": 8,
-   "detail": false,
-   "ok": false
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "yzzyCMS",
@@ -504,9 +481,17 @@
    "quality": {
     "url": "https://svip.high25-playback.com/share/9f62c81d7b48e146423f79c9e151510d",
     "ok": false,
-    "ttfb_ms": 1526,
+    "ttfb_ms": 705,
     "error": "unsupported_ctype"
    }
+  },
+  {
+   "key": "极速",
+   "name": "️✈️极速采集",
+   "api": "https://jszyapi.com/api.php/provide/vod/at/json",
+   "type": 1,
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "site_1787075954622",
@@ -519,7 +504,8 @@
    "quality": {
     "url": "https://play.xluuss.com/play/9aAjlRPb",
     "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
+    "ttfb_ms": 473,
+    "error": "unsupported_ctype"
    }
   },
   {
@@ -528,25 +514,23 @@
    "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
    "type": 0,
    "ok": false,
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   "error": "URLError(ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
   },
   {
    "key": "mdzy",
    "name": "魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "type": 1,
-   "hits": 3,
-   "detail": false,
-   "ok": false
+   "ok": false,
+   "error": "URLError(ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
   },
   {
    "key": "iQIYI采集网",
    "name": "iQIYI｜采集",
-   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list",
+   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/",
    "type": 1,
-   "hits": 2,
-   "detail": false,
-   "ok": false
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "site_1788023706071",
@@ -567,7 +551,8 @@
    "quality": {
     "url": "https://play.hhuus.com/play/DbDpoXqb",
     "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
+    "ttfb_ms": 478,
+    "error": "unsupported_ctype"
    }
   },
   {
@@ -581,7 +566,7 @@
    "quality": {
     "url": "https://play.maoyanplay.top/20240422/mnLBbXOp/index.m3u8",
     "ok": false,
-    "error": "URLError(gaierror(-2, 'Name or service not known'))"
+    "error": "URLError(gaierror(11001, 'getaddrinfo failed'))"
    }
   },
   {
@@ -595,7 +580,8 @@
    "quality": {
     "url": "https://1080p.huyall.com/play/6dBlmVNa",
     "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
+    "ttfb_ms": 473,
+    "error": "unsupported_ctype"
    }
   },
   {
@@ -604,28 +590,7 @@
    "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
    "type": 0,
    "ok": false,
-   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
-  },
-  {
-   "key": "iqiyi",
-   "name": "iqiyi资源",
-   "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
-   "type": 1,
-   "hits": 2,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://play.ly166.com:65/videos/20250722/687f3d0b80eee9b955fe6960/e08efg/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 628,
-    "res": [
-     1280,
-     720
-    ],
-    "duration_s": 2745.1,
-    "bitrate_kbps": 1527,
-    "dl_kbps": 1613
-   }
+   "error": "URLError(TimeoutError('timed out'))"
   },
   {
    "key": "360資源資源",
@@ -638,11 +603,11 @@
    "quality": {
     "url": "https://vod2.maowushi.com/20240516/zN7aNzzK/index.m3u8",
     "ok": true,
-    "ttfb_ms": 686,
+    "ttfb_ms": 1000,
     "encrypted": true,
     "duration_s": 2925.2,
     "bitrate_kbps": 550,
-    "dl_kbps": 1459
+    "dl_kbps": 532
    }
   },
   {
@@ -664,8 +629,8 @@
    "name": "JKUN资源站",
    "api": "https://jkunzyapi.com/api.php/provide/vod",
    "type": 1,
-   "hits": 0,
-   "ok": false
+   "ok": false,
+   "error": "URLError(ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
   },
   {
    "key": "pocket_2ab551edbf366199",
@@ -678,11 +643,11 @@
    "quality": {
     "url": "https://hd.kuktxu.com/play/6dBlmVNa/index.m3u8",
     "ok": true,
-    "ttfb_ms": 1894,
+    "ttfb_ms": 150,
     "encrypted": true,
     "duration_s": 2730.4,
     "bitrate_kbps": 507,
-    "dl_kbps": 14841
+    "dl_kbps": 777
    }
   },
   {
@@ -696,7 +661,7 @@
    "quality": {
     "url": "https://hd.kuktxu.com/play/6dBlmVNa",
     "ok": false,
-    "ttfb_ms": 738,
+    "ttfb_ms": 67,
     "error": "unsupported_ctype"
    }
   },
@@ -711,11 +676,11 @@
    "quality": {
     "url": "https://hd.kuktxu.com/play/6dBlmVNa/index.m3u8",
     "ok": true,
-    "ttfb_ms": 849,
+    "ttfb_ms": 77,
     "encrypted": true,
     "duration_s": 2730.4,
     "bitrate_kbps": 507,
-    "dl_kbps": 14568
+    "dl_kbps": 329
    }
   },
   {
@@ -729,7 +694,7 @@
    "quality": {
     "url": "https://ukzy.ukubf4.com/share/cUrgOEtJKRvcLBDn",
     "ok": false,
-    "error": "<HTTPError 403: 'Forbidden'>"
+    "error": "<HTTPError 502: 'Bad Gateway'>"
    }
   },
   {
@@ -737,14 +702,8 @@
    "name": "光速资源站",
    "api": "https://api.guangsuapi.com/api.php/provide/vod",
    "type": 1,
-   "hits": 8,
-   "detail": true,
-   "ok": true,
-   "quality": {
-    "url": "https://v.gsuus.com/play/kazVzrma",
-    "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
-   }
+   "ok": false,
+   "error": "URLError(ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
   },
   {
    "key": "极速一伊影视",
@@ -757,7 +716,8 @@
    "quality": {
     "url": "https://vv.jisuzyv.com/play/oeErpY0a",
     "ok": false,
-    "error": "RemoteDisconnected('Remote end closed connection without response')"
+    "ttfb_ms": 732,
+    "error": "unsupported_ctype"
    }
   },
   {
@@ -765,20 +725,22 @@
    "name": "老色X资源站",
    "api": "https://apilsbzy1.com/api.php/provide/vod",
    "type": 1,
-   "hits": 5,
+   "ok": false,
+   "error": "URLError(ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
+  },
+  {
+   "key": "pocket_6124d4709cbefc30",
+   "name": "金鹰影视",
+   "api": "http://jyzyapi.com/provide/vod",
+   "type": 1,
+   "hits": 8,
    "detail": true,
    "ok": true,
    "quality": {
-    "url": "https://lsbbf11.com/20261117/5VIs7Tdd/index.m3u8",
-    "ok": true,
-    "ttfb_ms": 230,
-    "res": [
-     1920,
-     1080
-    ],
-    "duration_s": 82.8,
-    "bitrate_kbps": 1036,
-    "dl_kbps": 12603
+    "url": "https://hd.kuktxu.com/play/6dBlmVNa",
+    "ok": false,
+    "ttfb_ms": 73,
+    "error": "unsupported_ctype"
    }
   }
  ]

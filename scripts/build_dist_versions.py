@@ -64,7 +64,7 @@ def rebuild_full(root, tv_sites, verdicts, sites_by_key):
         if reason:
             dropped.append({"key": site.get("key"), "form": f, "reason": reason})
         else:
-            kept.append(site)
+            kept.append(normalize_site(site))
     have = {s.get("key") for s in kept}
     added = []
     # 同形态候补
@@ -126,6 +126,27 @@ def norm_api(a):
     return str(a or "").strip().rstrip("/")
 
 
+def normalize_site(site):
+    s = dict(site)
+    t = s.get("type")
+    if isinstance(t, bool):
+        t = 1 if t else 0
+    elif isinstance(t, str):
+        m = {"cms": 1, "json": 1, "json1": 1, "xml": 0, "spider": 3, "csp": 3, "js": 3, "drpy": 3}
+        try:
+            t = int(t)
+        except Exception:
+            t = m.get(t.strip().lower(), 1)
+    s["type"] = t
+    for k in ("searchable", "quickSearch", "filterable", "changeable"):
+        v = s.get(k)
+        if isinstance(v, bool):
+            s[k] = 1 if v else 0
+        elif isinstance(v, str) and v.strip().isdigit():
+            s[k] = int(v)
+    return s
+
+
 def build_pool(entries, sites_by_key, sites_by_api, verdicts, label, dropped, group,
                relabel=True, synthesized=None):
     out = []
@@ -146,7 +167,7 @@ def build_pool(entries, sites_by_key, sites_by_api, verdicts, label, dropped, gr
         if st.get("removed") or int(st.get("fails") or 0) >= 3:
             dropped.append({"group": group, "key": key, "reason": "verdict_dead"})
             continue
-        s = {k: v for k, v in site.items() if not str(k).startswith("_")}
+        s = normalize_site({k: v for k, v in site.items() if not str(k).startswith("_")})
         if api:
             s["api"] = api
         if entry.get("name"):
