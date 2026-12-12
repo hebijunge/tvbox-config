@@ -266,13 +266,23 @@ def probe_quality(url, segments=3):
     return out
 
 
+def clean_api(api):
+    """剥掉 ac/at/wd 等动作参数，保留 from 等线路参数。"""
+    parts = urllib.parse.urlsplit(str(api or ""))
+    qs = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query)
+          if k.lower() not in ("ac", "at", "wd", "ids", "pg")]
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, parts.path,
+                                    urllib.parse.urlencode(qs), ""))
+
+
 def probe_cms(site, kw):
-    r = {"key": site.get("key"), "name": site.get("name"), "api": site.get("api"),
+    api = clean_api(site.get("api"))
+    r = {"key": site.get("key"), "name": site.get("name"), "api": api,
          "type": site.get("type")}
-    api = str(site.get("api") or "")
     try:
         base = api if api.endswith("/") else api + "/"
-        _, _, body = http(base + "?ac=list&wd=" + urllib.parse.quote(kw), timeout=20)
+        sep = "&" if "?" in base else "?"
+        _, _, body = http(base + sep + "ac=list&wd=" + urllib.parse.quote(kw), timeout=20)
         s = json.loads(body.decode("utf-8", "replace"))
         lst = s.get("list") or []
         r["hits"] = len(lst)
@@ -280,7 +290,7 @@ def probe_cms(site, kw):
             r["ok"] = False
             return r
         vid = lst[0].get("vod_id")
-        _, _, body = http(base + "?ac=detail&ids=" + urllib.parse.quote(str(vid)), timeout=20)
+        _, _, body = http(base + sep + "ac=detail&ids=" + urllib.parse.quote(str(vid)), timeout=20)
         one = (json.loads(body.decode("utf-8", "replace")).get("list") or [{}])[0]
         pu = one.get("vod_play_url") or ""
         first = pu.split("$$$")[0].split("#")[0] if pu else ""
@@ -341,15 +351,13 @@ def pick_pools(results, old_pools, audited_at):
     p1080 = [entry(r) for r in top("1080p", 4)]
     p720 = [entry(r) for r in top("720p", 4)]
 
-    # 推荐版：搜索命中 + 可出播放链；实测有分辨率的优先，排除预告片与同流镜像
+    # 推荐版：先保留仍在实测中可用的旧成员（稳定），再按实测补位
     rec_pool = []
     seen_url = set()
     for r in results:
         if (r.get("hits") or 0) <= 0 or not r.get("ok"):
             continue
         q = r.get("quality") or {}
-        if q.get("duration_s") and q["duration_s"] < 600:
-            continue
         u = (q.get("url") or "").split("?")[0]
         if u:
             if u in seen_url:
@@ -360,15 +368,32 @@ def pick_pools(results, old_pools, audited_at):
                        key=lambda r: (0 if (r.get("quality") or {}).get("res") else 1,
                                       -(r["quality"].get("bitrate_kbps") or 0)
                                       if r.get("quality") else 0))
-    rec, seen_k = [], set()
-    for r in rec_cands:
-        if r.get("key") in seen_k:
+    by_key = {r.get("key"): r for r in results}
+    by_api = {norm_api(r.get("api")): r for r in results}
+    rec, seen_k, seen_api = [], set(), set()
+    for e in old_pools.get("recommended") or []:
+        r = by_key.get(e.get("key")) or by_api.get(norm_api(e.get("api")))
+        if r is None:
+            # 本轮未抽到该成员：原样保留，由 daily 存活校验兜底
+            rec.append(dict(e))
+            seen_k.add(e.get("key"))
+            seen_api.add(norm_api(e.get("api")))
             continue
-        seen_k.add(r.get("key"))
-        rec.append({"key": r.get("key"), "api": r.get("api"), "name": r.get("name"),
-                    "evidence": "audited " + audited_at})
+        if (r.get("hits") or 0) > 0 and r.get("ok"):
+            rec.append({"key": r.get("key"), "api": r.get("api"),
+                        "name": e.get("name") or r.get("name"),
+                        "evidence": "audited " + audited_at})
+            seen_k.add(r.get("key"))
+            seen_api.add(norm_api(r.get("api")))
+    for r in rec_cands:
         if len(rec) >= 4:
             break
+        if r.get("key") in seen_k or norm_api(r.get("api")) in seen_api:
+            continue
+        seen_k.add(r.get("key"))
+        seen_api.add(norm_api(r.get("api")))
+        rec.append({"key": r.get("key"), "api": r.get("api"), "name": r.get("name"),
+                    "evidence": "audited " + audited_at})
 
     def merge(new, old, label):
         out = list(new)

@@ -36,9 +36,14 @@ class PickPoolsTest(unittest.TestCase):
         keys720 = [x["key"] for x in pools["p720"]]
         self.assertEqual(keys720, ["b"])
         rec = [x["key"] for x in pools["recommended"]]
-        self.assertEqual(rec[0], "a")
-        self.assertIn("old", rec)
+        self.assertIn("old", rec)          # 旧成员优先保留
+        self.assertIn("a", rec)            # 实测最优补齐
         self.assertEqual(pools["audited_at"], "2026-12-12")
+
+    def test_clean_api_strips_actions(self):
+        self.assertEqual(qa.clean_api("https://x/api?ac=detail&from=ffm3u8"),
+                         "https://x/api?from=ffm3u8")
+        self.assertEqual(qa.clean_api("https://x/api/"), "https://x/api/")
 
 
 if __name__ == "__main__":
