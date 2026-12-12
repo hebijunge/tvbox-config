@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-12 13:46:27 +08:00",
+ "generated_at": "2026-12-12 14:26:03 +08:00",
  "summary": {
-  "interfaces_total": 549,
-  "interfaces_usable": 423,
-  "interfaces_full": 343,
-  "interfaces_partial": 23,
-  "interfaces_dead": 92,
-  "sites_total": 9524,
-  "sites_kept": 7900,
-  "sites_short": 302,
-  "sites_adult": 974,
-  "sites_tested": 608,
-  "sites_tested_pass": 399,
-  "sites_removed": 494,
-  "sites_untested": 8916,
-  "sites_secondary_dedup": 1555,
-  "mirrors_skipped": 56,
+  "interfaces_total": 493,
+  "interfaces_usable": 384,
+  "interfaces_full": 310,
+  "interfaces_partial": 16,
+  "interfaces_dead": 75,
+  "sites_total": 9010,
+  "sites_kept": 7401,
+  "sites_short": 301,
+  "sites_adult": 973,
+  "sites_tested": 502,
+  "sites_tested_pass": 389,
+  "sites_removed": 480,
+  "sites_untested": 8508,
+  "sites_secondary_dedup": 1455,
+  "mirrors_skipped": 57,
   "adult_gate_sweep": {
    "note": "P0-2 红线对齐（2026-09-26）：写主产物前按门禁口径终扫，站点/直播命中重定向 adult.json，解析/顶层字符串命中剔除；词表事实源=state/vocab/categories.json（单一维护）",
-   "sites_redirected": 111,
-   "lives_redirected": 62,
+   "sites_redirected": 109,
+   "lives_redirected": 63,
    "parses_dropped": 1
   },
-  "lives": 680,
-  "parses": 196,
-  "deps_total": 5904,
-  "deps_collected": 2598,
-  "deps_rewritten": 3103,
-  "deps_localized_candidates": 650,
-  "deps_localized_ok": 59,
-  "deps_localized_rewritten": 99,
-  "deps_localized_kept": 1466,
-  "deps_api_endpoints_untouched": 1428
+  "lives": 665,
+  "parses": 164,
+  "deps_total": 5718,
+  "deps_collected": 2527,
+  "deps_rewritten": 2984,
+  "deps_localized_candidates": 584,
+  "deps_localized_ok": 60,
+  "deps_localized_rewritten": 101,
+  "deps_localized_kept": 1141,
+  "deps_api_endpoints_untouched": 1421
  },
  "upstreams_health": {
   "note": "checks.json 的摘要镜像；disabled=连续不达标自动停用，blacklisted=手动黑名单",
@@ -40,14 +40,14 @@
    "min_bytes_tvbox": 512,
    "min_bytes_m3u": 1024
   },
-  "total": 472,
-  "ok": 400,
+  "total": 416,
+  "ok": 355,
   "degraded": 1,
-  "dead": 12,
+  "dead": 1,
   "disabled": 24,
   "blacklisted": 18,
   "disabled_now": [],
-  "snapshot_files": 470,
+  "snapshot_files": 414,
   "snapshot_pruned": []
  },
  "spider": {
@@ -58,62 +58,58 @@
  "site_verdicts": {
   "note": "O3 站点验活历史记忆；连续 3 轮失败剔除，通过自动复位回捞",
   "tracked": 3490,
-  "removed": 956
+  "removed": 955
  },
  "site_speed": {
   "note": "check_ms = 取到有效配置内容的完整耗时（DNS+建连+正文读取），已并入 sites_probe.json 供 rank_sites 排序；adult.json 同源块内也按此升序",
-  "measured": 399,
-  "p50_ms": 491,
+  "measured": 389,
+  "p50_ms": 495,
   "probe_file": "probe/sites_probe.json"
  },
  "runtime": {
   "gh_mirrors": [
-   "https://v6.gh-proxy.org/",
-   "https://github.boringhex.top/",
-   "https://gh.dpik.top/",
-   "https://github.mayx.eu.org/",
-   "https://github.tbap.top/",
-   "https://fastgit.cc/",
    "https://gh.sixyin.com/",
-   "https://gh-proxy.com/",
-   "https://githubproxy.cc/",
-   "https://ghproxy.felicity.land/",
    "https://git.820828.xyz/",
+   "https://github.tbap.top/",
+   "https://github.boringhex.top/",
+   "https://ghproxy.felicity.land/",
+   "https://gh-proxy.com/",
+   "https://gh.dpik.top/",
+   "https://v6.gh-proxy.org/",
+   "https://githubproxy.cc/",
+   "https://ghproxy.stevenzxs.cn/",
+   "https://github.mayx.eu.org/",
+   "https://fastgit.cc/",
    "https://gh.acmsz.top/",
-   "https://ghproxy.stevenzxs.cn/"
+   "https://proxy.vvvv.ee/",
+   "https://github.cnxiaobai.com/"
   ],
   "probe_interval_days": 7,
   "site_fail_limit": 3,
   "category_overrides": 1,
   "secondary_dedup_dropped": [
    {
-    "dropped_key": "apilsbzy1",
-    "kept_key": "agg_6",
-    "dropped_origin": "auto/303-14s",
-    "kept_origin": "auto/264-77s"
-   },
-   {
     "dropped_key": "lsb",
     "kept_key": "agg_6",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/264-77s"
+    "kept_origin": "auto/233-77s"
    },
    {
     "dropped_key": "lsb资源",
     "kept_key": "agg_6",
     "dropped_origin": "auto/7-698s",
-    "kept_origin": "auto/264-77s"
+    "kept_origin": "auto/233-77s"
    },
    {
     "dropped_key": "pocket_c732045a4d3583f3",
     "kept_key": "csp_xml_ikun",
-    "dropped_origin": "auto/279-32s",
+    "dropped_origin": "auto/243-32s",
     "kept_origin": "feishu-sync"
    },
    {
     "dropped_key": "s_967aedbab0",
     "kept_key": "csp_xml_ikun",
-    "dropped_origin": "auto/79-114s",
+    "dropped_origin": "auto/76-114s",
     "kept_origin": "feishu-sync"
    },
    {
@@ -126,7 +122,7 @@
     "dropped_key": "didizy.com",
     "kept_key": "didi",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/83-109s"
+    "kept_origin": "auto/79-109s"
    },
    {
     "dropped_key": "心魔📚在线_csp_xml_光速",
@@ -137,61 +133,55 @@
    {
     "dropped_key": "duanju_ikun",
     "kept_key": "agg_28",
-    "dropped_origin": "auto/282-28s",
-    "kept_origin": "auto/272-53s"
+    "dropped_origin": "auto/244-28s",
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "ikun",
     "kept_key": "agg_28",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/272-53s"
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "ikunzy",
     "kept_key": "agg_28",
     "dropped_origin": "auto/8-551s",
-    "kept_origin": "auto/272-53s"
-   },
-   {
-    "dropped_key": "ikunzyapi",
-    "kept_key": "agg_28",
-    "dropped_origin": "auto/280-32s",
-    "kept_origin": "auto/272-53s"
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "pocket_10ee9009c31aca81",
     "kept_key": "agg_28",
-    "dropped_origin": "auto/279-32s",
-    "kept_origin": "auto/272-53s"
+    "dropped_origin": "auto/243-32s",
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "s_455f477a4e",
     "kept_key": "agg_28",
-    "dropped_origin": "auto/79-114s",
-    "kept_origin": "auto/272-53s"
+    "dropped_origin": "auto/76-114s",
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "seed_ikun",
     "kept_key": "agg_28",
     "dropped_origin": "auto/28-219s",
-    "kept_origin": "auto/272-53s"
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "视频采集3",
     "kept_key": "agg_28",
-    "dropped_origin": "auto/18-341s",
-    "kept_origin": "auto/272-53s"
+    "dropped_origin": "auto/31-201s",
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "IKUN资源",
     "kept_key": "IK",
-    "dropped_origin": "auto/32-201s",
+    "dropped_origin": "auto/31-201s",
     "kept_origin": "feishu-sync"
    },
    {
     "dropped_key": "pocket_3c1204193dd947c7",
     "kept_key": "IK",
-    "dropped_origin": "auto/279-32s",
+    "dropped_origin": "auto/243-32s",
     "kept_origin": "feishu-sync"
    },
    {
@@ -203,44 +193,38 @@
    {
     "dropped_key": "cms_maoyan",
     "kept_key": "agg_41",
-    "dropped_origin": "auto/129-77s",
-    "kept_origin": "auto/272-53s"
+    "dropped_origin": "auto/115-77s",
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "csp_sp_龙门动漫",
     "kept_key": "agg_41",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/272-53s"
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "pocket_d6abf09efcd48c6d",
     "kept_key": "agg_41",
-    "dropped_origin": "auto/279-32s",
-    "kept_origin": "auto/272-53s"
+    "dropped_origin": "auto/243-32s",
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "www.maoyanzy.com",
     "kept_key": "agg_41",
     "dropped_origin": "juhe-tvapi",
-    "kept_origin": "auto/272-53s"
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "猫眼",
     "kept_key": "agg_41",
-    "dropped_origin": "auto/101-98s",
-    "kept_origin": "auto/272-53s"
+    "dropped_origin": "auto/95-98s",
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "jingpinx.com",
     "kept_key": "jingpinx",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/83-109s"
-   },
-   {
-    "dropped_key": "ryzyw",
-    "kept_key": "ruyi",
-    "dropped_origin": "auto/280-32s",
-    "kept_origin": "feishu-sync"
+    "kept_origin": "auto/79-109s"
    },
    {
     "dropped_key": "鲨鱼",
@@ -252,36 +236,36 @@
     "dropped_key": "dytt",
     "kept_key": "cms_dytt",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/129-77s"
+    "kept_origin": "auto/115-77s"
    },
    {
     "dropped_key": "qist_电影天堂",
     "kept_key": "cms_dytt",
-    "dropped_origin": "auto/147-60s",
-    "kept_origin": "auto/129-77s"
+    "dropped_origin": "auto/135-60s",
+    "kept_origin": "auto/115-77s"
    },
    {
     "dropped_key": "s_f93b6d4dd2",
     "kept_key": "cms_dytt",
-    "dropped_origin": "auto/79-114s",
-    "kept_origin": "auto/129-77s"
+    "dropped_origin": "auto/76-114s",
+    "kept_origin": "auto/115-77s"
    },
    {
     "dropped_key": "seed_dytt",
     "kept_key": "cms_dytt",
     "dropped_origin": "auto/28-219s",
-    "kept_origin": "auto/129-77s"
+    "kept_origin": "auto/115-77s"
    },
    {
     "dropped_key": "电影天堂",
     "kept_key": "cms_dytt",
     "dropped_origin": "qist/dianshi",
-    "kept_origin": "auto/129-77s"
+    "kept_origin": "auto/115-77s"
    },
    {
     "dropped_key": "bfzy_暴风",
     "kept_key": "bfzy",
-    "dropped_origin": "auto/66-131s",
+    "dropped_origin": "auto/64-131s",
     "kept_origin": "sv/xiaogege"
    },
    {
@@ -299,7 +283,7 @@
    {
     "dropped_key": "qist_暴風",
     "kept_key": "bfzy",
-    "dropped_origin": "auto/147-60s",
+    "dropped_origin": "auto/135-60s",
     "kept_origin": "sv/xiaogege"
    },
    {
@@ -312,43 +296,43 @@
     "dropped_key": "zuidame",
     "kept_key": "agg_10",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/272-53s"
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "丨最大点播",
     "kept_key": "agg_10",
-    "dropped_origin": "auto/70-126s",
-    "kept_origin": "auto/272-53s"
+    "dropped_origin": "auto/68-126s",
+    "kept_origin": "auto/239-53s"
    },
    {
     "dropped_key": "fbfa5eed414e1f6137f2496a68005ef5",
     "kept_key": "43HG",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/264-77s"
+    "kept_origin": "auto/233-77s"
    },
    {
     "dropped_key": "lezi2",
     "kept_key": "cms_liangzi",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/129-77s"
+    "kept_origin": "auto/115-77s"
    },
    {
     "dropped_key": "xiaoma_量子资源",
     "kept_key": "cms_liangzi",
     "dropped_origin": "auto/8-551s",
-    "kept_origin": "auto/129-77s"
+    "kept_origin": "auto/115-77s"
    },
    {
     "dropped_key": "量子❀点播",
     "kept_key": "cms_liangzi",
-    "dropped_origin": "auto/268-70s",
-    "kept_origin": "auto/129-77s"
+    "dropped_origin": "auto/236-70s",
+    "kept_origin": "auto/115-77s"
    },
    {
     "dropped_key": "量子资源_2",
     "kept_key": "cms_liangzi",
-    "dropped_origin": "auto/70-126s",
-    "kept_origin": "auto/129-77s"
+    "dropped_origin": "auto/68-126s",
+    "kept_origin": "auto/115-77s"
    },
    {
     "dropped_key": "youku",
@@ -359,32 +343,50 @@
    {
     "dropped_key": "s_5e623fde55",
     "kept_key": "qist_建安采集",
-    "dropped_origin": "auto/79-114s",
-    "kept_origin": "auto/147-60s"
+    "dropped_origin": "auto/76-114s",
+    "kept_origin": "auto/135-60s"
    },
    {
     "dropped_key": "听风资源",
     "kept_key": "qist_建安采集",
     "dropped_origin": "auto/7-698s",
-    "kept_origin": "auto/147-60s"
+    "kept_origin": "auto/135-60s"
    },
    {
     "dropped_key": "建安资源",
     "kept_key": "qist_建安采集",
-    "dropped_origin": "auto/71-126s",
-    "kept_origin": "auto/147-60s"
+    "dropped_origin": "auto/69-126s",
+    "kept_origin": "auto/135-60s"
    },
    {
     "dropped_key": "建安采集",
     "kept_key": "qist_建安采集",
     "dropped_origin": "feishu-sync",
-    "kept_origin": "auto/147-60s"
+    "kept_origin": "auto/135-60s"
    },
    {
     "dropped_key": "🚀小马_建安采集",
     "kept_key": "qist_建安采集",
     "dropped_origin": "juhe-tvapi",
-    "kept_origin": "auto/147-60s"
+    "kept_origin": "auto/135-60s"
+   },
+   {
+    "dropped_key": "duanju_ffzy",
+    "kept_key": "7b1d09368af7a13806e1a8e1e43850e5",
+    "dropped_origin": "auto/244-28s",
+    "kept_origin": "auto/235-72s"
+   },
+   {
+    "dropped_key": "feifancj2",
+    "kept_key": "7b1d09368af7a13806e1a8e1e43850e5",
+    "dropped_origin": "feishu-sync",
+    "kept_origin": "auto/235-72s"
+   },
+   {
+    "dropped_key": "seed_ffzy",
+    "kept_key": "7b1d09368af7a13806e1a8e1e43850e5",
+    "dropped_origin": "auto/28-219s",
+    "kept_origin": "auto/235-72s"
    }
   ]
  },
@@ -404,21 +406,20 @@
    "vbskycn-iptv4",
    "hujingguang-cntv",
    "auto/16-374s",
-   "auto/17-373s",
-   "auto/18-341s",
+   "auto/17-298s",
+   "auto/18-298s",
    "auto/19-298s",
    "auto/20-298s",
-   "auto/21-298s",
-   "auto/23-255s",
+   "auto/21-255s",
+   "auto/22-255s",
+   "auto/24-249s",
+   "auto/25-249s",
    "auto/28-219s",
-   "auto/29-205s",
-   "auto/31-202s",
+   "auto/30-202s",
+   "auto/32-189s",
    "auto/33-189s",
-   "auto/34-189s",
-   "auto/35-189s",
-   "auto/36-182s",
+   "auto/36-160s",
    "auto/37-160s",
-   "auto/38-160s",
    "auto/41-154s",
    "auto/42-153s",
    "auto/43-153s",
@@ -429,297 +430,242 @@
    "auto/48-152s",
    "auto/50-151s",
    "auto/51-149s",
-   "auto/53-145s",
+   "auto/54-144s",
    "auto/55-144s",
    "auto/56-144s",
-   "auto/57-144s",
+   "auto/57-142s",
    "auto/58-142s",
-   "auto/59-142s",
-   "auto/61-140s",
-   "auto/62-140s",
-   "auto/63-137s",
-   "auto/64-135s",
-   "auto/65-135s",
-   "auto/66-131s",
-   "auto/67-130s",
-   "auto/68-129s",
-   "auto/69-129s",
-   "auto/70-126s",
-   "auto/71-126s",
-   "auto/72-123s",
-   "auto/73-122s",
-   "auto/74-121s",
-   "auto/76-115s",
-   "auto/77-115s",
-   "auto/78-115s",
-   "auto/79-114s",
-   "auto/80-114s",
-   "auto/81-111s",
-   "auto/82-111s",
-   "auto/83-109s",
-   "auto/86-108s",
-   "auto/87-106s",
-   "auto/88-106s",
-   "auto/89-106s",
-   "auto/90-106s",
-   "auto/91-106s",
-   "auto/92-104s",
-   "auto/93-104s",
-   "auto/94-104s",
-   "auto/95-104s",
-   "auto/96-103s",
-   "auto/97-103s",
-   "auto/98-101s",
-   "auto/99-100s",
-   "auto/100-100s",
-   "auto/101-98s",
-   "auto/102-98s",
-   "auto/103-98s",
-   "auto/104-98s",
-   "auto/105-98s",
-   "auto/106-97s",
-   "auto/108-95s",
-   "auto/109-95s",
-   "auto/110-95s",
-   "auto/111-93s",
-   "auto/112-91s",
-   "auto/113-88s",
-   "auto/114-88s",
-   "auto/115-86s",
-   "auto/116-86s",
-   "auto/117-86s",
-   "auto/118-85s",
-   "auto/119-84s",
-   "auto/120-82s",
-   "auto/121-79s",
-   "auto/122-79s",
-   "auto/123-79s",
-   "auto/124-79s",
-   "auto/125-78s",
-   "auto/126-77s",
-   "auto/127-77s",
-   "auto/128-77s",
-   "auto/129-77s",
-   "auto/130-76s",
-   "auto/132-75s",
-   "auto/133-74s",
-   "auto/134-73s",
-   "auto/135-70s",
-   "auto/136-69s",
-   "auto/137-69s",
-   "auto/138-67s",
-   "auto/139-66s",
-   "auto/140-64s",
-   "auto/141-63s",
-   "auto/142-62s",
-   "auto/143-62s",
-   "auto/144-62s",
-   "auto/145-61s",
-   "auto/146-61s",
-   "auto/147-60s",
-   "auto/148-59s",
-   "auto/149-59s",
-   "auto/150-58s",
-   "auto/151-58s",
-   "auto/152-57s",
-   "auto/153-57s",
-   "auto/154-56s",
-   "auto/155-54s",
-   "auto/156-54s",
-   "auto/157-53s",
-   "auto/158-53s",
-   "auto/159-53s",
-   "auto/160-53s",
-   "auto/161-52s",
-   "auto/162-52s",
-   "auto/163-51s",
-   "auto/164-50s",
-   "auto/165-50s",
-   "auto/166-50s",
-   "auto/167-50s",
-   "auto/168-50s",
-   "auto/169-50s",
-   "auto/170-50s",
-   "auto/171-50s",
-   "auto/172-49s",
-   "auto/173-49s",
-   "auto/174-49s",
-   "auto/175-49s",
-   "auto/176-48s",
-   "auto/177-48s",
-   "auto/178-48s",
-   "auto/179-48s",
-   "auto/180-48s",
-   "auto/181-47s",
-   "auto/182-47s",
-   "auto/183-46s",
-   "auto/184-46s",
-   "auto/185-46s",
-   "auto/186-45s",
-   "auto/187-45s",
-   "auto/188-41s",
-   "auto/190-41s",
-   "auto/191-40s",
-   "auto/192-39s",
-   "auto/193-38s",
-   "auto/194-37s",
-   "auto/195-37s",
-   "auto/196-36s",
-   "auto/197-36s",
-   "auto/198-36s",
-   "auto/199-36s",
-   "auto/200-36s",
-   "auto/201-36s",
-   "auto/202-36s",
-   "auto/203-36s",
-   "auto/204-34s",
-   "auto/205-34s",
-   "auto/210-32s",
-   "auto/211-32s",
-   "auto/212-32s",
-   "auto/213-31s",
-   "auto/214-30s",
-   "auto/215-29s",
-   "auto/216-28s",
-   "auto/217-27s",
-   "auto/218-26s",
-   "auto/219-24s",
-   "auto/220-24s",
-   "auto/221-24s",
-   "auto/222-23s",
-   "auto/223-21s",
-   "auto/224-21s",
-   "auto/225-20s",
-   "auto/226-20s",
-   "auto/227-19s",
-   "auto/228-19s",
-   "auto/229-19s",
-   "auto/230-18s",
-   "auto/231-18s",
-   "auto/232-18s",
-   "auto/233-18s",
-   "auto/234-18s",
-   "auto/235-18s",
-   "auto/236-18s",
-   "auto/237-18s",
-   "auto/238-17s",
-   "auto/239-16s",
-   "auto/240-16s",
-   "auto/241-16s",
-   "auto/242-15s",
-   "auto/244-15s",
-   "auto/245-15s",
-   "auto/246-15s",
-   "auto/247-13s",
-   "auto/248-13s",
-   "auto/250-12s",
-   "auto/251-12s",
-   "auto/252-12s",
-   "auto/254-11s",
-   "auto/255-11s",
-   "auto/256-294s",
-   "auto/257-216s",
-   "auto/258-118s",
-   "auto/259-117s",
-   "auto/260-94s",
-   "auto/261-85s",
-   "auto/262-81s",
-   "auto/263-79s",
-   "auto/264-77s",
-   "auto/265-77s",
-   "auto/266-75s",
-   "auto/267-72s",
-   "auto/268-70s",
-   "auto/269-68s",
-   "auto/270-65s",
-   "auto/271-64s",
-   "auto/272-53s",
-   "auto/273-49s",
-   "auto/276-45s",
-   "auto/277-36s",
-   "auto/278-35s",
-   "auto/279-32s",
-   "auto/280-32s",
-   "auto/281-29s",
-   "auto/282-28s",
-   "auto/283-26s",
-   "auto/284-25s",
-   "auto/285-25s",
-   "auto/286-24s",
-   "auto/287-24s",
-   "auto/288-24s",
-   "auto/289-23s",
-   "auto/290-23s",
-   "auto/291-22s",
-   "auto/292-21s",
-   "auto/293-20s",
-   "auto/294-20s",
-   "auto/295-19s",
-   "auto/296-19s",
-   "auto/297-16s",
-   "auto/298-15s",
-   "auto/299-15s",
-   "auto/300-14s",
-   "auto/301-14s",
-   "auto/302-14s",
-   "auto/303-14s",
-   "auto/304-14s",
-   "auto/305-12s",
-   "auto/306-12s",
-   "auto/307-12s",
-   "auto/308-12s",
-   "auto/309-12s",
-   "auto/310-11s",
-   "auto/311-11s",
-   "auto/312-10s",
-   "auto/313-9s",
-   "auto/314-8s",
-   "auto/315-7s",
-   "auto/317-6s",
-   "auto/319-6s",
-   "auto/320-6s",
-   "auto/322-5s",
-   "auto/324-5s",
-   "auto/325-5s",
-   "auto/329-4s",
-   "auto/330-4s",
-   "auto/332-3s",
-   "auto/333-3s",
-   "auto/334-3s",
-   "auto/335-3s",
-   "auto/336-3s",
-   "auto/337-3s",
-   "auto/338-3s",
-   "auto/339-3s",
-   "auto/340-3s",
-   "auto/341-3s"
+   "auto/59-140s",
+   "auto/60-140s",
+   "auto/61-137s",
+   "auto/62-135s",
+   "auto/63-135s",
+   "auto/64-131s",
+   "auto/66-129s",
+   "auto/67-127s",
+   "auto/68-126s",
+   "auto/69-126s",
+   "auto/70-123s",
+   "auto/71-121s",
+   "auto/72-117s",
+   "auto/73-115s",
+   "auto/74-115s",
+   "auto/75-115s",
+   "auto/76-114s",
+   "auto/77-114s",
+   "auto/78-111s",
+   "auto/79-109s",
+   "auto/80-108s",
+   "auto/81-108s",
+   "auto/82-106s",
+   "auto/83-106s",
+   "auto/84-106s",
+   "auto/85-106s",
+   "auto/86-106s",
+   "auto/87-104s",
+   "auto/88-104s",
+   "auto/89-103s",
+   "auto/90-103s",
+   "auto/91-103s",
+   "auto/92-101s",
+   "auto/93-100s",
+   "auto/94-100s",
+   "auto/95-98s",
+   "auto/96-98s",
+   "auto/97-98s",
+   "auto/98-97s",
+   "auto/99-97s",
+   "auto/100-95s",
+   "auto/101-95s",
+   "auto/102-95s",
+   "auto/103-91s",
+   "auto/104-88s",
+   "auto/105-86s",
+   "auto/106-86s",
+   "auto/107-86s",
+   "auto/108-85s",
+   "auto/109-79s",
+   "auto/110-79s",
+   "auto/111-79s",
+   "auto/112-79s",
+   "auto/114-77s",
+   "auto/115-77s",
+   "auto/116-77s",
+   "auto/117-77s",
+   "auto/118-77s",
+   "auto/119-77s",
+   "auto/120-77s",
+   "auto/121-76s",
+   "auto/123-74s",
+   "auto/124-73s",
+   "auto/125-72s",
+   "auto/126-69s",
+   "auto/127-69s",
+   "auto/128-66s",
+   "auto/130-63s",
+   "auto/131-62s",
+   "auto/132-62s",
+   "auto/134-61s",
+   "auto/135-60s",
+   "auto/137-59s",
+   "auto/139-58s",
+   "auto/140-57s",
+   "auto/141-57s",
+   "auto/144-54s",
+   "auto/146-53s",
+   "auto/148-52s",
+   "auto/149-52s",
+   "auto/150-51s",
+   "auto/151-50s",
+   "auto/152-50s",
+   "auto/153-50s",
+   "auto/154-50s",
+   "auto/155-50s",
+   "auto/156-50s",
+   "auto/157-50s",
+   "auto/158-50s",
+   "auto/159-49s",
+   "auto/160-49s",
+   "auto/161-49s",
+   "auto/162-49s",
+   "auto/163-48s",
+   "auto/165-48s",
+   "auto/166-48s",
+   "auto/167-48s",
+   "auto/168-47s",
+   "auto/169-47s",
+   "auto/170-46s",
+   "auto/171-46s",
+   "auto/172-46s",
+   "auto/173-45s",
+   "auto/174-41s",
+   "auto/175-41s",
+   "auto/176-41s",
+   "auto/177-40s",
+   "auto/178-39s",
+   "auto/179-37s",
+   "auto/180-37s",
+   "auto/181-36s",
+   "auto/182-36s",
+   "auto/183-36s",
+   "auto/184-36s",
+   "auto/185-36s",
+   "auto/186-36s",
+   "auto/187-36s",
+   "auto/188-33s",
+   "auto/189-32s",
+   "auto/190-32s",
+   "auto/191-32s",
+   "auto/192-31s",
+   "auto/193-29s",
+   "auto/194-28s",
+   "auto/195-26s",
+   "auto/196-24s",
+   "auto/197-24s",
+   "auto/198-24s",
+   "auto/199-23s",
+   "auto/200-21s",
+   "auto/201-20s",
+   "auto/202-20s",
+   "auto/203-19s",
+   "auto/204-19s",
+   "auto/205-18s",
+   "auto/206-18s",
+   "auto/207-18s",
+   "auto/208-18s",
+   "auto/209-18s",
+   "auto/210-18s",
+   "auto/211-18s",
+   "auto/212-18s",
+   "auto/213-17s",
+   "auto/214-16s",
+   "auto/215-15s",
+   "auto/216-15s",
+   "auto/217-15s",
+   "auto/218-15s",
+   "auto/219-13s",
+   "auto/220-12s",
+   "auto/221-12s",
+   "auto/222-12s",
+   "auto/223-12s",
+   "auto/225-11s",
+   "auto/226-294s",
+   "auto/227-289s",
+   "auto/228-216s",
+   "auto/229-118s",
+   "auto/230-85s",
+   "auto/231-84s",
+   "auto/232-79s",
+   "auto/233-77s",
+   "auto/234-77s",
+   "auto/235-72s",
+   "auto/236-70s",
+   "auto/237-68s",
+   "auto/238-65s",
+   "auto/239-53s",
+   "auto/240-49s",
+   "auto/241-48s",
+   "auto/243-32s",
+   "auto/244-28s",
+   "auto/245-24s",
+   "auto/246-24s",
+   "auto/248-23s",
+   "auto/249-22s",
+   "auto/250-20s",
+   "auto/251-20s",
+   "auto/252-19s",
+   "auto/253-15s",
+   "auto/254-15s",
+   "auto/255-14s",
+   "auto/257-14s",
+   "auto/258-12s",
+   "auto/259-12s",
+   "auto/260-12s",
+   "auto/261-12s",
+   "auto/262-11s",
+   "auto/263-10s",
+   "auto/264-9s",
+   "auto/265-7s",
+   "auto/267-6s",
+   "auto/270-5s",
+   "auto/272-5s",
+   "auto/273-4s",
+   "auto/276-4s",
+   "auto/278-3s",
+   "auto/279-3s",
+   "auto/280-3s",
+   "auto/281-3s",
+   "auto/282-3s",
+   "auto/283-3s",
+   "auto/284-3s",
+   "auto/285-3s"
   ],
   "vod_deps": {
-   "total": 29114,
-   "ok": 28759,
+   "total": 28889,
+   "ok": 28534,
    "deleted_upstream": 355
   },
   "vod_verify_active": true,
   "vod_dep_transitions": {
-   "new": 940,
+   "new": 743,
    "changed": 16,
    "changed_recovered": 0,
    "restored": 0,
-   "unchanged": 205,
+   "unchanged": 114,
    "deleted_upstream_kept": 12
   }
  },
  "adult_clean": {
   "note": "2026-09-23 adult.json 生成逻辑优化：多信号分类 + 解析池清洗 + 上游归类",
   "parses_clean_stats": {
-   "before": 1093,
-   "after": 197,
-   "dropped_invalid": 151,
+   "before": 755,
+   "after": 165,
+   "dropped_invalid": 40,
    "dropped_private": 11,
-   "dropped_duplicate": 475,
-   "dropped_unreachable": 259,
-   "probe_alive": 190,
-   "probe_dead": 259,
+   "dropped_duplicate": 361,
+   "dropped_unreachable": 178,
+   "probe_alive": 158,
+   "probe_dead": 178,
    "safety_valve_triggered": false,
    "do_probe": true
   },
@@ -733,57 +679,57 @@
    "auto/1-814s": 472,
    "auto/7-698s": 23,
    "auto/15-387s": 62,
-   "auto/32-201s": 66,
-   "auto/55-144s": 1,
-   "auto/63-137s": 4,
-   "auto/69-129s": 89,
-   "auto/73-122s": 1,
-   "auto/75-117s": 6,
-   "auto/85-108s": 3,
-   "auto/134-73s": 1,
-   "auto/188-41s": 2,
-   "auto/220-24s": 13,
-   "auto/237-18s": 5,
-   "auto/238-17s": 8,
-   "auto/254-11s": 1,
-   "auto/256-294s": 166,
-   "auto/258-118s": 1,
-   "auto/261-85s": 50,
-   "auto/272-53s": 2,
-   "auto/303-14s": 1
+   "auto/24-249s": 1,
+   "auto/31-201s": 66,
+   "auto/54-144s": 1,
+   "auto/61-137s": 4,
+   "auto/66-129s": 89,
+   "auto/72-117s": 6,
+   "auto/81-108s": 3,
+   "auto/110-79s": 1,
+   "auto/124-73s": 1,
+   "auto/174-41s": 2,
+   "auto/197-24s": 13,
+   "auto/212-18s": 5,
+   "auto/213-17s": 8,
+   "auto/225-11s": 1,
+   "auto/226-294s": 166,
+   "auto/229-118s": 1,
+   "auto/230-85s": 50,
+   "auto/239-53s": 2
   },
   "adult_breakdown_by_origin": {
    "aowu/kstore": 1,
    "auto/1-814s": 487,
-   "auto/112-91s": 1,
-   "auto/134-73s": 1,
-   "auto/148-59s": 1,
+   "auto/103-91s": 1,
+   "auto/110-79s": 1,
+   "auto/124-73s": 1,
+   "auto/136-59s": 1,
+   "auto/142-56s": 4,
    "auto/15-387s": 16,
-   "auto/154-56s": 4,
    "auto/16-374s": 2,
-   "auto/17-373s": 2,
-   "auto/188-41s": 1,
-   "auto/220-24s": 7,
-   "auto/221-24s": 1,
-   "auto/237-18s": 1,
-   "auto/238-17s": 8,
-   "auto/256-294s": 176,
-   "auto/258-118s": 1,
-   "auto/261-85s": 54,
-   "auto/267-72s": 1,
-   "auto/272-53s": 5,
-   "auto/30-203s": 1,
-   "auto/303-14s": 2,
-   "auto/312-10s": 1,
-   "auto/32-201s": 76,
-   "auto/33-189s": 1,
-   "auto/333-3s": 1,
-   "auto/36-182s": 1,
-   "auto/55-144s": 1,
-   "auto/63-137s": 21,
+   "auto/174-41s": 1,
+   "auto/197-24s": 7,
+   "auto/212-18s": 1,
+   "auto/213-17s": 8,
+   "auto/226-294s": 176,
+   "auto/227-289s": 1,
+   "auto/229-118s": 1,
+   "auto/230-85s": 54,
+   "auto/235-72s": 1,
+   "auto/239-53s": 5,
+   "auto/24-249s": 1,
+   "auto/263-10s": 1,
+   "auto/279-3s": 1,
+   "auto/29-203s": 1,
+   "auto/31-201s": 76,
+   "auto/32-189s": 1,
+   "auto/35-182s": 1,
+   "auto/54-144s": 1,
+   "auto/61-137s": 21,
    "auto/7-698s": 62,
-   "auto/74-121s": 1,
-   "auto/75-117s": 2,
+   "auto/71-121s": 1,
+   "auto/72-117s": 2,
    "cluntop/fun": 18,
    "hajimi/kstore": 1,
    "jinying/wdjyys": 1,
@@ -792,33 +738,33 @@
  },
  "lives_by_category": {
   "cctv": {
-   "channels": 135,
-   "urls": 301,
-   "input_urls": 3515,
+   "channels": 136,
+   "urls": 302,
+   "input_urls": 3516,
    "speed_tested": true,
    "slow_speed_urls": 184,
-   "fallback_urls": 100
+   "fallback_urls": 101
   },
   "weishi": {
    "channels": 114,
    "urls": 217,
-   "input_urls": 3588,
+   "input_urls": 3587,
    "speed_tested": true,
    "slow_speed_urls": 104,
    "fallback_urls": 95
   },
   "gangtai": {
-   "channels": 68,
-   "urls": 130,
+   "channels": 67,
+   "urls": 129,
    "input_urls": 967,
    "speed_tested": true,
-   "slow_speed_urls": 28,
+   "slow_speed_urls": 27,
    "fallback_urls": 101
   },
   "other": {
-   "channels": 284,
+   "channels": 286,
    "urls": 403,
-   "input_urls": 10651,
+   "input_urls": 10650,
    "speed_tested": true,
    "slow_speed_urls": 297,
    "fallback_urls": 101
@@ -827,106 +773,106 @@
  "stores": {
   "note": "按接口类型拆分多仓：cms/app 按实测延迟升序；stores/duocang.json 为多仓入口（纯 urls 格式对齐社区标准，只含 CMS/蜘蛛两条代理线路）；子仓内部依赖引用一律本仓库路径（第三方静态依赖已落库 deps/localized/）",
   "counts": {
-   "cms": 410,
-   "app": 38,
-   "pan": 273,
-   "csp": 4019
+   "cms": 322,
+   "app": 26,
+   "pan": 263,
+   "csp": 3714
   },
-  "entry_mirror": "https://v6.gh-proxy.org",
-  "speed_tested": 448,
-  "speed_ok": 352,
+  "entry_mirror": "https://gh.sixyin.com",
+  "speed_tested": 348,
+  "speed_ok": 328,
   "csp_searchable_filter": {
-   "total": 4346,
-   "kept": 4019,
-   "dropped": 327,
+   "total": 4022,
+   "kept": 3714,
+   "dropped": 308,
    "by_reason": {
-    "site.searchable=0": 314,
-    "ext文件缺失(死源)": 2,
+    "site.searchable=0": 294,
+    "ext文件缺失(死源)": 3,
     "js.searchable=0": 11
    }
   },
   "cms_speed_top10": [
    {
-    "name": "【LunaTV】金鹰点播（直连）",
-    "ms": 41
+    "name": "金鹰资源站",
+    "ms": 23
    },
    {
     "name": "光速资源站",
-    "ms": 42
+    "ms": 33
    },
    {
-    "name": "金鹰云播·jinyingm3u8",
-    "ms": 57
+    "name": "【LunaTV】金鹰点播（直连）",
+    "ms": 44
    },
    {
     "name": "红牛资源站",
-    "ms": 62
+    "ms": 48
    },
    {
-    "name": "优酷资源（直连）",
-    "ms": 70
+    "name": "155",
+    "ms": 53
    },
    {
-    "name": "天堂┃资源",
-    "ms": 71
+    "name": "155 | 采集",
+    "ms": 53
    },
    {
-    "name": "️天堂┃采集",
-    "ms": 71
+    "name": "TV-金鹰资源",
+    "ms": 88
    },
    {
-    "name": "💕jkun(直连)",
-    "ms": 71
+    "name": "金鹰云播·jinyingm3u8",
+    "ms": 93
    },
    {
-    "name": "金鹰资源",
-    "ms": 71
+    "name": "索尼┃资源",
+    "ms": 98
    },
    {
-    "name": "金鹰资源",
-    "ms": 72
+    "name": "金鹰影视",
+    "ms": 99
    }
   ],
   "app_speed_top10": [
    {
     "name": "公开直播 · 中文",
-    "ms": 30
+    "ms": 92
    },
    {
     "name": "*香奶儿",
-    "ms": 164
+    "ms": 318
    },
    {
     "name": "香奶 | 采集",
-    "ms": 164
+    "ms": 318
    },
    {
-    "name": "湿妹 | 采集",
-    "ms": 169
+    "name": "白嫖 | 采集",
+    "ms": 374
    },
    {
-    "name": "52-淘片",
-    "ms": 221
+    "name": "*白嫖",
+    "ms": 374
    },
    {
-    "name": "*美少女",
-    "ms": 222
+    "name": "💞美少女资源💞",
+    "ms": 381
    },
    {
-    "name": "50-淘片",
-    "ms": 229
+    "name": "🦄淘片┃资源",
+    "ms": 400
    },
    {
     "name": "小乐｜星源",
-    "ms": 306
+    "ms": 437
    },
    {
-    "name": "奶儿(18)",
-    "ms": 610
+    "name": "50-淘片",
+    "ms": 451
    },
    {
-    "name": "米色(18)",
-    "ms": 625
+    "name": "52-淘片",
+    "ms": 454
    }
   ],
   "pan_sites": [
@@ -1018,6 +964,11 @@
    {
     "key": "upyunsou",
     "name": "Up云搜",
+    "needs_ck": false
+   },
+   {
+    "key": "WoGG",
+    "name": "WoGG网盘",
     "needs_ck": false
    },
    {
@@ -1421,6 +1372,11 @@
     "needs_ck": false
    },
    {
+    "key": "kuaiying",
+    "name": "快映「免扫网盘」",
+    "needs_ck": false
+   },
+   {
     "key": "我的网盘",
     "name": "我的|网盘",
     "needs_ck": false
@@ -1431,8 +1387,18 @@
     "needs_ck": false
    },
    {
+    "key": "muou",
+    "name": "木偶「免扫网盘」",
+    "needs_ck": false
+   },
+   {
     "key": "Mogg",
     "name": "木偶哥哥|网盘",
+    "needs_ck": false
+   },
+   {
+    "key": "ouge",
+    "name": "欧歌「免扫网盘」",
     "needs_ck": false
    },
    {
@@ -1566,6 +1532,11 @@
     "needs_ck": false
    },
    {
+    "key": "huajuan",
+    "name": "花卷「免扫网盘」",
+    "needs_ck": false
+   },
+   {
     "key": "网盘虎斑",
     "name": "虎斑|4k网盘",
     "needs_ck": false
@@ -1573,6 +1544,16 @@
    {
     "key": "蜡笔网盘",
     "name": "蜡笔|网盘",
+    "needs_ck": false
+   },
+   {
+    "key": "mipan",
+    "name": "觅盘「免扫网盘」",
+    "needs_ck": false
+   },
+   {
+    "key": "qupan",
+    "name": "趣盘「免扫网盘」",
     "needs_ck": false
    },
    {
@@ -1668,6 +1649,16 @@
    {
     "key": "UpYun",
     "name": "🌤️Up搜┃搜索",
+    "needs_ck": false
+   },
+   {
+    "key": "我的115",
+    "name": "🌷我的┃115",
+    "needs_ck": false
+   },
+   {
+    "key": "HJZhenCai",
+    "name": "🍎花卷┃网盘不卡4K",
     "needs_ck": false
    },
    {
@@ -2151,53 +2142,8 @@
     "needs_ck": false
    },
    {
-    "key": "sx",
-    "name": "🗂️双星·夸克",
-    "needs_ck": false
-   },
-   {
-    "key": "duo",
-    "name": "🗂️多多·夸克",
-    "needs_ck": false
-   },
-   {
-    "key": "kuaiying",
-    "name": "🗂️快映·夸克",
-    "needs_ck": false
-   },
-   {
     "key": "115网盘",
     "name": "🗂️我的丨115网盘",
-    "needs_ck": false
-   },
-   {
-    "key": "muou",
-    "name": "🗂️木偶·夸克",
-    "needs_ck": false
-   },
-   {
-    "key": "ouge",
-    "name": "🗂️欧歌·夸克",
-    "needs_ck": false
-   },
-   {
-    "key": "wanyou",
-    "name": "🗂️玩偶·夸克",
-    "needs_ck": false
-   },
-   {
-    "key": "huajuan",
-    "name": "🗂️花卷·夸克",
-    "needs_ck": false
-   },
-   {
-    "key": "mipan",
-    "name": "🗂️觅盘·夸克",
-    "needs_ck": false
-   },
-   {
-    "key": "qupan",
-    "name": "🗂️趣盘·夸克",
     "needs_ck": false
    },
    {
@@ -2409,7 +2355,7 @@
      "key": "agg4k",
      "name": "Kishuto 4K",
      "missing": [
-      "deps/auto/322-5s/test/spider-20261117c.jar;md5;dacb25969d2e4fb9c8af056879b9f8d6"
+      "deps/auto/270-5s/test/spider-20261117c.jar;md5;dacb25969d2e4fb9c8af056879b9f8d6"
      ]
     },
     {
@@ -2438,7 +2384,7 @@
      "key": "影探蓝光",
      "name": "影探蓝光",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -2501,14 +2447,14 @@
      "key": "hy",
      "name": "🌼┆棠梨┆4K",
      "missing": [
-      "deps/auto/92-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
+      "deps/auto/87-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
      ]
     },
     {
      "key": "SuiYuan",
      "name": "🍂┆随缘┆4K",
      "missing": [
-      "deps/auto/92-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
+      "deps/auto/87-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
      ]
     },
     {
@@ -2522,7 +2468,7 @@
      "key": "jz",
      "name": "🍵┆煮雪┆4K",
      "missing": [
-      "deps/auto/92-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
+      "deps/auto/87-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
      ]
     },
     {
@@ -2564,35 +2510,35 @@
      "key": "7️⃣csp_七月影视",
      "name": "🎬 综合·7⃣",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "csp_101",
      "name": "🎬 综合·LOL",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "csp_子子",
      "name": "🎬 综合·子子",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "csp_歪片",
      "name": "🎬 综合·歪片",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "往往",
      "name": "🎬 综合·汪汪",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -2614,13 +2560,6 @@
      "name": "🐡河豚 • 4K🐡",
      "missing": [
       "deps/localized/cee9b95f02-666.jar;md5;c73f2894b520bb52dd3df322d4b01e4f"
-     ]
-    },
-    {
-     "key": "立播版",
-     "name": "🐰立播┃4K",
-     "missing": [
-      "deps/auto/120-82s/jar/ok.jar;md5;1bc1d832b86b666f818fda06260aebad"
      ]
     },
     {
@@ -2655,14 +2594,14 @@
      "key": "csp_slgq",
      "name": "💎 4K·石榴蓝光",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "csp_菲克",
      "name": "💎 4K·菲克蓝光",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -2781,14 +2720,14 @@
      "key": "dadun",
      "name": "😴┆打盹┆动漫",
      "missing": [
-      "deps/auto/92-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
+      "deps/auto/87-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
      ]
     },
     {
      "key": "FaDai",
      "name": "😶┆发呆┆4K",
      "missing": [
-      "deps/auto/92-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
+      "deps/auto/87-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
      ]
     },
     {
@@ -2802,35 +2741,35 @@
      "key": "1080蓝光",
      "name": "🚛1080蓝光",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "6V磁力",
      "name": "🚛6V磁┃4K",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "天天视频",
      "name": "🚛天天┃4K",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "HuangYou",
      "name": "🚶┆晃悠┆4K",
      "missing": [
-      "deps/auto/92-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
+      "deps/auto/87-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
      ]
     },
     {
      "key": "ge_Fishdrive",
      "name": "🧩我的媒体库",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_ge.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
+      "deps/auto/40-154s/pkg/jar_ge.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
      ]
     },
     {
@@ -2844,21 +2783,14 @@
      "key": "XieHui",
      "name": "🫖┆歇会┆4K",
      "missing": [
-      "deps/auto/92-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
+      "deps/auto/87-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
      ]
     },
     {
      "key": "kkk",
      "name": "KKK|动漫",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
-     ]
-    },
-    {
-     "key": "云巢",
-     "name": "☁️云巢┃4K",
-     "missing": [
-      "deps/auto/120-82s/jar/ok.jar;md5;1bc1d832b86b666f818fda06260aebad"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -2879,21 +2811,28 @@
      "key": "sikv",
      "name": "四K|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+     ]
+    },
+    {
+     "key": "tiantang",
+     "name": "天堂|软件",
+     "missing": [
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "appfox",
      "name": "快映|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "hetun",
      "name": "河豚|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -2907,21 +2846,14 @@
      "key": "pingguo",
      "name": "苹果|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "luoxue",
      "name": "落雪|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
-     ]
-    },
-    {
-     "key": "123分享",
-     "name": "🌂123┃4K",
-     "missing": [
-      "deps/auto/120-82s/jar/ok.jar;md5;1bc1d832b86b666f818fda06260aebad"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -2935,7 +2867,7 @@
      "key": "快快",
      "name": "🧿快快｜影视",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5"
+      "deps/auto/82-106s/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5"
      ]
     },
     {
@@ -3005,14 +2937,14 @@
      "key": "fanqie",
      "name": "番茄|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "maoyan",
      "name": "摩崖|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -3096,14 +3028,7 @@
      "key": "52看剧",
      "name": "52┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
-     ]
-    },
-    {
-     "key": "csp_appys_555电影",
-     "name": "555电影(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
@@ -3111,6 +3036,13 @@
      "name": "6080",
      "missing": [
       "XBPQ/6080.json"
+     ]
+    },
+    {
+     "key": "mac_dpw66",
+     "name": "66┃大片",
+     "missing": [
+      "deps/auto/115-77s/spider/baohe_jar_32ea26a5.jar;md5;32ea26a5c9a6ec0a4b38cbdb9dacf701"
      ]
     },
     {
@@ -3132,7 +3064,7 @@
      "name": "91黑料",
      "missing": [
       "XBPQ/91黑料.json",
-      "deps/auto/75-117s/jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"
+      "deps/auto/72-117s/jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"
      ]
     },
     {
@@ -3146,14 +3078,14 @@
      "key": "APP影院",
      "name": "APP┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "BD",
      "name": "BD|首页",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
@@ -3174,21 +3106,7 @@
      "key": "girigiri",
      "name": "GiriGiri爱",
      "missing": [
-      "deps/auto/322-5s/test/spider-20261117c.jar;md5;dacb25969d2e4fb9c8af056879b9f8d6"
-     ]
-    },
-    {
-     "key": "csp_appys_HG影视",
-     "name": "HG影视(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
-     ]
-    },
-    {
-     "key": "csp_Jojo",
-     "name": "JOJO┃弹幕",
-     "missing": [
-      "deps/auto/114-88s/pg/pg.jar;md5;f565a30b771f9b53e146226bd94a97c1"
+      "deps/auto/270-5s/test/spider-20261117c.jar;md5;dacb25969d2e4fb9c8af056879b9f8d6"
      ]
     },
     {
@@ -3199,24 +3117,17 @@
      ]
     },
     {
-     "key": "csp_appys_LIBVIO",
-     "name": "LIBVIO(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
-     ]
-    },
-    {
      "key": "NikeTV",
      "name": "NikeTV┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "Tvb",
      "name": "Tvb|首页",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
@@ -3287,13 +3198,6 @@
      "name": "[606ms|123] 🧿艾多┃影视",
      "missing": [
       "h/6v.json"
-     ]
-    },
-    {
-     "key": "csp_appys_vip影院",
-     "name": "vip影院(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
      ]
     },
     {
@@ -3377,7 +3281,7 @@
      "key": "csp_rbzj",
      "name": "⏱️┃热播┃之家",
      "missing": [
-      "deps/auto/62-140s/box/duo/lib/duo.jar;md5;5c5116c70e15343433c8480c3b448408"
+      "deps/auto/60-140s/box/duo/lib/duo.jar;md5;5c5116c70e15343433c8480c3b448408"
      ]
     },
     {
@@ -3475,7 +3379,7 @@
      "key": "AV01",
      "name": "✨AV01",
      "missing": [
-      "deps/auto/254-11s/Spiders-Lib/GM.jar;md5;8df3fb7b701f9fa5639444a0839c4afc"
+      "deps/auto/225-11s/Spiders-Lib/GM.jar;md5;8df3fb7b701f9fa5639444a0839c4afc"
      ]
     },
     {
@@ -3521,17 +3425,24 @@
      ]
     },
     {
+     "key": "mac_dy555",
+     "name": "三五┃电影",
+     "missing": [
+      "deps/auto/115-77s/spider/baohe_jar_32ea26a5.jar;md5;32ea26a5c9a6ec0a4b38cbdb9dacf701"
+     ]
+    },
+    {
      "key": "三四八",
      "name": "三四八",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "二三三",
      "name": "二三三",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -3567,7 +3478,7 @@
      "key": "DM84",
      "name": "动漫巴士",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
@@ -3646,28 +3557,14 @@
      "key": "Dida",
      "name": "嘀嗒影视",
      "missing": [
-      "deps/auto/186-45s/jar/custom_spider.jar;md5;092badee224ae668aa54e913dd2d1847"
-     ]
-    },
-    {
-     "key": "csp_appys_大熊影视",
-     "name": "大熊影视(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
-     ]
-    },
-    {
-     "key": "csp_appys_天空影视",
-     "name": "天空影视(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
+      "deps/auto/173-45s/jar/custom_spider.jar;md5;092badee224ae668aa54e913dd2d1847"
      ]
     },
     {
      "key": "qiletv",
      "name": "奇乐影视",
      "missing": [
-      "deps/auto/40-157s/jar/spider.jar;md5;06f0745454bc729dd74a12f72163ff71"
+      "deps/auto/39-157s/jar/spider.jar;md5;06f0745454bc729dd74a12f72163ff71"
      ]
     },
     {
@@ -3718,28 +3615,28 @@
      "key": "白嫖弹幕",
      "name": "弹幕｜白嫖",
      "missing": [
-      "deps/auto/54-145s/danmu.jar;md5;235cfc9a1a21ce386bac0861100492c9"
+      "deps/auto/53-145s/danmu.jar;md5;235cfc9a1a21ce386bac0861100492c9"
      ]
     },
     {
      "key": "酷看弹幕",
      "name": "弹幕｜酷看",
      "missing": [
-      "deps/auto/54-145s/danmu.jar;md5;235cfc9a1a21ce386bac0861100492c9"
+      "deps/auto/53-145s/danmu.jar;md5;235cfc9a1a21ce386bac0861100492c9"
      ]
     },
     {
      "key": "Yingso",
      "name": "影搜",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
      "key": "996影院",
      "name": "影视 | 996[jar]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
@@ -3768,14 +3665,7 @@
      "name": "我爱AV",
      "missing": [
       "XBPQ/我爱AV.json",
-      "deps/auto/75-117s/jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"
-     ]
-    },
-    {
-     "key": "csp_appys__手指影视",
-     "name": "手指影视(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
+      "deps/auto/72-117s/jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"
      ]
     },
     {
@@ -3821,17 +3711,10 @@
      ]
     },
     {
-     "key": "csp_appys_星空影视",
-     "name": "星空影视(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
-     ]
-    },
-    {
      "key": "未来",
      "name": "未来 • APP",
      "missing": [
-      "deps/auto/76-115s/spider/xs_jar_d58aeec6.jar;md5;d58aeec66895c8abebe6a78ec6ee8c25"
+      "deps/auto/73-115s/spider/xs_jar_d58aeec6.jar;md5;d58aeec66895c8abebe6a78ec6ee8c25"
      ]
     },
     {
@@ -3845,7 +3728,7 @@
      "key": "柒月影视",
      "name": "柒月影视",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -3859,7 +3742,7 @@
      "key": "YHDM",
      "name": "樱花动漫",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
@@ -3895,14 +3778,7 @@
      "key": "渡渡鸟",
      "name": "渡渡鸟 | 朝鲜族",
      "missing": [
-      "deps/auto/72-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
-     ]
-    },
-    {
-     "key": "csp_appys_灵狐影视",
-     "name": "灵狐影视(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
+      "deps/auto/70-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -3924,21 +3800,14 @@
      "key": "爱壹帆",
      "name": "爱壹帆",
      "missing": [
-      "deps/auto/248-13s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0"
+      "deps/auto/219-13s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0"
      ]
     },
     {
      "key": "ikanbot",
      "name": "爱看机器人",
      "missing": [
-      "deps/auto/154-56s/jar/custom_spider.jar;md5;4a9814b359e0f39cf4613cd801871c06"
-     ]
-    },
-    {
-     "key": "csp_appys_爱迪影视",
-     "name": "爱迪影视(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
+      "deps/localized/e934ca17fa-custom_spider.jar;md5;4a9814b359e0f39cf4613cd801871c06"
      ]
     },
     {
@@ -3994,14 +3863,21 @@
      "key": "电影盒子",
      "name": "电影盒子",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "电视王",
      "name": "电视王 | 朝鲜族",
      "missing": [
-      "deps/auto/72-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/70-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+     ]
+    },
+    {
+     "key": "fanqecms",
+     "name": "番茄┃零零",
+     "missing": [
+      "deps/auto/115-77s/spider/baohe_jar_32ea26a5.jar;md5;32ea26a5c9a6ec0a4b38cbdb9dacf701"
      ]
     },
     {
@@ -4029,28 +3905,28 @@
      "key": "qiyue",
      "name": "码上👓猫-7️⃣┃七月┃影视",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
      "key": "YQK_spider",
      "name": "码上👓猫-🙆┃一起┃电视",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
      "key": "影探VIP",
      "name": "码上👓猫-🚄┃影探┃影视",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
      "key": "鸭鸭",
      "name": "码上👓猫-🦆┃鸭鸭┃影视",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
@@ -4092,7 +3968,7 @@
      "key": "Clg",
      "name": "磁力狗",
      "missing": [
-      "deps/auto/75-117s/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9",
+      "deps/auto/72-117s/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9",
       "lib/tokenm.json"
      ]
     },
@@ -4107,7 +3983,7 @@
      "key": "秀映",
      "name": "秀映 | 朝鲜族",
      "missing": [
-      "deps/auto/72-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/70-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -4121,7 +3997,7 @@
      "key": "紙條",
      "name": "紙條",
      "missing": [
-      "deps/auto/251-12s/jar/custom_spider.jar;md5;f790f8a4b24cd65272a703e7920d127b"
+      "deps/auto/222-12s/jar/custom_spider.jar;md5;f790f8a4b24cd65272a703e7920d127b"
      ]
     },
     {
@@ -4135,7 +4011,7 @@
      "key": "维奇动漫",
      "name": "维奇动漫",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -4156,14 +4032,14 @@
      "key": "JianPian",
      "name": "荐片 | 视频",
      "missing": [
-      "deps/auto/246-15s/xisohi/CatVodSpider/raw/refs/heads/main/jar/custom_spider.jar;md5;b1f1bbf425b2f91d5f7b3787ddd61974"
+      "deps/auto/218-15s/xisohi/CatVodSpider/raw/refs/heads/main/jar/custom_spider.jar;md5;b1f1bbf425b2f91d5f7b3787ddd61974"
      ]
     },
     {
      "key": "萌猫影视",
      "name": "萌猫影视",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -4196,17 +4072,10 @@
      ]
     },
     {
-     "key": "csp_appys_躺平影视",
-     "name": "躺平影视(M)",
-     "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
-     ]
-    },
-    {
      "key": "汽车之家",
      "name": "车之家 | 视频",
      "missing": [
-      "deps/auto/72-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/70-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -4217,24 +4086,24 @@
      ]
     },
     {
-     "key": "csp_appys_追剧达人",
-     "name": "追剧达人(M)",
+     "key": "mac_zymiao",
+     "name": "追影┃猫猫",
      "missing": [
-      "deps/auto/187-45s/p/c/d/c/git/raw/master/jar/custom_spider.jar;md5;219f0c8c01909e6a8686a94418c08acd"
+      "deps/auto/115-77s/spider/baohe_jar_32ea26a5.jar;md5;32ea26a5c9a6ec0a4b38cbdb9dacf701"
      ]
     },
     {
      "key": "追影视频",
      "name": "追影视频",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "邂逅",
      "name": "邂逅 | 朝鲜族",
      "missing": [
-      "deps/auto/72-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/70-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -4248,14 +4117,14 @@
      "key": "酷云七七",
      "name": "酷云七七",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "酷看影视",
      "name": "酷看影视",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -4309,6 +4178,13 @@
      ]
     },
     {
+     "key": "mac_mtyy7",
+     "name": "麦田┃网页",
+     "missing": [
+      "deps/auto/115-77s/spider/baohe_jar_32ea26a5.jar;md5;32ea26a5c9a6ec0a4b38cbdb9dacf701"
+     ]
+    },
+    {
      "key": "奇优",
      "name": "️💢奇优",
      "missing": [
@@ -4334,7 +4210,7 @@
      "key": "影视影视",
      "name": "🅰影视┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
@@ -4712,7 +4588,7 @@
      "key": "csp_xifan",
      "name": "🍚┃稀饭┃动漫",
      "missing": [
-      "deps/auto/163-51s/0124/lib/fatcat.jar;md5;bb798e33d86af9bd913d57df300f223a"
+      "deps/auto/150-51s/0124/lib/fatcat.jar;md5;bb798e33d86af9bd913d57df300f223a"
      ]
     },
     {
@@ -4838,49 +4714,49 @@
      "key": "🔱｜专线⑭ 🏅",
      "name": "🎬 综合·专线⑭",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "csp_xpath___在线之家",
      "name": "🎬 综合·之家",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "八戒",
      "name": "🎬 综合·八戒",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "Gulu",
      "name": "🎬 综合·咕噜",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "大马猴影视",
      "name": "🎬 综合·巨猿",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "桃子影视",
      "name": "🎬 综合·桃子",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "河豚影视",
      "name": "🎬 综合·气泡鱼",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -4908,7 +4784,7 @@
      "key": "小霸王本地",
      "name": "🎮红白机 | 游戏(推荐默壳)",
      "missing": [
-      "deps/auto/72-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/70-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -5128,7 +5004,7 @@
      "key": "有声小说吧",
      "name": "👂有声小说吧",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
@@ -5191,7 +5067,7 @@
      "key": "NongMin",
      "name": "👩‍🌾农民",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc"
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc"
      ]
     },
     {
@@ -5205,21 +5081,21 @@
      "key": "csp_FanYY",
      "name": "👲┃玩偶┃影视",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
      "key": "csp_search_七夜",
      "name": "👴┃七夜┃搜索",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
      "key": "西门影视",
      "name": "👺┃西门┃影视",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
@@ -5352,7 +5228,7 @@
      "key": "学外语",
      "name": "📚学外语",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
@@ -5373,7 +5249,7 @@
      "key": "AppV6Dxs",
      "name": "📦大师兄|秒播",
      "missing": [
-      "deps/auto/166-50s/2026/07/05/space_img/ddbfd62d-723d-4982-b10e-8b9c24db4ebb.png;md5;d02f7cfdf1e595ddd24a5d11b813ed83"
+      "deps/auto/153-50s/2026/07/05/space_img/ddbfd62d-723d-4982-b10e-8b9c24db4ebb.png;md5;d02f7cfdf1e595ddd24a5d11b813ed83"
      ]
     },
     {
@@ -5464,14 +5340,14 @@
      "key": "土拨鼠",
      "name": "🖥土拨鼠搜索",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "我的小站",
      "name": "🖥小站搜索",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
@@ -5772,98 +5648,98 @@
      "key": "csp_AppYsV2",
      "name": "🚛69美剧",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "七年影视",
      "name": "🚛七年影视",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "乐猪影视",
      "name": "🚛乐猪┃2K",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "🚛宝仙HD",
      "name": "🚛宝仙HD",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "徕米影视",
      "name": "🚛徕米影视",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "灰太狼",
      "name": "🚛灰太狼",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "皮皮鸭",
      "name": "🚛皮皮鸭",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "看看剧",
      "name": "🚛看看剧",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "石榴影视",
      "name": "🚛石榴影视",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "笑笑影视",
      "name": "🚛笑笑┃2K",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "蘑菇影视",
      "name": "🚛蘑菇┃2K",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "Vidhub视频",
      "name": "🚛视频库",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "速映影视",
      "name": "🚛速映┃2K",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "鸿运当头",
      "name": "🚛鸿运┃秒播",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
@@ -6038,14 +5914,14 @@
      "key": "ge_玩偶",
      "name": "🧩玩偶🆑原盘",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_ge.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
+      "deps/auto/40-154s/pkg/jar_ge.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
      ]
     },
     {
      "key": "ge_花卷",
      "name": "🧩花卷🆑原盘",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_ge.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
+      "deps/auto/40-154s/pkg/jar_ge.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
      ]
     },
     {
@@ -6073,14 +5949,14 @@
      "key": "八号影视",
      "name": "🧿八号｜影视",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "AppGhg_ghg",
      "name": "🪁┆纸鸢┆动漫",
      "missing": [
-      "deps/auto/92-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
+      "deps/auto/87-104s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
      ]
     },
     {
@@ -6101,7 +5977,7 @@
      "key": "aki",
      "name": "Aki动漫|动漫",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6115,7 +5991,7 @@
      "key": "yy",
      "name": "YY|直播",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6157,14 +6033,14 @@
      "key": "HBYiQi",
      "name": "一起|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "qiwei",
      "name": "七味|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6194,21 +6070,21 @@
      "key": "HBJuDao",
      "name": "东厂|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "yunbo",
      "name": "云播|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "HBFiveDm",
      "name": "五漫|动漫",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6222,14 +6098,14 @@
      "key": "erge_tutu",
      "name": "兔兔|儿歌",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "tuxiaobei",
      "name": "兔小贝|儿歌",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6243,7 +6119,7 @@
      "key": "juquan",
      "name": "剧圈|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6257,28 +6133,28 @@
      "key": "banri",
      "name": "半日|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "huayi",
      "name": "华谊|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "bokan",
      "name": "博看|听书",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "changzhang",
      "name": "厂长|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6292,21 +6168,21 @@
      "key": "giri",
      "name": "吉里|动漫",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "djuu",
      "name": "呦呦DJ|歌曲",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "kafei",
      "name": "咖啡|体育",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6320,63 +6196,63 @@
      "key": "livebili",
      "name": "哔哩|直播",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "xifanju",
      "name": "喜番|漫短",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "jcy",
      "name": "囧次|动漫",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "tingjinxia",
      "name": "堇夏|听书",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "appv7dsx",
      "name": "大师|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "鼻涕",
      "name": "大鼻涕|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "天堂采集",
      "name": "天堂采集|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "appv7mtq",
      "name": "太奇|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "nfgc",
      "name": "奈飞|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6390,7 +6266,7 @@
      "key": "erge_baobao",
      "name": "宝宝|儿歌",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6425,14 +6301,14 @@
      "key": "bubu",
      "name": "布布|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "shixiong",
      "name": "师兄|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6446,56 +6322,56 @@
      "key": "kaixin",
      "name": "开心|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "dmmiku",
      "name": "异世界|动漫",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "firstaid",
      "name": "急救|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "yueting",
      "name": "悦听|听书",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "dongpian",
      "name": "懂片|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "xiqudd",
      "name": "戏曲多多|戏曲",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "HB36DJ",
      "name": "摇滚|歌曲",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "livedouyu",
      "name": "斗鱼|直播",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6513,38 +6389,45 @@
      ]
     },
     {
+     "key": "暴风",
+     "name": "暴风|网站",
+     "missing": [
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+     ]
+    },
+    {
      "key": "dubei",
      "name": "杜北|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "appv7xyz",
      "name": "柚子|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "juzi",
      "name": "橘子|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "dj111",
      "name": "歌曲|歌曲",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "wbbb",
      "name": "歪比|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6558,14 +6441,14 @@
      "key": "manguo",
      "name": "漫国|动漫",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "rjtv",
      "name": "热剧|日韩",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6586,21 +6469,21 @@
      "key": "独播",
      "name": "独播|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "guazi",
      "name": "瓜子|体育",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "dyg",
      "name": "电影港|磁力",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6621,21 +6504,21 @@
      "key": "kanju",
      "name": "看剧|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "seesee",
      "name": "看客|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "kqt",
      "name": "看球通|体育",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6649,28 +6532,28 @@
      "key": "蘑菇",
      "name": "码上👓猫-🍄┃蘑菇┃影视",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
      "key": "麻衣呀呼",
      "name": "码上👓猫-🐜┃麻衣┃影视",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
      "key": "虎虎",
      "name": "码上👓猫-🐯┃虎虎┃影视",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
      "key": "素白",
      "name": "码上👓猫-🤖┃素白┃影视",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
@@ -6684,35 +6567,35 @@
      "key": "mino",
      "name": "秒播|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "appv7fz",
      "name": "粉猪|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "yuemi",
      "name": "粤迷|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "设置",
      "name": "网弹|设置",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "meijumi",
      "name": "美剧|磁力",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6726,7 +6609,7 @@
      "key": "huazi",
      "name": "花子|动漫",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6740,49 +6623,49 @@
      "key": "葵花",
      "name": "葵花|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "lanniao",
      "name": "蓝鸟|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "livehuya",
      "name": "虎牙|直播",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "qtfm",
      "name": "蜻蜓FM|听书",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "xsx",
      "name": "视讯|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "beilehu",
      "name": "贝乐虎|儿歌",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "erge_beiwa",
      "name": "贝贝|儿歌",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6796,7 +6679,7 @@
      "key": "appv7zjdr",
      "name": "追剧|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6810,14 +6693,14 @@
      "key": "douyu",
      "name": "逗鱼|直播",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "jpys",
      "name": "金牌|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6832,35 +6715,28 @@
      "key": "appv7llq",
      "name": "零七|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "hanjudada",
      "name": "韩剧|网站",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "hanquan",
      "name": "韩圈|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
-     ]
-    },
-    {
-     "key": "Yinfans",
-     "name": "音范丝|磁力",
-     "missing": [
-      "lib/tokenm.json"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "feiqiu",
      "name": "飞球|体育",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6874,7 +6750,7 @@
      "key": "appv7xhr",
      "name": "黄人|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -6882,7 +6758,7 @@
      "name": "黄色仓库",
      "missing": [
       "XBPQ/黄色仓库.json",
-      "deps/auto/75-117s/jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"
+      "deps/auto/72-117s/jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"
      ]
     },
     {
@@ -7050,21 +6926,21 @@
      "key": "小鸭",
      "name": "🧿小鸭｜影视",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5"
+      "deps/auto/82-106s/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5"
      ]
     },
     {
      "key": "老王",
      "name": "🧿老王｜影视",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5"
+      "deps/auto/82-106s/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5"
      ]
     },
     {
      "key": "韩国",
      "name": "🧿韩国｜影视",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5"
+      "deps/auto/82-106s/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5"
      ]
     },
     {
@@ -7078,7 +6954,7 @@
      "key": "DUB",
      "name": "DUB",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
@@ -7099,7 +6975,7 @@
      "key": "csp_XBPQ_短视频",
      "name": "☘️短视频",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
@@ -7134,21 +7010,21 @@
      "key": "球星",
      "name": "⚽️球星┃合集",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
      "key": "️球星",
      "name": "⚽️球星┃合集",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "球类",
      "name": "⚽️球类┃合集",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
@@ -7191,7 +7067,7 @@
      "key": "企鹅体育",
      "name": "企鹅┃体育",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
@@ -7341,13 +7217,6 @@
      ]
     },
     {
-     "key": "csp_sp_奇艺视频",
-     "name": "官方┃奇珍异兽",
-     "missing": [
-      "deps/sv/iqinu/jar/lm60601.jar;md5;edf2bad2a6943342039f03ade94904dd"
-     ]
-    },
-    {
      "key": "小白",
      "name": "小白",
      "missing": [
@@ -7373,7 +7242,7 @@
      "key": "应用打赏",
      "name": "应用┃打赏",
      "missing": [
-      "deps/auto/96-103s/lib/fm1201.jar;md5;d21813e2dfdd1685610b2748e96e6c3a"
+      "deps/auto/90-103s/lib/fm1201.jar;md5;d21813e2dfdd1685610b2748e96e6c3a"
      ]
     },
     {
@@ -7417,7 +7286,7 @@
      "key": "WuMingMusic",
      "name": "无名音乐",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
@@ -7515,7 +7384,7 @@
      "key": "csp_戏曲",
      "name": "码上👓猫-🅱┃哔哩┃戏曲",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
@@ -7550,14 +7419,14 @@
      "key": "Liangzi",
      "name": "量子影视",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
      "key": "Mtyy",
      "name": "麦田影院",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
@@ -7578,56 +7447,56 @@
      "key": "哔哩学堂",
      "name": "🅰学堂┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "️初中",
      "name": "🅰️初中┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "️小学",
      "name": "🅰️小学┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "️戏曲",
      "name": "🅰️戏曲┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "演唱",
      "name": "🅰️演唱┃哔哩",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
      "key": "️演唱",
      "name": "🅰️演唱┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "哔️软件",
      "name": "🅰️软件┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "️高中",
      "name": "🅰️高中┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
@@ -8069,14 +7938,14 @@
      "key": "csp_111BB",
      "name": "🅱️套餐2┃哔哩",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
      "key": "csp_BBB",
      "name": "🅱️套餐┃哔哩",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
@@ -8156,14 +8025,14 @@
      "key": "歌曲",
      "name": "🌈歌曲┃哔哩",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
      "key": "美食",
      "name": "🌈美食┃哔哩",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
@@ -8633,7 +8502,7 @@
      "key": "csp_XYQBiu_聚合短视频",
      "name": "📽️┃视频┃聚合",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
@@ -8725,70 +8594,70 @@
      "key": "口才",
      "name": "🧒口才┃儿童",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "国学",
      "name": "🧒国学┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "地理",
      "name": "🧒地理┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "思维",
      "name": "🧒思维┃儿童",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "拼音",
      "name": "🧒拼音┃儿童",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "武术",
      "name": "🧒武术┃哔哩",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
      "key": "科学",
      "name": "🧒科学┃哔哩",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "编程",
      "name": "🧒编程┃哔哩",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
      "key": "英语",
      "name": "🧒英语┃儿童",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
      "key": "识字",
      "name": "🧒识字┃儿童",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
+      "deps/auto/82-106s/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b"
      ]
     },
     {
@@ -8824,7 +8693,7 @@
      "key": "hipy_4khdr",
      "name": "4KHDR世界[磁]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/4khdr.js"
      ]
     },
@@ -8832,7 +8701,7 @@
      "key": "hipy_最新4K",
      "name": "最新4K",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/最新4K.js"
      ]
     },
@@ -9029,14 +8898,14 @@
      "key": "101影院",
      "name": "101┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "hipy_29片库[密]",
      "name": "29片库",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9044,21 +8913,21 @@
      "key": "348电影网",
      "name": "348┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "hipy_360影视[官]",
      "name": "360影视[官]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_36直播[密]",
      "name": "36直播[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9074,7 +8943,7 @@
      "key": "hipy_58动漫[漫]",
      "name": "58动漫[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/58动漫[漫].js"
      ]
     },
@@ -9082,14 +8951,14 @@
      "key": "69美剧",
      "name": "69┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "hipy_6V新版[磁]",
      "name": "6V新版[磁]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/6V新版[磁].js"
      ]
     },
@@ -9097,21 +8966,21 @@
      "key": "hipy_88看球[球]",
      "name": "88看球",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "9u电影",
      "name": "9u┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "hipy_ASMR[听]",
      "name": "ASMR[听]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9119,14 +8988,14 @@
      "key": "B站影视",
      "name": "B站┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "hipy_LIBVIO[优]",
      "name": "LIBVIO[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/LIBVIO[优].js"
      ]
     },
@@ -9141,7 +9010,7 @@
      "key": "hipy_MuteFun[漫]",
      "name": "MuteFun[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/MuteFun[漫].js"
      ]
     },
@@ -9157,14 +9026,14 @@
      "key": "hipy_NT动漫[漫]",
      "name": "NT动漫[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_OmoFun[漫]",
      "name": "OmoFun[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/OmoFun[漫].js"
      ]
     },
@@ -9172,7 +9041,7 @@
      "key": "hipy_R18撸[密]",
      "name": "R18撸[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9180,7 +9049,7 @@
      "key": "hipy_UAA撸[密]",
      "name": "UAA[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9188,7 +9057,7 @@
      "key": "VOFLIX",
      "name": "VOFLIX┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
@@ -9219,7 +9088,7 @@
      "key": "hipy_auete",
      "name": "auete",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/auete.js"
      ]
     },
@@ -9227,7 +9096,7 @@
      "key": "hipy_bilfun(自动)",
      "name": "bilfun",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/bilfun(自动).js"
      ]
     },
@@ -9235,7 +9104,7 @@
      "key": "hipy_iFun",
      "name": "iFun",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/iFun.js"
      ]
     },
@@ -9243,7 +9112,7 @@
      "key": "hipy_iku喵[资]",
      "name": "iku喵[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/iku喵[资].js"
      ]
     },
@@ -9251,7 +9120,7 @@
      "key": "hipy_ok资源[资]",
      "name": "ok资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/ok资源[资].js"
      ]
     },
@@ -9306,7 +9175,7 @@
      "key": "hipy_一号影院[搜]",
      "name": "一号影院[搜]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/一号影院[搜].js"
      ]
     },
@@ -9314,7 +9183,7 @@
      "key": "hipy_一点视频[密]",
      "name": "一点视频[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9322,7 +9191,7 @@
      "key": "hipy_七度空间[密]",
      "name": "七度空间",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9330,7 +9199,7 @@
      "key": "hipy_七新电影网",
      "name": "七新电影网",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/七新电影网.js"
      ]
     },
@@ -9338,14 +9207,14 @@
      "key": "hipy_七色番[漫]",
      "name": "七色番[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_三集电影[自动]",
      "name": "三集电影",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/三集电影[自动].js"
      ]
     },
@@ -9353,7 +9222,7 @@
      "key": "乐草TV[密]",
      "name": "乐草TV[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9361,7 +9230,7 @@
      "key": "hipy_九妖仓库[密]",
      "name": "九妖仓库[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9369,7 +9238,7 @@
      "key": "hipy_九牛电影",
      "name": "九牛电影",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/九牛电影.js"
      ]
     },
@@ -9377,21 +9246,21 @@
      "key": "hipy_人人影视",
      "name": "人人影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_优酷[官]",
      "name": "优酷[官]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_你好帅影院",
      "name": "你好帅影院",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/你好帅影院.js"
      ]
     },
@@ -9399,42 +9268,42 @@
      "key": "免费看影视",
      "name": "免费看┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "hipy_兔小贝[儿]",
      "name": "兔小贝[儿]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "六度TV",
      "name": "六度┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "兰花影院",
      "name": "兰花┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "hipy_冠建影视",
      "name": "冠建影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "凌云影视",
      "name": "凌云┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
@@ -9449,7 +9318,7 @@
      "key": "hipy_刷剧网",
      "name": "刷剧网",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/刷剧网.js"
      ]
     },
@@ -9457,7 +9326,7 @@
      "key": "hipy_刺猬影视",
      "name": "刺猬影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/刺猬影视.js"
      ]
     },
@@ -9465,21 +9334,21 @@
      "key": "hipy_剧哥哥",
      "name": "剧哥哥",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_剧圈圈",
      "name": "剧圈圈",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_剧迷",
      "name": "剧迷",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/剧迷.js"
      ]
     },
@@ -9487,7 +9356,7 @@
      "key": "hipy_剧集TV",
      "name": "剧集TV",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
@@ -9510,7 +9379,7 @@
      "key": "hipy_动漫巴士[漫]",
      "name": "动漫巴士[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/动漫巴士[漫].js"
      ]
     },
@@ -9518,7 +9387,7 @@
      "key": "hipy_动漫网[漫]",
      "name": "动漫网[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/动漫网[漫].js"
      ]
     },
@@ -9526,7 +9395,7 @@
      "key": "hipy_包子漫画[画]",
      "name": "包子漫画[画]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9534,7 +9403,7 @@
      "key": "hipy_千百视频[密]",
      "name": "千百视频[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9542,14 +9411,14 @@
      "key": "hipy_博看听书[听]",
      "name": "博看听书[听]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_卧龙资源[资]",
      "name": "卧龙资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/卧龙资源[资].js"
      ]
     },
@@ -9557,7 +9426,7 @@
      "key": "hipy_即看影视",
      "name": "即看影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/即看影视.js"
      ]
     },
@@ -9565,7 +9434,7 @@
      "key": "hipy_厂长资源",
      "name": "厂长资源",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/厂长资源.js"
      ]
     },
@@ -9573,7 +9442,7 @@
      "key": "hipy_古风漫画[画]",
      "name": "古风漫画[画]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9581,7 +9450,7 @@
      "key": "hipy_可达影视",
      "name": "可达影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/可达影视.js"
      ]
     },
@@ -9605,21 +9474,21 @@
      "key": "吼吼",
      "name": "吼吼┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "咕噜[V2]",
      "name": "咕噜┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "hipy_咖啡影视",
      "name": "咖啡影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/咖啡影视.js"
      ]
     },
@@ -9634,14 +9503,14 @@
      "key": "hipy_哔哩影视[官]",
      "name": "哔哩影视[官]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_哔哩直播[官]",
      "name": "哔哩直播[官]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/哔哩直播[官].js"
      ]
     },
@@ -9649,7 +9518,7 @@
      "key": "hipy_嘀哩嘀哩",
      "name": "嘀哩嘀哩",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/嘀哩嘀哩.js"
      ]
     },
@@ -9657,7 +9526,7 @@
      "key": "嘶哩嘶哩",
      "name": "嘶哩┃动漫",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
@@ -9671,7 +9540,7 @@
      "key": "hipy_地瓜视频[密]",
      "name": "地瓜视频[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9679,14 +9548,14 @@
      "key": "hipy_夕云影视",
      "name": "夕云影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_大千视界",
      "name": "大千视界",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/大千视界.js"
      ]
     },
@@ -9694,7 +9563,7 @@
      "key": "hipy_大米动漫[漫]",
      "name": "大米动漫[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/大米动漫[漫].js"
      ]
     },
@@ -9702,7 +9571,7 @@
      "key": "hipy_天启",
      "name": "天启影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/天启.js"
      ]
     },
@@ -9710,7 +9579,7 @@
      "key": "hipy_天天影视",
      "name": "天天影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/天天影视.js"
      ]
     },
@@ -9718,7 +9587,7 @@
      "key": "hipy_奈飞中文[自动]",
      "name": "奈飞中文",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/奈飞中文[自动].js"
      ]
     },
@@ -9726,7 +9595,7 @@
      "key": "hipy_奶狗影视[慢]",
      "name": "奶狗影视[慢]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/奶狗影视[慢].js"
      ]
     },
@@ -9734,7 +9603,7 @@
      "key": "hipy_子子影视",
      "name": "子子影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/子子影视.js"
      ]
     },
@@ -9742,7 +9611,7 @@
      "key": "hipy_宇航影视",
      "name": "宇航影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/宇航影视.js"
      ]
     },
@@ -9766,7 +9635,7 @@
      "key": "hipy_小女18[密]",
      "name": "小女18[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9774,7 +9643,7 @@
      "key": "hipy_小站盘[搜]",
      "name": "小站盘[搜]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/小站盘[搜].js"
      ]
     },
@@ -9782,7 +9651,7 @@
      "key": "hipy_小苹果[优]",
      "name": "小苹果[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/小苹果[优].js"
      ]
     },
@@ -9790,7 +9659,7 @@
      "key": "hipy_广播迷FM[听]",
      "name": "广播迷FM[听]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/广播迷FM[听].js"
      ]
     },
@@ -9806,7 +9675,7 @@
      "key": "hipy_影剧星球",
      "name": "影剧星球",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/影剧星球.js"
      ]
     },
@@ -9814,7 +9683,7 @@
      "key": "hipy_影搜[搜]",
      "name": "影搜[搜]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/影搜[搜].js"
      ]
     },
@@ -9822,7 +9691,7 @@
      "key": "hipy_影渣渣影视",
      "name": "影渣渣影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/影渣渣影视.js"
      ]
     },
@@ -9900,7 +9769,7 @@
      "key": "hipy_影视大全",
      "name": "影视大全",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/影视大全.js"
      ]
     },
@@ -9908,7 +9777,7 @@
      "key": "hipy_影视控",
      "name": "影视控",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/影视控.js"
      ]
     },
@@ -9916,7 +9785,7 @@
      "key": "hipy_影视看吧",
      "name": "影视看吧",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/影视看吧.js"
      ]
     },
@@ -9924,7 +9793,7 @@
      "key": "hipy_思古影视[V2]",
      "name": "思古影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/思古影视[V2].js"
      ]
     },
@@ -9932,7 +9801,7 @@
      "key": "hipy_恒大影视[密]",
      "name": "恒大影视[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -9940,7 +9809,7 @@
      "key": "hipy_悠悠影视",
      "name": "悠悠影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/悠悠影视.js"
      ]
     },
@@ -9948,7 +9817,7 @@
      "key": "hipy_想看影院",
      "name": "想看影院",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/想看影院.js"
      ]
     },
@@ -9963,7 +9832,7 @@
      "key": "hipy_我播",
      "name": "我播",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
@@ -9977,14 +9846,14 @@
      "key": "hipy_播客[听]",
      "name": "播客[听]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_文才[资]",
      "name": "文才[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/文才[资].js"
      ]
     },
@@ -9999,14 +9868,14 @@
      "key": "hipy_新茶杯狐",
      "name": "新茶杯狐",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "新视觉影院",
      "name": "新视觉┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
@@ -10020,7 +9889,7 @@
      "key": "hipy_无忧影视",
      "name": "无忧影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/无忧影视.js"
      ]
     },
@@ -10028,7 +9897,7 @@
      "key": "hipy_时光影院",
      "name": "时光影院",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/时光影院.js"
      ]
     },
@@ -10036,7 +9905,7 @@
      "key": "hipy_旺旺影视",
      "name": "旺旺影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/旺旺影视.js"
      ]
     },
@@ -10044,7 +9913,7 @@
      "key": "hipy_易搜[搜]",
      "name": "易搜[搜]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/易搜[搜].js"
      ]
     },
@@ -10052,7 +9921,7 @@
      "key": "hipy_易点看影院[自动]",
      "name": "易点看影院",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/易点看影院[自动].js"
      ]
     },
@@ -10060,7 +9929,7 @@
      "key": "hipy_星云影视",
      "name": "星云影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/星云影视.js"
      ]
     },
@@ -10068,7 +9937,7 @@
      "key": "hipy_星辰CT",
      "name": "星辰CT",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/星辰CT.js"
      ]
     },
@@ -10076,7 +9945,7 @@
      "key": "hipy_星辰[优]",
      "name": "星辰[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/星辰[优].js"
      ]
     },
@@ -10084,7 +9953,7 @@
      "key": "hipy_映播TV",
      "name": "映播TV",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/映播TV.js"
      ]
     },
@@ -10092,7 +9961,7 @@
      "key": "hipy_暴风资源[资]",
      "name": "暴风资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/暴风资源[资].js"
      ]
     },
@@ -10100,21 +9969,21 @@
      "key": "hipy_有声听书网[听]",
      "name": "有声听书网[听]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_有声小说吧[听]",
      "name": "有声小说吧[听]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_有声绘本网[听]",
      "name": "有声绘本网[听]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/有声绘本网[听].js"
      ]
     },
@@ -10122,14 +9991,14 @@
      "key": "hipy_木兮[优]",
      "name": "木兮[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_来看点播[自动]",
      "name": "来看点播",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/来看点播[自动].js"
      ]
     },
@@ -10137,7 +10006,7 @@
      "key": "hipy_极速资源[资]",
      "name": "极速资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/极速资源[资].js"
      ]
     },
@@ -10145,7 +10014,7 @@
      "key": "hipy_樱花动漫[漫]",
      "name": "樱花动漫[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/樱花动漫[漫].js"
      ]
     },
@@ -10153,7 +10022,7 @@
      "key": "hipy_橘子柚[盘]",
      "name": "橘子柚[盘]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/橘子柚[盘].js"
      ]
     },
@@ -10161,7 +10030,7 @@
      "key": "hipy_次元城动漫[漫]",
      "name": "次元城动漫[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/次元城动漫[漫].js"
      ]
     },
@@ -10169,7 +10038,7 @@
      "key": "hipy_清风DJ[听]",
      "name": "清风DJ[听]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/清风DJ[听].js"
      ]
     },
@@ -10177,7 +10046,7 @@
      "key": "hipy_游子视频",
      "name": "游子视频",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/游子视频.js"
      ]
     },
@@ -10185,7 +10054,7 @@
      "key": "hipy_漫小肆[画]",
      "name": "漫小肆[画]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10193,21 +10062,21 @@
      "key": "hipy_热播之家",
      "name": "热播之家",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_热片网",
      "name": "热片网",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_爱上你听书网[听]",
      "name": "爱上你听书网[听]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/爱上你听书网[听].js"
      ]
     },
@@ -10215,14 +10084,14 @@
      "key": "hipy_奇珍异兽[官]",
      "name": "爱奇艺[官]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "爱爱影院[密]",
      "name": "爱爱影院[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10230,7 +10099,7 @@
      "key": "hipy_爱看hd",
      "name": "爱看hd",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/爱看hd.js"
      ]
     },
@@ -10238,14 +10107,14 @@
      "key": "hipy_爱迪影视",
      "name": "爱迪影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_狗狗盘[搜]",
      "name": "狗狗盘[搜]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/狗狗盘[搜].js"
      ]
     },
@@ -10253,7 +10122,7 @@
      "key": "hipy_猫视界",
      "name": "猫视界",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/猫视界.js"
      ]
     },
@@ -10261,7 +10130,7 @@
      "key": "hipy_玩偶哥哥[盘]",
      "name": "玩偶哥哥[盘]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/玩偶哥哥[盘].js"
      ]
     },
@@ -10292,14 +10161,14 @@
      "key": "hipy_畅梦影视[优]",
      "name": "畅梦影视[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "番茄小说[书]",
      "name": "番茄小说[书]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js",
       "js/番茄小说[书].js"
      ]
@@ -10308,7 +10177,7 @@
      "key": "hipy_相声随身听[听]",
      "name": "相声随身听[听]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/相声随身听[听].js"
      ]
     },
@@ -10316,7 +10185,7 @@
      "key": "hipy_看戏网",
      "name": "看戏网",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/看戏网.js"
      ]
     },
@@ -10464,7 +10333,7 @@
      "key": "Qtv",
      "name": "码上👓猫-🐧┃企鹅┃官源",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
@@ -10501,7 +10370,7 @@
      "key": "hipy_磁力熊[磁]",
      "name": "磁力熊",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/磁力熊[磁].js"
      ]
     },
@@ -10509,7 +10378,7 @@
      "key": "hipy_神仙影视",
      "name": "神仙影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/神仙影视.js"
      ]
     },
@@ -10517,7 +10386,7 @@
      "key": "hipy_神马电影[搜]",
      "name": "神马电影[搜]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/神马电影[搜].js"
      ]
     },
@@ -10525,7 +10394,7 @@
      "key": "第一韩漫[画]",
      "name": "第一韩漫[画]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10533,7 +10402,7 @@
      "key": "hipy_策驰影院(自动)",
      "name": "策驰影院",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/策驰影院(自动).js"
      ]
     },
@@ -10541,7 +10410,7 @@
      "key": "hipy_米爱影视",
      "name": "米爱影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/米爱影视.js"
      ]
     },
@@ -10549,7 +10418,7 @@
      "key": "hipy_索尼资源[资]",
      "name": "索尼资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/索尼资源[资].js"
      ]
     },
@@ -10557,7 +10426,7 @@
      "key": "hipy_维奇动漫[漫]",
      "name": "维奇动漫[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/维奇动漫[漫].js"
      ]
     },
@@ -10565,7 +10434,7 @@
      "key": "绿色仓库[密]",
      "name": "绿色仓库[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10573,14 +10442,14 @@
      "key": "hipy_网飞.TV",
      "name": "网飞.TV",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_网飞猫[优]",
      "name": "网飞猫[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/网飞猫[优].js"
      ]
     },
@@ -10588,7 +10457,7 @@
      "key": "hipy_老司视频[密]",
      "name": "老司视频[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10596,21 +10465,21 @@
      "key": "hipy_耐看",
      "name": "耐看",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_腾云驾雾[官]",
      "name": "腾讯视频[官]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_至臻[盘]",
      "name": "至臻[盘]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/至臻[盘].js"
      ]
     },
@@ -10618,7 +10487,7 @@
      "key": "hipy_色库[密]",
      "name": "色库[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10626,7 +10495,7 @@
      "key": "hipy_花子动漫[漫]",
      "name": "花子动漫[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
@@ -10641,7 +10510,7 @@
      "key": "草莓秒播[密]",
      "name": "草莓秒播[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10658,7 +10527,7 @@
      "key": "hipy_蚂蚁影视",
      "name": "蚂蚁影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/蚂蚁影视.js"
      ]
     },
@@ -10666,7 +10535,7 @@
      "key": "hipy_蛋蛋赞",
      "name": "蛋蛋赞",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/蛋蛋赞.js"
      ]
     },
@@ -10674,7 +10543,7 @@
      "key": "hipy_蜡笔[盘]",
      "name": "蜡笔[盘]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/蜡笔[盘].js"
      ]
     },
@@ -10682,7 +10551,7 @@
      "key": "hipy_西屋影视",
      "name": "西屋影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/西屋影视.js"
      ]
     },
@@ -10690,7 +10559,7 @@
      "key": "hipy_西瓜影院",
      "name": "西瓜影院",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/西瓜影院.js"
      ]
     },
@@ -10706,7 +10575,7 @@
      "key": "hipy_豆角网",
      "name": "豆角网",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/豆角网.js"
      ]
     },
@@ -10714,14 +10583,14 @@
      "key": "hipy_贝乐虎[儿]",
      "name": "贝乐虎[儿]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_路视频[密]",
      "name": "路视频[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10736,7 +10605,7 @@
      "key": "hipy_达达龟",
      "name": "达达龟",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/达达龟.js"
      ]
     },
@@ -10744,7 +10613,7 @@
      "key": "hipy_追剧兔",
      "name": "追剧兔",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/追剧兔.js"
      ]
     },
@@ -10752,7 +10621,7 @@
      "key": "hipy_速播小屋",
      "name": "速播小屋",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/速播小屋.js"
      ]
     },
@@ -10760,7 +10629,7 @@
      "key": "hipy_酷云影视",
      "name": "酷云影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/酷云影视.js"
      ]
     },
@@ -10768,7 +10637,7 @@
      "key": "hipy_酷客影视",
      "name": "酷客影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/酷客影视.js"
      ]
     },
@@ -10776,7 +10645,7 @@
      "key": "hipy_采集之王[合]",
      "name": "采集之王[合]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/采集之王[合].js"
      ]
     },
@@ -10784,7 +10653,7 @@
      "key": "hipy_量子影视[资]",
      "name": "量子影视[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/量子影视[资].js"
      ]
     },
@@ -10792,7 +10661,7 @@
      "key": "hipy_量子资源[资]",
      "name": "量子资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/量子资源[资].js"
      ]
     },
@@ -10800,14 +10669,14 @@
      "key": "hipy_金牌影视[优]",
      "name": "金牌影视[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_金鹰资源[资]",
      "name": "金鹰资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/金鹰资源[资].js"
      ]
     },
@@ -10815,7 +10684,7 @@
      "key": "hipy_闪雷电",
      "name": "闪雷电",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/闪雷电.js"
      ]
     },
@@ -10823,14 +10692,14 @@
      "key": "零零七影视",
      "name": "零零七┃影视",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "hipy_非凡资源[资]",
      "name": "非凡资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/非凡资源[资].js"
      ]
     },
@@ -10854,7 +10723,7 @@
      "key": "hipy_飘花影院",
      "name": "飘花影院",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/飘花影院.js"
      ]
     },
@@ -10862,7 +10731,7 @@
      "key": "hipy_飞刀资源[资]",
      "name": "飞刀资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/飞刀资源[资].js"
      ]
     },
@@ -10870,7 +10739,7 @@
      "key": "hipy_飞狗影院[密]",
      "name": "飞狗影院[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10878,7 +10747,7 @@
      "key": "hipy_饭团影视",
      "name": "饭团影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/饭团影视.js"
      ]
     },
@@ -10886,7 +10755,7 @@
      "key": "hipy_饺子影院",
      "name": "饺子影院",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/饺子影院.js"
      ]
     },
@@ -10894,7 +10763,7 @@
      "key": "hipy_首发网",
      "name": "首发网",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/首发网.js"
      ]
     },
@@ -10902,7 +10771,7 @@
      "key": "hipy_驴番[漫]",
      "name": "驴番[漫]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/驴番[漫].js"
      ]
     },
@@ -10910,7 +10779,7 @@
      "key": "hipy_魔方影视",
      "name": "魔方影视",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/魔方影视.js"
      ]
     },
@@ -10918,7 +10787,7 @@
      "key": "hipy_魔都资源[资]",
      "name": "魔都资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/魔都资源[资].js"
      ]
     },
@@ -10926,7 +10795,7 @@
      "key": "黑料不打烊-z",
      "name": "黑料不打烊-z",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10934,7 +10803,7 @@
      "key": "黑料不打烊[密]",
      "name": "黑料不打烊[密]",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10942,7 +10811,7 @@
      "key": "hipy_heiliao",
      "name": "黑料网",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "drpy_libs/drpy2.min.js"
      ]
     },
@@ -10950,7 +10819,7 @@
      "key": "hipy_黑木耳资源[资]",
      "name": "黑木耳资源[资]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/黑木耳资源[资].js"
      ]
     },
@@ -10958,7 +10827,7 @@
      "key": "hipy_黑狐影院",
      "name": "黑狐影院",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/黑狐影院.js"
      ]
     },
@@ -10974,7 +10843,7 @@
      "key": "hipy_可可影视[优]",
      "name": "🉑可可影视[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
@@ -11005,7 +10874,7 @@
      "key": "js豆瓣备用",
      "name": "🍥┃豆瓣备用┃付费获取接口都是骗人的,勿信视频中广告🍥",
      "missing": [
-      "deps/auto/62-140s/box/duo/main.jar;md5;d42cc8d191481fc9beeb1bff4bc747cb"
+      "deps/auto/60-140s/box/duo/main.jar;md5;d42cc8d191481fc9beeb1bff4bc747cb"
      ]
     },
     {
@@ -11037,7 +10906,7 @@
      "key": "hipy_南瓜影视[优]",
      "name": "🎃南瓜影视[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
@@ -11160,7 +11029,7 @@
      "key": "hipy_一起看[优]",
      "name": "👁️一起看[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/一起看[优].js"
      ]
     },
@@ -11221,28 +11090,28 @@
      "key": "jar_码上看Auete",
      "name": "🔥码上看Auete",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
      "key": "dr_码上看NY",
      "name": "🔥码上看NY",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
      "key": "dr_码上看NYA",
      "name": "🔥码上看NYA",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
      "key": "dr_码上看中国人",
      "name": "🔥码上看中国人",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
@@ -11256,21 +11125,21 @@
      "key": "dr_码上看农民",
      "name": "🔥码上看农民",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
      "key": "dr_码上看时光",
      "name": "🔥码上看时光",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
      "key": "dr_码上看玄天",
      "name": "🔥码上看玄天",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
@@ -11284,14 +11153,14 @@
      "key": "dr_码上看网飞",
      "name": "🔥码上看网飞",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
      "key": "dr_码上看胖虎",
      "name": "🔥码上看胖虎",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
@@ -11305,14 +11174,14 @@
      "key": "dr_码上看跟剧",
      "name": "🔥码上看跟剧",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
      "key": "dr_码上看阿布",
      "name": "🔥码上看阿布",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
@@ -11327,7 +11196,7 @@
      "key": "hipy_PTT[优]",
      "name": "🗐PTT[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/PTT[优].js"
      ]
     },
@@ -11352,7 +11221,14 @@
      "key": "唐人街影院",
      "name": "🛫唐人街┃海外",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+     ]
+    },
+    {
+     "key": "新浪资源_2",
+     "name": "🟢 新浪",
+     "missing": [
+      "猫/caiji.js"
      ]
     },
     {
@@ -11456,6 +11332,13 @@
      ]
     },
     {
+     "key": "影探",
+     "name": " 🕵┃影探┃影视",
+     "missing": [
+      "deps/auto/150-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+     ]
+    },
+    {
      "key": "drpy_js_007影视",
      "name": "007影视 ",
      "missing": [
@@ -11505,7 +11388,7 @@
      "key": "AnFuns",
      "name": "AnFuns",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -11527,14 +11410,14 @@
      "key": "drpy_js_苹果DJ",
      "name": "MV | 苹果DJ[js]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
      "key": "drpy_js_酷狗MV",
      "name": "MV | 酷狗[js]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
@@ -11640,7 +11523,7 @@
      "key": "bttwo",
      "name": "✌┃BTtwo┃影视",
      "missing": [
-      "deps/auto/178-48s/2312/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/165-48s/2312/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
@@ -11687,7 +11570,7 @@
      "key": "两个磁力",
      "name": "两个磁力",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -11702,7 +11585,7 @@
      "key": "乐鱼影视",
      "name": "乐鱼影视",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -11717,7 +11600,7 @@
      "key": "五五五",
      "name": "五五五",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -11912,14 +11795,14 @@
      "key": "喵次元",
      "name": "喵次元",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "喵物次元",
      "name": "喵物次元",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -12039,13 +11922,6 @@
     {
      "key": "巨人弹幕",
      "name": "巨人｜弹幕",
-     "missing": [
-      "deps/auto/51-149s/spider.jar;md5;a81afc9c6a39cbd3de57dd8fca9031e3"
-     ]
-    },
-    {
-     "key": "动漫巴士",
-     "name": "巴士｜动漫",
      "missing": [
       "deps/auto/51-149s/spider.jar;md5;a81afc9c6a39cbd3de57dd8fca9031e3"
      ]
@@ -12976,13 +12852,6 @@
      ]
     },
     {
-     "key": "drpy_js_新版6V",
-     "name": "新版6V[js]|磁",
-     "missing": [
-      "deps/auto/114-88s/pg/pg.jar;md5;f565a30b771f9b53e146226bd94a97c1"
-     ]
-    },
-    {
      "key": "星河弹幕",
      "name": "星河｜弹幕",
      "missing": [
@@ -12993,7 +12862,7 @@
      "key": "曲奇动漫",
      "name": "曲奇动漫",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -13038,7 +12907,7 @@
      "key": "drpy_js_直播大全",
      "name": "电视 | 直播大全[js]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
@@ -13138,7 +13007,7 @@
      "key": "嘉靓",
      "name": "码上👓猫-💫┃嘉良┃影视",
      "missing": [
-      "deps/auto/58-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
+      "deps/auto/57-142s/box/tms/custom_spider.jar;md5;3ccf15e6f2c3a48847b81800bfbcef8f"
      ]
     },
     {
@@ -13285,7 +13154,7 @@
      "key": "网飞影视",
      "name": "网飞影视",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -13384,7 +13253,7 @@
      "key": "drpy_js_吼吼[飞]",
      "name": "起飞 | 吼吼[js]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
@@ -13415,7 +13284,7 @@
      "key": "drpy_js_往往影视",
      "name": "起飞 | 往往影视[js]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b",
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b",
       "js/往往影视.js"
      ]
     },
@@ -13500,7 +13369,7 @@
      "key": "金曼影视",
      "name": "金曼影视",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -13560,14 +13429,14 @@
      "key": "FREE1OK",
      "name": "️️👌┃Fre┃影视",
      "missing": [
-      "deps/auto/178-48s/2312/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/165-48s/2312/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
      "key": "drpy_哔哩",
      "name": "🅱┃哔哩┃合集",
      "missing": [
-      "deps/auto/163-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/150-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
@@ -13599,7 +13468,7 @@
      "key": "007影视",
      "name": "🍭┃零七┃影视",
      "missing": [
-      "deps/auto/163-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/150-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
@@ -13679,14 +13548,14 @@
      "key": "喜马拉雅",
      "name": "👂喜马拉雅",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "海洋听书",
      "name": "👂海洋听书",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
@@ -13774,7 +13643,7 @@
      "key": " 在线┃直播",
      "name": "📺┃竞技┃直播",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
@@ -13789,21 +13658,21 @@
      "key": "可乐",
      "name": "🚛可乐",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "拳皇争霸",
      "name": "🚛拳皇争霸",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
      "key": "爱奇异",
      "name": "🚛爱奇艺(官)",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
@@ -13914,7 +13783,7 @@
      "key": "drpy_js_小品网",
      "name": "小品网",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
@@ -14069,28 +13938,28 @@
      "key": "A8音乐",
      "name": "🎵A8┃MV",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "DJ哟哟音乐网",
      "name": "🎵DJ哟哟┃音乐",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "Jango",
      "name": "🎵Jango┃音乐",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
      "key": "啦啦DJ音乐网",
      "name": "🎵啦啦DJ┃音乐",
      "missing": [
-      "deps/auto/96-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
+      "deps/auto/90-103s/fty1201.jar;md5;ea2690fc66083afe1431071968e60395"
      ]
     },
     {
@@ -14253,6 +14122,13 @@
      ]
     },
     {
+     "key": "py_油管",
+     "name": "YOUTUBE[PY]",
+     "missing": [
+      "py/ytb1_m8.py"
+     ]
+    },
+    {
      "key": "youtube3",
      "name": "YouTube",
      "missing": [
@@ -14278,7 +14154,7 @@
      "key": "fullhd",
      "name": "fullhd",
      "missing": [
-      "deps/auto/237-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
+      "deps/auto/212-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
       "drpy_js/fullhd.py"
      ]
     },
@@ -14300,7 +14176,7 @@
      "key": "lav·嗷呜",
      "name": "lav·嗷呜",
      "missing": [
-      "deps/auto/237-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
+      "deps/auto/212-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
       "drpy_js/lav.py"
      ]
     },
@@ -14315,7 +14191,7 @@
      "key": "stripchat",
      "name": "stripchat",
      "missing": [
-      "deps/auto/237-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
+      "deps/auto/212-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
       "drpy_js/stripchat.py"
      ]
     },
@@ -15413,7 +15289,7 @@
      "key": "肉视频·嗷呜",
      "name": "肉视频·嗷呜",
      "missing": [
-      "deps/auto/237-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
+      "deps/auto/212-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
       "drpy_js/rsp.py"
      ]
     },
@@ -15421,7 +15297,7 @@
      "key": "肉视频·沐辰",
      "name": "肉视频·沐辰",
      "missing": [
-      "deps/auto/237-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
+      "deps/auto/212-18s/tvbox/%E7%91%9F%E7%91%9F/18.jar;md5;875ce871703d1c382e0498711b9d3ba0",
       "drpy_js/rou.py"
      ]
     },
@@ -15628,13 +15504,6 @@
      "name": "🦆┃CNTV央视┃TV",
      "missing": [
       "py/py_cntv央视.py"
-     ]
-    },
-    {
-     "key": "1905电影网",
-     "name": "1905",
-     "missing": [
-      "py/1905.py"
      ]
     },
     {
@@ -15870,13 +15739,6 @@
      ]
     },
     {
-     "key": "极速追剧",
-     "name": "极速",
-     "missing": [
-      "p/极速追剧.py"
-     ]
-    },
-    {
      "key": "py_yinhuaone",
      "name": "樱花｜动漫",
      "missing": [
@@ -15993,20 +15855,6 @@
      "name": "花都影院[py]",
      "missing": [
       "js/ss/花都影院.py"
-     ]
-    },
-    {
-     "key": "蜜蜂影院",
-     "name": "蜜蜂",
-     "missing": [
-      "py/蜜蜂影院.py"
-     ]
-    },
-    {
-     "key": "X影视",
-     "name": "速影",
-     "missing": [
-      "py/X影视.py"
      ]
     },
     {
@@ -17077,133 +16925,140 @@
      "key": "欧帝影院",
      "name": "欧帝影院",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "drpy_js_唐人街影视[飞]",
      "name": "起飞 | 唐人街影视[js]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+     ]
+    },
+    {
+     "key": "黑料",
+     "name": "黑料",
+     "missing": [
+      "py/黑料.py"
      ]
     },
     {
      "key": "hipy_03影院[优]",
      "name": "03影院[优]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_7猫小说[书]",
      "name": "7猫小说[书]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_KTV歌厅[听]",
      "name": "KTV歌厅[听]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_i275听书[听]",
      "name": "i275听书[听]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_世纪DJ音乐网[听]",
      "name": "世纪DJ音乐网[听]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_丫丫电子书[书]",
      "name": "丫丫电子书[书]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_六月听书[听]",
      "name": "六月听书[听]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_啊哈DJ[听]",
      "name": "啊哈DJ[听]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_我看书斋[书]",
      "name": "我看书斋[书]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_海洋听书[听]",
      "name": "海洋听书[听]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_爱车MV清风DJ[听]",
      "name": "爱车MV[听]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_笔趣阁[书]",
      "name": "笔趣阁[书]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_被窝电影",
      "name": "被窝电影",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_酷我听书[听]",
      "name": "酷我听书[听]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_顶点小说2[书]",
      "name": "顶点小说2[书]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_顶点小说[书]",
      "name": "顶点小说[书]",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
      "key": "hipy_农民影视gz",
      "name": "👨‍🌾农民影视",
      "missing": [
-      "deps/auto/39-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/38-160s/app/t4/files/jar/fm.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
@@ -17364,7 +17219,7 @@
      "key": "zzWobg",
      "name": "☁️至臻|4K",
      "missing": [
-      "deps/auto/166-50s/2026/07/05/space_img/ddbfd62d-723d-4982-b10e-8b9c24db4ebb.png;md5;d02f7cfdf1e595ddd24a5d11b813ed83"
+      "deps/auto/153-50s/2026/07/05/space_img/ddbfd62d-723d-4982-b10e-8b9c24db4ebb.png;md5;d02f7cfdf1e595ddd24a5d11b813ed83"
      ]
     },
     {
@@ -17378,7 +17233,7 @@
      "key": "夸快夸快",
      "name": "❤八零｜4K弹幕",
      "missing": [
-      "deps/auto/41-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
+      "deps/auto/40-154s/rsrc/2026/1122/22/d095937888fa4f15887302c42bb4d0c4.png;md5;e46c1929e35b2d71a2156fdc5f720ec9"
      ]
     },
     {
@@ -17450,14 +17305,14 @@
      "key": "讴歌",
      "name": "颂歌 | 4K",
      "missing": [
-      "deps/auto/72-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/70-123s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "乐哥特供-4K动漫",
      "name": "🎌 动漫·动漫2",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -17527,7 +17382,7 @@
      "key": "阿里云盘网",
      "name": "🚛云盘网┃4K",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
@@ -17562,7 +17417,7 @@
      "key": "ge_原盘",
      "name": "🧩夸克🆑原盘",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_ge.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
+      "deps/auto/40-154s/pkg/jar_ge.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
      ]
     },
     {
@@ -17723,14 +17578,14 @@
      "key": "csp_woog",
      "name": "🐲玩歌｜4K弹幕",
      "missing": [
-      "deps/auto/87-106s/spider/og_jar_d29b7750.jar;md5;d29b7750dc6fc68cfbd5d40b1503d9d0"
+      "deps/auto/82-106s/spider/og_jar_d29b7750.jar;md5;d29b7750dc6fc68cfbd5d40b1503d9d0"
      ]
     },
     {
      "key": "装歌",
      "name": "💓‍装歌｜4K弹幕",
      "missing": [
-      "deps/auto/101-98s/rsrc/2025/0916/11/0df0dafe840912a9250167063b1f3cad.jpg;md5;dd19c67b72b708f567d94500d7d9ab4e"
+      "deps/auto/95-98s/rsrc/2025/0916/11/0df0dafe840912a9250167063b1f3cad.jpg;md5;dd19c67b72b708f567d94500d7d9ab4e"
      ]
     },
     {
@@ -17790,7 +17645,7 @@
      "key": "xusou",
      "name": "⓿许搜〖网盘〗",
      "missing": [
-      "deps/auto/196-36s/Kishuto_API/spider-tbox-20261202f.jar;md5;648ee3c37dd67d56e7bb2f2c49299ac8"
+      "deps/auto/181-36s/Kishuto_API/spider-tbox-20261202f.jar;md5;648ee3c37dd67d56e7bb2f2c49299ac8"
      ]
     },
     {
@@ -17854,21 +17709,21 @@
      "key": "云搜",
      "name": "云搜┃云盘",
      "missing": [
-      "deps/auto/96-103s/lib/fm1201.jar;md5;d21813e2dfdd1685610b2748e96e6c3a"
+      "deps/auto/90-103s/lib/fm1201.jar;md5;d21813e2dfdd1685610b2748e96e6c3a"
      ]
     },
     {
      "key": "yppan",
      "name": "云盘盘",
      "missing": [
-      "deps/auto/198-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
+      "deps/auto/182-36s/jar/spider.jar;md5;074ddf3f17d1a91c461b42f1f701d0e7"
      ]
     },
     {
      "key": "hipy_云盘资源网[盘]",
      "name": "云盘资源网[盘]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/云盘资源网[盘].js"
      ]
     },
@@ -17876,42 +17731,42 @@
      "key": "云盘资源分享",
      "name": "云盘｜分享",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "天天开心",
      "name": "云盘｜开心",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "云盘搜索",
      "name": "云盘｜搜索",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "阿里苏苏",
      "name": "云盘｜苏苏",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "云盘论坛",
      "name": "云盘｜论坛",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
      "key": "云盘资源",
      "name": "云盘｜资源",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -17940,7 +17795,7 @@
      "key": "夸克玩偶弹幕",
      "name": "夸克｜玩偶",
      "missing": [
-      "deps/auto/54-145s/danmu.jar;md5;235cfc9a1a21ce386bac0861100492c9"
+      "deps/auto/53-145s/danmu.jar;md5;235cfc9a1a21ce386bac0861100492c9"
      ]
     },
     {
@@ -17994,14 +17849,14 @@
      "key": "csp_Hdhive",
      "name": "弹幕 | 影巢[jar]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
      "key": "影视车",
      "name": "弹幕 | 影视车[jar]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
@@ -18015,7 +17870,7 @@
      "key": "csp_Wobg",
      "name": "弹幕 | 表哥[jar]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
@@ -18045,7 +17900,7 @@
      "key": "Taohuazu",
      "name": "桃花族",
      "missing": [
-      "deps/auto/75-117s/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9"
+      "deps/auto/72-117s/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9"
      ]
     },
     {
@@ -18066,28 +17921,28 @@
      "key": "盤99",
      "name": "盤99",
      "missing": [
-      "deps/auto/200-36s/jar/custom_spider.jar;md5;ca7cf8ac2302fa00985a57e4e58124ab"
+      "deps/auto/184-36s/jar/custom_spider.jar;md5;ca7cf8ac2302fa00985a57e4e58124ab"
      ]
     },
     {
      "key": "Up搜",
      "name": "码上👓猫-🍒┃Up搜┃网盘",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/fmm.jar;md5;d5f224a96c60f57e1df41663fa5dedba"
+      "deps/auto/57-142s/box/tms/lib/fmm.jar;md5;d5f224a96c60f57e1df41663fa5dedba"
      ]
     },
     {
      "key": "小纸条",
      "name": "码上👓猫-🚃┃纸条┃网盘",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/fmm.jar;md5;d5f224a96c60f57e1df41663fa5dedba"
+      "deps/auto/57-142s/box/tms/lib/fmm.jar;md5;d5f224a96c60f57e1df41663fa5dedba"
      ]
     },
     {
      "key": "盘搜索",
      "name": "码上👓猫-🚢┃盘搜┃网盘",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/fmm.jar;md5;d5f224a96c60f57e1df41663fa5dedba"
+      "deps/auto/57-142s/box/tms/lib/fmm.jar;md5;d5f224a96c60f57e1df41663fa5dedba"
      ]
     },
     {
@@ -18283,21 +18138,14 @@
      "key": "csp_XBPQ_jubaibai",
      "name": "🎬 综合·剧白",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
      "key": "花姐影院",
      "name": "🎬 综合·花姐",
      "missing": [
-      "deps/auto/66-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
-     ]
-    },
-    {
-     "key": "找盘",
-     "name": "🎾找盘┃搜索",
-     "missing": [
-      "deps/auto/120-82s/jar/ok.jar;md5;1bc1d832b86b666f818fda06260aebad"
+      "deps/auto/64-131s/autoupload/f/eix3x/20261211/t4B8/0X0/easy12.11.png;md5;9342b0261695fc0a11740edc6878c5ab"
      ]
     },
     {
@@ -18311,28 +18159,28 @@
      "key": "csp_search_Yisou",
      "name": "🐏┃易搜┃搜索",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
      "key": "csp_search_Upyunso",
      "name": "🐐┃云搜┃搜索",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
      "key": "csp_search_Zhaozy",
      "name": "🐑┃资源┃搜索",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
      "key": "AowuDmMw",
      "name": "🐱喵物|动漫",
      "missing": [
-      "deps/auto/166-50s/2026/07/05/space_img/ddbfd62d-723d-4982-b10e-8b9c24db4ebb.png;md5;d02f7cfdf1e595ddd24a5d11b813ed83"
+      "deps/auto/153-50s/2026/07/05/space_img/ddbfd62d-723d-4982-b10e-8b9c24db4ebb.png;md5;d02f7cfdf1e595ddd24a5d11b813ed83"
      ]
     },
     {
@@ -18367,7 +18215,7 @@
      "key": "云盘分享",
      "name": "🖥云盘分享",
      "missing": [
-      "deps/auto/97-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
+      "deps/auto/91-103s/YSC.jar;md5;5e6b85d785a99b75023824e9bd3e9ce5"
      ]
     },
     {
@@ -18388,14 +18236,7 @@
      "key": "不错",
      "name": "😋不错┃App",
      "missing": [
-      "deps/auto/105-98s/20260401232042-14-Vwa30U.jpg;md5;59bcc1aa8c1ecf7d08a282ac63705ab3"
-     ]
-    },
-    {
-     "key": "csp_QuPanSouGuard",
-     "name": "🤓趣盘┃搜索",
-     "missing": [
-      "deps/auto/120-82s/jar/ok.jar;md5;1bc1d832b86b666f818fda06260aebad"
+      "deps/auto/97-98s/20260401232042-14-Vwa30U.jpg;md5;59bcc1aa8c1ecf7d08a282ac63705ab3"
      ]
     },
     {
@@ -18437,7 +18278,7 @@
      "key": "csp_search_Alips",
      "name": "🦌┃盘搜┃搜索",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
@@ -18445,13 +18286,6 @@
      "name": "🧩┆拼图┆网盘",
      "missing": [
       "deps/auto/28-219s/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702"
-     ]
-    },
-    {
-     "key": "drpy_js_KKPANS",
-     "name": "KK盘[js]|夸",
-     "missing": [
-      "deps/auto/114-88s/pg/pg.jar;md5;f565a30b771f9b53e146226bd94a97c1"
      ]
     },
     {
@@ -18472,7 +18306,7 @@
      "key": "csp_search_Panda_找资源",
      "name": "☠┃资源┃网盘",
      "missing": [
-      "deps/auto/163-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/150-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
@@ -18641,13 +18475,6 @@
       "deps/qist/jsm/jar/spider.jar;md5;abc13beac287a298e6b7ca91af7404cd",
       "lib/tokenm.json",
       "lib/wogg.json"
-     ]
-    },
-    {
-     "key": "Pan99",
-     "name": "盘99|网盘",
-     "missing": [
-      "lib/tokenm.json"
      ]
     },
     {
@@ -18859,7 +18686,7 @@
      "key": "csp_search_Panda_UP云搜",
      "name": "🍒┃Up搜┃网盘",
      "missing": [
-      "deps/auto/163-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/150-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
@@ -18873,14 +18700,14 @@
      "key": "蜗牛弹幕",
      "name": "🐌┃蜗牛┃影视",
      "missing": [
-      "deps/auto/137-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
+      "deps/auto/127-69s/2311/pandaQ230928.jar;md5;02c40490ea14c433b66fcc0ce2f2ed94"
      ]
     },
     {
      "key": "一蜗牛",
      "name": "🐌┃蜗蜗┃影视",
      "missing": [
-      "deps/auto/137-69s/2311/lib/ab.jar;md5;6f9b5a1696e0a8164210fbe6ac9f4ccf"
+      "deps/auto/127-69s/2311/lib/ab.jar;md5;6f9b5a1696e0a8164210fbe6ac9f4ccf"
      ]
     },
     {
@@ -18901,7 +18728,7 @@
      "key": "csp_search_Panda_易搜",
      "name": "🐷┃易搜┃网盘",
      "missing": [
-      "deps/auto/163-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/150-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
@@ -18922,14 +18749,14 @@
      "key": "csp_search_Panda_盘搜",
      "name": "🚃┃盘搜┃网盘2",
      "missing": [
-      "deps/auto/163-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/150-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
      "key": "csp_search_Panda_pansearch",
      "name": "🚢┃盘搜┃网盘",
      "missing": [
-      "deps/auto/163-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/150-51s/0124/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
@@ -18971,14 +18798,7 @@
      "key": "云盘登录",
      "name": "云盘登录",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
-     ]
-    },
-    {
-     "key": "巴士动漫",
-     "name": "巴士 • 动漫",
-     "missing": [
-      "deps/qist/jsm/jar/spider.jar;md5;8955438dfb72b640c1b1bb4e9c382dce"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -19304,7 +19124,7 @@
      "key": "HuangGuoAi",
      "name": "✨黄果短剧",
      "missing": [
-      "deps/auto/254-11s/Spiders-Lib/GM.jar;md5;8df3fb7b701f9fa5639444a0839c4afc"
+      "deps/auto/225-11s/Spiders-Lib/GM.jar;md5;8df3fb7b701f9fa5639444a0839c4afc"
      ]
     },
     {
@@ -19361,7 +19181,7 @@
      "key": "hipy_爱你短剧",
      "name": "爱你短剧",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/爱你短剧.js"
      ]
     },
@@ -19369,14 +19189,14 @@
      "key": "drpy_js_短剧网",
      "name": "短剧 | 短剧网[js]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
      "key": "hipy_短剧在线",
      "name": "短剧在线",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/短剧在线.js"
      ]
     },
@@ -19384,7 +19204,7 @@
      "key": "hipy_短剧天堂",
      "name": "短剧天堂",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d",
       "js/短剧天堂.js"
      ]
     },
@@ -19399,7 +19219,7 @@
      "key": "短劇",
      "name": "短劇",
      "missing": [
-      "deps/auto/200-36s/jar/custom_spider.jar;md5;ca7cf8ac2302fa00985a57e4e58124ab"
+      "deps/auto/184-36s/jar/custom_spider.jar;md5;ca7cf8ac2302fa00985a57e4e58124ab"
      ]
     },
     {
@@ -19413,7 +19233,7 @@
      "key": "秒播短剧",
      "name": "秒播短剧",
      "missing": [
-      "deps/auto/54-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
+      "deps/auto/53-145s/spider.jar;md5;6b0d0be123195c911e371f21e8e9cab0"
      ]
     },
     {
@@ -19477,7 +19297,7 @@
      "key": "hipy_星芽短剧[优]",
      "name": "🗐星芽短剧[优]",
      "missing": [
-      "deps/auto/38-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
+      "deps/auto/37-160s/jar/fmys.jar;md5;98e25197fce4b874343de7d40011de1d"
      ]
     },
     {
@@ -19519,21 +19339,21 @@
      "key": "qimao",
      "name": "七猫|短剧",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "manju",
      "name": "七猫漫|短剧",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "weiguan",
      "name": "围观|短剧",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -19547,7 +19367,7 @@
      "key": "haokan",
      "name": "好看|短剧",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -19561,7 +19381,7 @@
      "key": "河马",
      "name": "弹幕 | 河马[jar]",
      "missing": [
-      "deps/auto/25-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
+      "deps/auto/23-253s/jar/pg.jar;md5;711ab2f193083d2814783c3271a2da9b"
      ]
     },
     {
@@ -19575,21 +19395,21 @@
      "key": "xingya",
      "name": "星芽|短剧",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "juzhi",
      "name": "橘汁|软件",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
      "key": "hemabook",
      "name": "河马|听书",
      "missing": [
-      "deps/auto/55-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
+      "deps/auto/54-144s/spider/xhb_jar_604be9f0.jar;md5;604be9f0607d2683bb2d77d448b3d31f"
      ]
     },
     {
@@ -19612,14 +19432,14 @@
      "key": "葡萄剧场",
      "name": "码上👓猫-🍇┃短剧┃视频",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
      "key": "532短剧",
      "name": "码上👓猫-💓┃短剧┃视频",
      "missing": [
-      "deps/auto/58-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
+      "deps/auto/57-142s/box/tms/lib/pandaQ231115.jar;md5;cb2a84ff515a9d54fc7590bb56d62f04"
      ]
     },
     {
@@ -19640,7 +19460,7 @@
      "key": "996",
      "name": "🥃┃九六┃影视",
      "missing": [
-      "deps/auto/178-48s/2312/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
+      "deps/auto/165-48s/2312/PandaQ231205.jar;md5;9cc29f6286b2fe7910628852929c4bdb"
      ]
     },
     {
@@ -19981,7 +19801,7 @@
      "key": "黄豆短剧🔞",
      "name": "黄豆短剧🔞.py",
      "missing": [
-      "deps/auto/69-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
+      "deps/auto/66-129s/jar/custom_spider.jar;md5;d82c6d02d964df75c1e3eeabc9bdd6bc",
       "py/y/黄豆短剧🔞.py"
      ]
     },
@@ -20203,77 +20023,77 @@
      "key": "emby_4f53ba74",
      "name": "emby🎉9号",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_10662088",
      "name": "emby🎉Best",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_e430b18b",
      "name": "emby🎉Boot",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_85d68b41",
      "name": "emby🎉Byc",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_5c039746",
      "name": "emby🎉CN",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_9f08c400",
      "name": "emby🎉Cms",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_fbd174d1",
      "name": "emby🎉Fnas",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_b122450c",
      "name": "emby🎉Nix",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_8afe07a0",
      "name": "emby🎉Uhd",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_ad7ddc59",
      "name": "emby🎉Ver",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
      "key": "emby_b5b22564",
      "name": "emby🎉Vvv",
      "missing": [
-      "deps/auto/41-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
+      "deps/auto/40-154s/pkg/jar_a7d.jpg;md5;83e07fbdf15ceb9d57201bfbfe5ad818"
      ]
     },
     {
@@ -21772,80 +21592,80 @@
   "note": "产物 sha256 指纹（前 12 位）与字节数",
   "items": {
    "tvbox.json": {
-    "bytes": 1954714,
-    "sha256": "571e7460f865"
+    "bytes": 1823900,
+    "sha256": "1f07035d1c04"
    },
    "vod.json": {
-    "bytes": 1814411,
-    "sha256": "9d1be4d7fc03"
+    "bytes": 1685242,
+    "sha256": "c20b8f8d609f"
    },
    "live.json": {
     "bytes": 264,
     "sha256": "49a00f02c006"
    },
    "short.json": {
-    "bytes": 221999,
-    "sha256": "428eafa89e17"
+    "bytes": 215212,
+    "sha256": "df1da7720ad0"
    },
    "adult.json": {
-    "bytes": 119598,
-    "sha256": "167647a37d2b"
+    "bytes": 121875,
+    "sha256": "2c3770a8f73e"
    },
    "list.json": {
-    "bytes": 313491,
-    "sha256": "6dd1c70c0492"
+    "bytes": 281804,
+    "sha256": "e4d44e340f95"
    },
    "status.json": {
     "bytes": 498970,
     "sha256": "affee1a6eab9"
    },
    "checks.json": {
-    "bytes": 280641,
-    "sha256": "a43f5d4c77d3"
+    "bytes": 247666,
+    "sha256": "9ef5a4ba4cc8"
    },
    "lives/live.txt": {
-    "bytes": 83284,
-    "sha256": "9cbfeaaa50da"
+    "bytes": 83559,
+    "sha256": "d970c9e8c52b"
    },
    "lives/live_cctv.txt": {
-    "bytes": 22095,
-    "sha256": "3c320515474f"
+    "bytes": 21995,
+    "sha256": "f91a006105a1"
    },
    "lives/live_weishi.txt": {
-    "bytes": 19260,
-    "sha256": "6ced1a54f6dc"
+    "bytes": 19317,
+    "sha256": "d2188b550e98"
    },
    "lives/live_gangtai.txt": {
-    "bytes": 9447,
-    "sha256": "3d8e3502bc4f"
+    "bytes": 9339,
+    "sha256": "337634b573a4"
    },
    "lives/live_other.txt": {
-    "bytes": 32482,
-    "sha256": "f3dc1bc22e53"
+    "bytes": 32908,
+    "sha256": "1fd4a0a53bac"
    },
    "stores/duocang.json": {
-    "bytes": 351,
-    "sha256": "69e02b13ea9f"
+    "bytes": 347,
+    "sha256": "8aafdaa8f846"
    },
    "stores/cms.json": {
-    "bytes": 156797,
-    "sha256": "2804d563e6bd"
+    "bytes": 136393,
+    "sha256": "982819cb76d4"
    },
    "stores/app.json": {
-    "bytes": 53566,
-    "sha256": "bc9e0e7b8b57"
+    "bytes": 45543,
+    "sha256": "07fbd255317e"
    },
    "stores/pan.json": {
-    "bytes": 139431,
-    "sha256": "3e26eb1cbaa5"
+    "bytes": 129847,
+    "sha256": "bd6b98db5d9e"
    },
    "stores/csp.json": {
-    "bytes": 1437331,
-    "sha256": "07d7de5357e8"
+    "bytes": 1330652,
+    "sha256": "b1fce44bb156"
    },
    "stores/pan_ck.json": {
-    "bytes": 2327,
-    "sha256": "f364c075b934"
+    "bytes": 2328,
+    "sha256": "8757a50533f1"
    }
   }
  },
@@ -21925,6 +21745,12 @@
   {
    "name": "auto/16-374s",
    "sites": 374,
+   "http_ms": 0,
+   "grade": "完全可用"
+  },
+  {
+   "name": "auto/17-298s",
+   "sites": 298,
    "http_ms": 0,
    "grade": "完全可用"
   },

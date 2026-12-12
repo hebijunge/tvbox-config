@@ -1,91 +1,302 @@
 {
-  "spider": "../jar/custom_spider.jar",
+  "spider": "./spider.jar",
+  "logo": "",
   "lives": [
     {
-      "name": "MQiTV",
-      "api": "csp_MQiTV",
-      "ext": [
-        {
-          "name": "Hotel A",
-          "url": "https://127.0.0.1:4433"
-        },
-        {
-          "name": "Hotel B",
-          "url": "http://127.0.0.1"
-        }
-      ]
+      "name": "DG直播【点击此处切换直播源】",
+      "type": 0,
+      "playerType": 2,
+      "url": "http://1.94.31.214/live/live9/dgtv.txt"
     }
   ],
   "sites": [
     {
-      "key": "local",
-      "name": "Local",
+      "key": "豆瓣py",
+      "name": "💌┃影视导航[py]",
       "type": 3,
-      "api": "csp_Local",
+      "api": "./scripts/s01.js",
       "searchable": 0,
-      "changeable": 0
+      "filterable": 1
     },
     {
-      "key": "market",
-      "name": "Market",
+      "key": "聚合短剧",
+      "name": "🎬聚合丨短剧",
       "type": 3,
-      "api": "csp_Market",
-      "searchable": 0,
-      "changeable": 0,
-      "ext": "./market.json"
+      "api": "./scripts/s02.js",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
     },
     {
-      "key": "push_agent",
-      "name": "Push",
+      "key": "红豆短剧",
+      "name": "红豆短剧",
       "type": 3,
-      "api": "csp_Push",
-      "searchable": 0,
-      "changeable": 0,
-      "timeout": 60
+      "api": "./scripts/s03.py"
+    },
+    {
+      "key": "红果短剧",
+      "name": "红果短剧",
+      "type": 3,
+      "api": "./scripts/s04.py"
+    },
+    {
+      "key": "csp_T4_红果短剧_xxy",
+      "name": "果果短剧",
+      "type": 4,
+      "api": "https://api.uumnet.com/tvbox/php/nxduanju_xxy.php?token=nxyyds",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "袋鼠影视",
+      "name": "袋鼠秒播",
+      "type": 3,
+      "api": "./scripts/s06.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "荐片_js",
+      "name": "荐片秒播",
+      "api": "./scripts/s07.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "type": 3
+    },
+    {
+      "key": "片库影视",
+      "name": "片库秒播",
+      "type": 3,
+      "api": "./scripts/s08.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "猎手影视",
+      "name": "猎手秒播",
+      "type": 3,
+      "api": "./scripts/s09.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "金牌影院_js",
+      "name": "金牌秒播",
+      "type": 3,
+      "api": "./scripts/s10.js",
+      "changeable": 1
+    },
+    {
+      "key": "4k影视PY",
+      "name": "4k影视",
+      "type": 3,
+      "api": "./scripts/s11.py"
+    },
+    {
+      "key": "4KVM",
+      "name": "4KVM",
+      "type": 3,
+      "api": "./scripts/s12.py",
+      "changeable": 1
+    },
+    {
+      "key": "永乐影视_js",
+      "name": "永乐影视",
+      "type": 3,
+      "api": "./scripts/s13.py",
+      "changeable": 1
+    },
+    {
+      "key": "麦田影院",
+      "name": "麦田影院",
+      "type": 3,
+      "api": "./scripts/s14.py",
+      "changeable": 1
+    },
+    {
+      "key": "八戒影视",
+      "name": "八戒影视",
+      "type": 3,
+      "api": "./scripts/s15.py",
+      "changeable": 1
+    },
+    {
+      "key": "土豆浏览器",
+      "name": "土豆",
+      "type": 3,
+      "api": "./scripts/s16.py",
+      "changeable": 1
+    },
+    {
+      "key": "哇哇",
+      "name": "哇哇",
+      "type": 3,
+      "api": "./scripts/s17.py",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
+      "changeable": 1
+    },
+    {
+      "key": "测试v4",
+      "name": "测试V4",
+      "type": 3,
+      "api": "./scripts/s18.py",
+      "ext": "http://v.2video.cc"
+    },
+    {
+      "key": "华数",
+      "name": "华数┃影视",
+      "type": 3,
+      "api": "./scripts/s19.py",
+      "changeable": 1
+    },
+    {
+      "key": "jsnz_采集",
+      "name": "👖采集",
+      "type": 3,
+      "api": "./scripts/s20.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "jsnz_磁力",
+      "name": "👖磁力",
+      "type": 3,
+      "api": "./scripts/s21.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "jsnz_4k",
+      "name": "👖4k",
+      "type": 3,
+      "api": "./scripts/s22.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "jsnz_APP",
+      "name": "👖APP",
+      "type": 3,
+      "api": "./scripts/s23.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "jsnz_PY",
+      "name": "👖PY",
+      "type": 3,
+      "api": "./scripts/s24.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "jsnz_JS",
+      "name": "👖JS",
+      "type": 3,
+      "api": "./scripts/s25.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "jsnz_T4",
+      "name": "👖T4",
+      "type": 4,
+      "api": "https://banyeomni.780420.xyz:17777/api/tvbox/source/2097848348508688384?token=banye666",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
     }
   ],
-  "doh": [
+  "parses": [
     {
-      "name": "Google",
-      "url": "https://dns.google/dns-query",
-      "ips": [
-        "8.8.4.4",
-        "8.8.8.8"
-      ]
+      "name": "解析聚合",
+      "type": 3,
+      "url": "Web"
     },
     {
-      "name": "Cloudflare",
-      "url": "https://cloudflare-dns.com/dns-query",
-      "ips": [
-        "1.1.1.1",
-        "1.0.0.1",
-        "2606:4700:4700::1111",
-        "2606:4700:4700::1001"
-      ]
-    }
-  ],
-  "rules": [
-    {
-      "name": "sniffer",
-      "hosts": [
-        "api.52wyb.com"
-      ],
-      "regex": [
-        "m3u8?pt=m3u8"
-      ]
+      "name": "蓝光速解①",
+      "type": "1",
+      "url": "https://coffee.1ljx.com:32000/api/?key=36d3e7f8-f971-44a7-9063-5db4f218491d&url="
     },
     {
-      "name": "click",
-      "hosts": [
-        "www.maolvys.com"
-      ],
-      "script": [
-        "document.getElementsByClassName('swal-button swal-button--confirm')[0].click()"
-      ]
+      "name": "蓝光速解②",
+      "type": "1",
+      "url": "http://jx.wuleiyun.com/api/?key=QKFoRFrnfBOayqwhn8&url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇异",
+          "iqiyi",
+          "youku",
+          "优酷",
+          "bilibili",
+          "哔哩哔哩",
+          "yk",
+          "mgtv",
+          "芒果"
+        ]
+      }
+    },
+    {
+      "name": "777",
+      "type": 0,
+      "url": "https://www.huaqi.live/?url="
+    },
+    {
+      "name": "jsonplayer",
+      "type": 0,
+      "url": "https://jx.jsonplayer.com/player/?url="
+    },
+    {
+      "name": "xmflv",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url="
     }
   ],
-  "ads": [
-    "static-mozai.4gtv.tv",
-    "s3t3d2y8.afcdn.net"
+  "flags": [
+    "youku",
+    "tudou",
+    "qq",
+    "qiyi",
+    "iqiyi",
+    "leshi",
+    "letv",
+    "sohu",
+    "imgo",
+    "mgtv",
+    "bilibili",
+    "pptv",
+    "PPTV",
+    "migu"
   ]
 }

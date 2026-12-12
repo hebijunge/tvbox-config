@@ -1,408 +1,283 @@
 {
-  "spider": "",
-  "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/icons/kishuto-live.gif?d=20261212",
-  "icon": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/icons/kishuto-live.gif?d=20261212",
+  "name": "自动测活源",
+  "note": "2026-12-09 10:02 (CST) 自动抓取+测活生成。判定：列表返回合法 JSON 且有数据、详情能解析出播放地址；搜索只加分不淘汰。抓取源：固定池 22 个、清单 1 份、仓库 7 个，去重后 197 个候选。已按排除名单跳过 5 个：bfzy、lzi、subo、dyttzy、uku。",
   "sites": [
     {
-      "key": "Kishuto",
-      "name": "Kishuto 聚合",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261117.181436/Kishuto.py",
+      "key": "wujin",
+      "name": "无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
+      "ext": "",
+      "categories": [
+        "综艺",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "美国剧"
+      ]
     },
     {
-      "key": "xifan_dm",
-      "name": "稀饭动漫",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261111.231907/xifan.py",
+      "key": "ffzy",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "lines": [
-          "xf"
-        ],
-        "detail_budget": 3
-      }
+      "ext": "",
+      "categories": [
+        "动漫片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧"
+      ]
     },
     {
-      "key": "dmghg",
-      "name": "动漫共和",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261119.014513/dmghg.py",
+      "key": "guangsu",
+      "name": "光速资源",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
+      "ext": "",
+      "categories": [
+        "电影",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "剧情片",
+        "恐怖片",
+        "战争片",
+        "大陆剧",
+        "欧美剧",
+        "港澳剧",
+        "韩剧"
+      ]
     },
     {
-      "key": "muou",
-      "name": "木偶「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/muou.py",
+      "key": "jyzy",
+      "name": "金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
+      "ext": "",
+      "categories": [
+        "电影",
+        "欧美剧",
+        "香港剧",
+        "韩剧",
+        "日剧",
+        "马泰剧",
+        "伦理片",
+        "动作片",
+        "爱情片",
+        "喜剧片",
+        "科幻片",
+        "恐怖片"
+      ]
     },
     {
-      "key": "wanou",
-      "name": "玩偶「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/wanou.py",
+      "key": "bdzy",
+      "name": "百度云资源",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
+      "ext": "",
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "大陆剧",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "港澳剧"
+      ]
     },
     {
-      "key": "duoduo",
-      "name": "多多「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/duoduo.py",
+      "key": "zuid",
+      "name": "最大资源",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
+      "ext": "",
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "港剧"
+      ]
     },
     {
-      "key": "ouge",
-      "name": "欧歌「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/ouge.py",
+      "key": "新浪资源",
+      "name": "新浪资源",
+      "type": 1,
+      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
+      "ext": "",
+      "categories": [
+        "电影",
+        "纪录片",
+        "动作片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "剧情片",
+        "恐怖片",
+        "喜剧片",
+        "大陆剧",
+        "港澳剧",
+        "台湾剧"
+      ]
     },
     {
-      "key": "erxiao",
-      "name": "二小「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/erxiao.py",
+      "key": "红牛资源",
+      "name": "红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
+      "ext": "",
+      "categories": [
+        "电影",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "港澳剧",
+        "日剧",
+        "欧美剧"
+      ]
     },
     {
-      "key": "huban",
-      "name": "虎斑「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/huban.py",
+      "key": "豪华资源",
+      "name": "豪华资源",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
+      "ext": "",
+      "categories": [
+        "电影",
+        "欧美剧",
+        "香港剧",
+        "韩剧",
+        "日剧",
+        "马泰剧",
+        "伦理片",
+        "动作片",
+        "爱情片",
+        "喜剧片",
+        "科幻片",
+        "恐怖片"
+      ]
     },
     {
-      "key": "kuaiying",
-      "name": "快映「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/kuaiying.py",
+      "key": "虎牙资源",
+      "name": "虎牙资源",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
+      "ext": "",
+      "categories": [
+        "电视剧",
+        "电影",
+        "欧美剧",
+        "香港剧",
+        "韩剧",
+        "日剧",
+        "马泰剧",
+        "伦理片",
+        "动作片",
+        "爱情片",
+        "喜剧片",
+        "科幻片"
+      ]
     },
     {
-      "key": "huajuan",
-      "name": "花卷「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/huajuan.py",
+      "key": "极速资源",
+      "name": "影视 • 极速[直连]",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
+      "ext": "",
+      "categories": [
+        "电影",
+        "欧美剧",
+        "香港剧",
+        "韩剧",
+        "日剧",
+        "马泰剧",
+        "伦理片",
+        "动作片",
+        "爱情片",
+        "喜剧片",
+        "科幻片",
+        "恐怖片"
+      ]
     },
     {
-      "key": "kuafu",
-      "name": "夸父「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/kuafu.py",
+      "key": "优质资源库",
+      "name": "优质资源库",
+      "type": 1,
+      "api": "https://api.yzzy-api.com/inc/api_mac10.php",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "夸父cookie": ""
-      }
-    },
-    {
-      "key": "pan123",
-      "name": "123「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/pan123.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "123cookie": ""
-      }
-    },
-    {
-      "key": "kaka",
-      "name": "卡卡「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/kaka.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
-    },
-    {
-      "key": "jike",
-      "name": "即刻「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/jike.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96"
-      }
-    },
-    {
-      "key": "zhinan",
-      "name": "指南「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/zhinan.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96"
-      }
-    },
-    {
-      "key": "shuangxing",
-      "name": "双星「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/shuangxing.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96"
-      }
-    },
-    {
-      "key": "aipan",
-      "name": "爱盼「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/aipan.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96"
-      }
-    },
-    {
-      "key": "mipan",
-      "name": "觅盘「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/mipan.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96"
-      }
-    },
-    {
-      "key": "qupan",
-      "name": "趣盘「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/qupan.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96"
-      }
-    },
-    {
-      "key": "pansou",
-      "name": "盘搜「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/pansou.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96"
-      }
-    },
-    {
-      "key": "pansou2",
-      "name": "盘搜2「免扫网盘」",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261125.224800/pansou2.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "ext": {
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96"
-      }
-    },
-    {
-      "key": "lieshou",
-      "name": "猎手影视",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261120.172256/lieshou.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "mifun",
-      "name": "MiFun动漫",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/tv/20261120.172256/mifun.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
+      "ext": "",
+      "categories": [
+        "连续剧",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "台湾剧",
+        "韩国剧",
+        "欧美剧"
+      ]
     }
-  ],
-  "parses": [
-    {
-      "name": "聚合",
-      "type": 3,
-      "url": "Web"
-    }
-  ],
-  "flags": [
-    "youku",
-    "qq",
-    "iqiyi",
-    "qiyi",
-    "letv",
-    "sohu",
-    "tudou",
-    "pptv",
-    "mgtv",
-    "wasu",
-    "bilibili"
   ],
   "lives": [
     {
-      "name": "默认直播",
+      "name": "中文直播源·每日更新（m3u）",
       "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/Py-Online/live.m3u",
-      "playerType": 0,
-      "ua": "",
-      "epg": "",
-      "logo": ""
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/meirichao/tvbox-pipeline/main/live/result.m3u"
+    },
+    {
+      "name": "公开直播源·IPv4（txt）",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.txt"
     }
-  ]
+  ],
+  "parses": []
 }
