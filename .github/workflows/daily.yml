@@ -242,6 +242,11 @@ jobs:
         continue-on-error: true
         run: python scripts/pack_local.py || true
 
+      - name: 生成分客户端版本（dist：推荐/画质池每日重建，state/quality_pools.json 为事实源）
+        # 离线、无网络：按 sites_state 做存活校验，剔除死源并写 state/dist_build_report.json；
+        # 全量/SD 暂按上版复制（Stage 2 再接 probe 证据重建）。
+        run: python scripts/build_dist_versions.py
+
       - name: 成人零泄漏门禁（P0-2 一票否决，exit 2 阻断提交）
         # 规则库从 live_aggregate 常量导出（rules/*.json），实跑扫描 tvbox/vod/live/short/
         # list/lives/stores/packs/state 等常规产物，命中成人关键词/域名黑名单/源模式即
@@ -270,7 +275,7 @@ jobs:
           # P2-3 方案B（取消 list.json）：从 git add / Release 附件 / Pages 白名单三处移除；
           # fetch_merge.py L4470 注释由 Agent A 负责（本侧不动产出脚本）。公告过渡期 README 已标注。
           git add tvbox.json tvbox_recommended.json vod.json live.json short.json adult.json status.json checks.json README.md \
-                  raw/ raw-vod/ \
+                  raw/ raw-vod/ dist/ \
                   index.html lives/ state/ candidate_upstreams.json deps/ stores/ probe/ radar/ exports/
           # pack_report.json / drpy-sandbox 仅在对应步骤成功时存在，防缺失阻断提交
           [ -f packs/pack_report.json ] && git add packs/pack_report.json || true

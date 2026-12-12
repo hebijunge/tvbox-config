@@ -1,0 +1,82 @@
+# -*- coding: utf-8 -*-
+"""build_dist_versions：池重建、存活剔除、客户端一致性。"""
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRIPT = os.path.join(ROOT, "scripts", "build_dist_versions.py")
+CLIENTS = ["tvbox", "yingcang", "fongmi", "ok", "picktv", "zyplayer", "marcomovie"]
+
+
+def dump(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def site(key, api):
+    return {"key": key, "name": key, "type": 1, "api": api, "searchable": 1,
+            "quickSearch": 1, "filterable": 1, "group": "综合-采集站"}
+
+
+class BuildDistTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        r = self.tmp.name
+        dump(os.path.join(r, "state", "quality_pools.json"), {
+            "audited_at": "2026-12-12",
+            "recommended": [{"key": "a", "api": "https://a.example/api"},
+                            {"key": "b", "api": "https://b.example/api", "name": "B站"}],
+            "p1080": [{"key": "c", "api": "https://c.example/api"},
+                      {"key": "d", "api": "https://d.example/api"}],
+            "p720": [{"key": "e", "api": "https://e.example/api"},
+                     {"key": "f", "api": "https://f.example/api"}],
+        })
+        dump(os.path.join(r, "tvbox.json"), {"sites": [
+            site("a", "https://a.example/api"), site("c", "https://c.example/api"),
+            site("d", "https://d.example/api"), site("f", "https://f.example/api")]})
+        dump(os.path.join(r, "state", "sites_state.json"), {"c": {"removed": True, "fails": 0}})
+        dump(os.path.join(r, "dist", "video", "video-full.json"), {"sites": [{"key": "full1"}]})
+        dump(os.path.join(r, "dist", "ecosystems", "tvbox", "video-sd.json"),
+             {"sites": [{"key": "sd1"}]})
+        dump(os.path.join(r, "dist", "ecosystems", "index.json"),
+             {"clients": {c: {"counts": {}} for c in CLIENTS}})
+        dump(os.path.join(r, "dist", "versions.json"), {"notes": []})
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_rebuild_pools_and_drop_dead(self):
+        r = self.tmp.name
+        p = subprocess.run([sys.executable, SCRIPT, "--root", r],
+                           capture_output=True, text=True)
+        self.assertEqual(p.returncode, 0, p.stderr)
+        rec = json.load(open(os.path.join(r, "dist", "ecosystems", "tvbox",
+                                          "video-recommended.json"), encoding="utf-8"))
+        self.assertEqual([s["key"] for s in rec["sites"]], ["a", "b"])
+        self.assertEqual(rec["sites"][1]["name"], "B站")
+        p1080 = json.load(open(os.path.join(r, "dist", "ecosystems", "tvbox",
+                                            "video-1080p.json"), encoding="utf-8"))
+        self.assertEqual([(s["name"], s["key"]) for s in p1080["sites"]], [("1080P①", "d")])
+        p720 = json.load(open(os.path.join(r, "dist", "ecosystems", "tvbox",
+                                           "video-720p.json"), encoding="utf-8"))
+        self.assertEqual([s["key"] for s in p720["sites"]], ["e", "f"])
+        rep = json.load(open(os.path.join(r, "state", "dist_build_report.json"), encoding="utf-8"))
+        self.assertIn({"group": "p1080", "key": "c", "reason": "verdict_dead"}, rep["dropped"])
+        idx = json.load(open(os.path.join(r, "dist", "ecosystems", "index.json"), encoding="utf-8"))
+        self.assertEqual(idx["clients"]["tvbox"]["counts"],
+                         {"recommended": 2, "full": 1, "q1080": 1, "q720": 2, "qsd": 1})
+        # 7 客户端产物语义一致
+        for name in ("video-recommended.json", "video-1080p.json", "video-720p.json",
+                     "video-full.json", "video-sd.json"):
+            bodies = {json.dumps(json.load(open(os.path.join(r, "dist", "ecosystems", c, name),
+                                              encoding="utf-8")), sort_keys=True)
+                      for c in CLIENTS}
+            self.assertEqual(len(bodies), 1, name)
+
+
+if __name__ == "__main__":
+    unittest.main()

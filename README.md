@@ -106,8 +106,9 @@ tvbox.json / vod.json …   旧版全量配置
 
 ## 更新方式
 
-- 当前 `dist/` 与 `sources/cms/` 由 `scripts/build_cms_catalog.py`、`build_video_versions.py`、`build_ecosystem_versions.py` 基于 2026-12-09 实测证据生成。
-- 旧版 `tvbox.json` / `vod.json` / `live.json` / `exports/` 仍由每日 CI 管线维护；新分客户端版本尚未并入每日自动重建，当前为固定快照。
+- **推荐版 / 1080P / 720P**：由每日 CI 调用 `scripts/build_dist_versions.py`，以 `state/quality_pools.json`（质量审计事实源）重建，并按 `state/sites_state.json` 剔除死源，报告见 `state/dist_build_report.json`；全量与 SD 暂按上版复制（Stage 2 接入 probe 证据重建）。
+- 旧版 `tvbox.json` / `vod.json` / `live.json` / `exports/` 仍由每日 CI 管线维护。
+- 画质池的实测证据与刷新记录见 `docs/quality-audit-20261212.md`。
 - Pages 发布：`.github/workflows/pages.yml` 自动发布 `dist/ecosystems` 与订阅页；修改 `dist/**` 或 `ecosystems/**` 会触发。
 
 ## 旧版订阅（兼容保留）
