@@ -1,0 +1,798 @@
+{
+  "sites": [
+    {
+      "id": "liangzi",
+      "name": "量子",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "量子",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "dependency_id": null,
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "liangzi",
+        "name": "量子",
+        "type": 1,
+        "api": "https://cj.lziapi.com/api.php/provide/vod/",
+        "searchable": 1,
+        "categories": [
+          "动作片",
+          "喜剧片",
+          "爱情片",
+          "科幻片",
+          "恐怖片",
+          "剧情片",
+          "战争片",
+          "国产剧",
+          "香港剧",
+          "韩国剧",
+          "欧美剧",
+          "记录片",
+          "台湾剧",
+          "日本剧",
+          "海外剧",
+          "泰国剧"
+        ]
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "trial_primary_for": [
+        "movies"
+      ]
+    },
+    {
+      "id": "jinchan",
+      "name": "金蝉",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "status": "isolated",
+      "upstream": "qist/tvbox",
+      "upstream_key": "金蝉采集",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 1,
+      "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+      "dependency_id": null,
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": false,
+      "trial_entry": {
+        "key": "jinchan",
+        "name": "金蝉",
+        "type": 1,
+        "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "changeable": 1,
+        "playerType": 2
+      },
+      "playback_feedback": {
+        "result": "fail",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "health_managed": false,
+      "isolation_reason": "user_reported_playback_failure",
+      "reenable_requires_user_retest": true
+    },
+    {
+      "id": "tsukimi",
+      "name": "赏月动漫",
+      "categories": [
+        "anime"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "赏月动漫",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_AnimeTsukimi",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "tsukimi",
+        "name": "赏月动漫",
+        "type": 3,
+        "api": "csp_AnimeTsukimi"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "trial_primary_for": [
+        "anime"
+      ],
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "xifan",
+      "name": "稀饭动漫",
+      "categories": [
+        "anime"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "稀饭动漫",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_AnimeXifan",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "xifan",
+        "name": "稀饭动漫",
+        "type": 3,
+        "api": "csp_AnimeXifan"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "hongguo",
+      "name": "红果短剧",
+      "categories": [
+        "short"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "红果短剧",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/8bf7774a45f005d5ac490045d58eb37a173b2f88/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
+      "dependency_id": "qist-python",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "hongguo",
+        "name": "红果短剧",
+        "type": 3,
+        "api": "https://raw.githubusercontent.com/qist/tvbox/8bf7774a45f005d5ac490045d58eb37a173b2f88/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
+        "genre": "shortdrama"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "trial_primary_for": [
+        "short"
+      ],
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "qimao",
+      "name": "七猫短剧",
+      "categories": [
+        "short"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "七猫短剧",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_ShortQimao",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "qimao",
+        "name": "七猫短剧",
+        "type": 3,
+        "api": "csp_ShortQimao",
+        "genre": "shortdrama"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "kanju",
+      "name": "看剧",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "看剧",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_KanJuAI",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "kanju",
+        "name": "看剧",
+        "type": 3,
+        "api": "csp_KanJuAI"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "trial_primary_for": [
+        "series"
+      ],
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "dongpian",
+      "name": "懂片",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "懂片",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_DongPian",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "dongpian",
+        "name": "懂片",
+        "type": 3,
+        "api": "csp_DongPian"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "xingchen",
+      "name": "星辰影视",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "status": "isolated",
+      "upstream": "qist/tvbox",
+      "upstream_key": "星辰影视",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_XingChen",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": false,
+      "trial_entry": {
+        "key": "xingchen",
+        "name": "星辰影视",
+        "type": 3,
+        "api": "csp_XingChen"
+      },
+      "playback_feedback": {
+        "result": "fail",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "health_managed": false,
+      "isolation_reason": "user_reported_playback_failure",
+      "reenable_requires_user_retest": true
+    },
+    {
+      "id": "duboku",
+      "name": "独播影视",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "独播影视",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_Duboku",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "duboku",
+        "name": "独播影视",
+        "type": 3,
+        "api": "csp_Duboku"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "guazi",
+      "name": "瓜子影视",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "瓜子影视",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_Gz360",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "guazi",
+        "name": "瓜子影视",
+        "type": 3,
+        "api": "csp_Gz360"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "ikanbot",
+      "name": "爱看机器人",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "爱看机器人",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_Ikanbot",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "ikanbot",
+        "name": "爱看机器人",
+        "type": 3,
+        "api": "csp_Ikanbot",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "hanquan",
+      "name": "韩圈",
+      "categories": [
+        "series"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "韩圈",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_Hxq",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "hanquan",
+        "name": "韩圈",
+        "type": 3,
+        "api": "csp_Hxq",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "web1905",
+      "name": "1905电影",
+      "categories": [
+        "movies"
+      ],
+      "status": "isolated",
+      "upstream": "qist/tvbox",
+      "upstream_key": "1905",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_Web1905",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": false,
+      "trial_entry": {
+        "key": "web1905",
+        "name": "1905电影",
+        "type": 3,
+        "api": "csp_Web1905",
+        "searchable": 1,
+        "quickSearch": 0,
+        "filterable": 0
+      },
+      "playback_feedback": {
+        "result": "fail",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "health_managed": false,
+      "isolation_reason": "user_reported_playback_failure",
+      "reenable_requires_user_retest": true
+    },
+    {
+      "id": "bashi",
+      "name": "巴士动漫",
+      "categories": [
+        "anime"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "巴士动漫",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_AnimeBashi",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "bashi",
+        "name": "巴士动漫",
+        "type": 3,
+        "api": "csp_AnimeBashi"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "giri",
+      "name": "吉里动漫",
+      "categories": [
+        "anime"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "吉里动漫",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_AnimeGiri",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "giri",
+        "name": "吉里动漫",
+        "type": 3,
+        "api": "csp_AnimeGiri"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "huazi",
+      "name": "花子动漫",
+      "categories": [
+        "anime"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "花子动漫",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_AnimeHuazi",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "huazi",
+        "name": "花子动漫",
+        "type": 3,
+        "api": "csp_AnimeHuazi"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "hema",
+      "name": "河马短剧",
+      "categories": [
+        "short"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "河马短剧",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_ShortHema",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "hema",
+        "name": "河马短剧",
+        "type": 3,
+        "api": "csp_ShortHema",
+        "genre": "shortdrama"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "weiguan",
+      "name": "围观短剧",
+      "categories": [
+        "short"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "围观短剧",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_ShortWeiguan",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "weiguan",
+        "name": "围观短剧",
+        "type": 3,
+        "api": "csp_ShortWeiguan",
+        "genre": "shortdrama"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "haokan",
+      "name": "好看短剧",
+      "categories": [
+        "short"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "好看短剧",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_ShortHaokan",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "haokan",
+        "name": "好看短剧",
+        "type": 3,
+        "api": "csp_ShortHaokan",
+        "genre": "shortdrama"
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "yiqi",
+      "name": "一起影视",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "status": "trial_verified",
+      "upstream": "qist/tvbox",
+      "upstream_key": "一起影视",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_AppYQK",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": true,
+      "trial_entry": {
+        "key": "yiqi",
+        "name": "一起影视",
+        "type": 3,
+        "api": "csp_AppYQK",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 0
+      },
+      "playback_feedback": {
+        "result": "ok",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "release_retest_required": true,
+      "release_ref": "8bf7774a45f005d5ac490045d58eb37a173b2f88"
+    },
+    {
+      "id": "changzhang",
+      "name": "厂长影视",
+      "categories": [
+        "movies"
+      ],
+      "status": "isolated",
+      "upstream": "qist/tvbox",
+      "upstream_key": "厂长影视",
+      "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8",
+      "type": 3,
+      "api": "csp_Czsapp",
+      "dependency_id": "qist-spider",
+      "authorization_reviewed": false,
+      "security_reviewed": false,
+      "compatibility_reviewed": false,
+      "approved": false,
+      "playback_verified": false,
+      "trial_entry": {
+        "key": "changzhang",
+        "name": "厂长影视",
+        "type": 3,
+        "api": "csp_Czsapp",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "ext": "https://www.4kcz.com"
+      },
+      "playback_feedback": {
+        "result": "fail",
+        "reported_on": "2026-11-25",
+        "source": "user_fongmi",
+        "upstream_ref": "f3718ef6811fc7fcf0ef4c12227618dbefebfcd8"
+      },
+      "health_managed": false,
+      "isolation_reason": "user_reported_playback_failure",
+      "reenable_requires_user_retest": true
+    }
+  ]
+}
