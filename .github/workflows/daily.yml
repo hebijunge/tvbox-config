@@ -247,6 +247,12 @@ jobs:
         # 报告写 state/dist_build_report.json。SD 暂按上版复制。
         run: python scripts/build_dist_versions.py
 
+      - name: dist 池下限检查（不足自动开 issue，恢复自动关闭；不阻断发布）
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/dist_health_alert.py
+
       - name: 成人零泄漏门禁（P0-2 一票否决，exit 2 阻断提交）
         # 规则库从 live_aggregate 常量导出（rules/*.json），实跑扫描 tvbox/vod/live/short/
         # list/lives/stores/packs/state 等常规产物，命中成人关键词/域名黑名单/源模式即

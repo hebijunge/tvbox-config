@@ -1,0 +1,42 @@
+name: quality-audit
+# 周度质量审计（CMS 主线）：搜索/详情/播放 + HLS SPS / MP4 moov 实测，
+# 刷新 state/quality_pools.json（推荐/1080P/720P）并留证 state/quality_audit.json。
+# CSP/DRPY 的画质实测需要真机/沙箱，仍由本地设备审计后提交。
+on:
+  schedule:
+    - cron: "0 3 * * 0"   # 每周日 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: quality-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 审计并刷新池（限 60 个候选，8 并发）
+        run: python scripts/quality_audit.py --limit 60 --workers 8
+      - name: 提交并推送（有变更时）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/quality_pools.json state/quality_audit.json
+          if git diff --cached --quiet; then
+            echo "本轮审计无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(quality): 周度审计刷新画质池 $(date -u +%F)"
+          git pull --rebase -X theirs origin main || { git rebase --abort; git fetch origin main; git rebase origin/main; }
+          git push || (git pull --rebase -X theirs origin main && git push)

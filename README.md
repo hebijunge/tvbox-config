@@ -108,6 +108,8 @@ tvbox.json / vod.json …   旧版全量配置
 
 - **推荐版 / 1080P / 720P**：由每日 CI 调用 `scripts/build_dist_versions.py`，以 `state/quality_pools.json`（质量审计事实源）重建，并按 `state/sites_state.json` 剔除死源，报告见 `state/dist_build_report.json`；全量版按 `probe/csp_probe`（CSP C3+）与 `probe/drpy_probe`（DRPY D3+）逐站校验、同位补血；SD 暂按上版复制。
 - 旧版 `tvbox.json` / `vod.json` / `live.json` / `exports/` 仍由每日 CI 管线维护。
+- **周度审计**：`quality-audit.yml` 每周日实测 CMS 候选并刷新 `state/quality_pools.json`（留证 `state/quality_audit.json`）；CSP/DRPY 画质实测仍由本地设备审计后提交。
+- **池下限告警**：每日构建后 `dist_health_alert.py` 检查推荐/1080P/720P 数量，不足自动开 issue，恢复自动关闭。
 - 画质池的实测证据与刷新记录见 `docs/quality-audit-20261212.md`。
 - Pages 发布：`.github/workflows/pages.yml` 自动发布 `dist/ecosystems` 与订阅页；修改 `dist/**` 或 `ecosystems/**` 会触发。
 
