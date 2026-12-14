@@ -1,94 +1,33 @@
 {
+  "spider": "file://Download/custom_spider.jar",
   "sites": [
     {
-      "key": "JavaDemo",
-      "name": "Java 完整範例",
+      "key": "one",
+      "name": "One",
       "type": 3,
-      "api": "csp_Demo",
-      "lang": "zh-TW",
+      "api": "csp_Csp",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      },
-      "ext": {
-        "image_base": "",
-        "web_url": "https://example.com/",
-        "cookie_name": "session_id"
-      }
+      "changeable": 1,
+      "ext": "file://Download/one.json"
     },
     {
-      "key": "PythonDemo",
-      "name": "Python 完整範例",
+      "key": "two",
+      "name": "Two",
       "type": 3,
-      "api": "./python/spider.py",
-      "lang": "zh-TW",
+      "api": "csp_Csp",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      },
-      "ext": {
-        "image_base": "",
-        "web_url": "https://example.com/",
-        "cookie_name": "session_id"
-      }
+      "changeable": 1,
+      "ext": "file://Download/two.json"
     },
     {
-      "key": "QuickJSDemo",
-      "name": "QuickJS 完整範例",
+      "key": "extend",
+      "name": "Extend",
       "type": 3,
-      "api": "./javascript/spider.js",
-      "lang": "zh-TW",
+      "api": "csp_Csp",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      },
-      "ext": {
-        "image_base": "",
-        "web_url": "https://example.com/",
-        "cookie_name": "session_id"
-      }
-    }
-  ],
-  "spider": "../jar/custom_spider.jar",
-  "lives": [
-    {
-      "name": "Java 完整範例",
-      "api": "csp_Demo",
-      "ext": {
-        "image_base": "",
-        "web_url": "https://example.com/",
-        "cookie_name": "session_id"
-      }
-    },
-    {
-      "name": "Python 完整範例",
-      "api": "./python/spider.py",
-      "ext": {
-        "image_base": "",
-        "web_url": "https://example.com/",
-        "cookie_name": "session_id"
-      }
-    },
-    {
-      "name": "QuickJS 完整範例",
-      "api": "./javascript/spider.js",
-      "ext": {
-        "image_base": "",
-        "web_url": "https://example.com/",
-        "cookie_name": "session_id"
-      }
+      "changeable": 1,
+      "ext": "file://Download/extend.json",
+      "jar": "file://Download/extend.jar"
     }
   ]
 }

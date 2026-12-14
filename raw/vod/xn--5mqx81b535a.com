@@ -1,11 +1,11 @@
 {
-  "spider": "http://47.120.41.246:8025/vip/jar/lubin.php",
-    "wallpaper": "https://动态壁纸.饭.eu.org/",
+  "spider": "http://118.89.172.248:8025/jar/tan2.php",
+  "wallpaper": "https://动态壁纸.饭.eu.org/",
   "lives": [
     {
       "name": "平台直播",
       "type": 0,
-      "url": "http://47.120.41.246:8025/vip/jar/zb.php",
+      "url": "http://118.89.172.248:8025/jar/zb.php",
       "playerType": 1
     },
     {
@@ -21,572 +21,420 @@
     }
   ],
   "sites": [
+    
     {
       "key": "drpy_js_豆瓣",
-      "name": "💥最新软件接口获取❤Link3.cc/uuccc❤",
+      "name": "💥最新软件接口❤Link3.cc/uuccc❤💥",
       "type": 3,
       "api": "csp_Douban",
-      "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
-      "jar": "http://47.120.41.246:8025/vip/jar/tan.php"
+      "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json"
     },
+
     {
-      "key": "配置中心",
-      "name": "⚙️┃配置┃中心⚙️",
+      "key": "JianSou",
+      "name": "💖┃简搜┃4K💖",
       "type": 3,
-      "api": "csp_Config",
-      "searchable": 0,
-      "changeable": 0,
-      "indexs": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
+      "api": "csp_JianSou",
+      "searchable": 1,
+      "filterable": 0,
+      "ext": {
+        "site": "http://118.89.172.248:8000",
+        "type": 0,
+        "name": " 简搜"
       }
     },
     {
-      "key": "本地",
-      "name": "📁本地┃视频",
-      "type": 3,
-      "api": "csp_LocalFile"
-    },
-    
-    {
-      "key": "至臻",
+      "key": "ZhiZhenPanCms",
       "name": "💖┃至臻┃4K💖",
       "type": 3,
-      "api": "csp_PanWebShare",
+      "api": "csp_PanCms",
       "searchable": 1,
-      "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "http://103.231.12.104:22776"
-        ]
-      },
-      "hide": 1
+      "ext": "{\"site\":[\"http://118.89.172.248:22776\"],\"name\":\"网盘CMS\"}"
     },
     
     {
-      "key": "玩偶哥哥",
+      "key": "hjzhencai",
+      "name": "💖┃花卷┃4K💖",
+      "type": 3,
+      "api": "csp_HjZhenCai",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\"}"
+    },
+    {
+      "key": "csp_Wogg",
       "name": "💖┃玩偶┃4K💖",
       "type": 3,
-      "api": "csp_Wogg",
-      "searchable": 1,
+      "api": "csp_WoggSite",
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://www.wogg.net",
-          "https://wogg.xxooo.cf",
-          "https://woggpan.xxooo.cf"
-        ]
-      },
-      "hide": 1
+      "timeout": 15,
+      "changeable": 0,
+      "ext": "ewogICJzaXRlX3VybHMiOiBbCiAgICAiaHR0cHM6Ly93d3cud29nZy5saXZlIiwKICAgICJodHRwczovL3dvZ2dwYW4uMzMzMjMyLnh5ei8iLAogICAgImh0dHBzOi8vd3d3LndvZ2cubmV0IgogIF0sCiAgInRva2VuIjogIiIsCiAgInVjQ29va2llIjogIiIsCiAgInF1YXJrQ29va2llIjogIiIKfQ=="
     },
-
+    
     {
-      "key": "木偶",
+      "key": "MuouPanCms",
       "name": "💖┃木偶┃4K💖",
       "type": 3,
-      "api": "csp_PanWebShare",
+      "api": "csp_PanCms",
       "searchable": 1,
-      "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://www.muoua.top",
-          "https://666.666291.xyz",
-          "https://333.333291.xyz",
-          "https://www.muou.asia"
-        ]
-      },
-      "hide": 1
+      "ext": "{\"site\":[\"https://www.muoua.top\",\"https://666.666291.xyz\",\"https://333.333291.xyz\",\"https://www.muou.asia\"],\"name\":\"网盘CMS\"}"
     },
     {
-      "key": "蜡笔",
-      "name": "💖┃蜡笔┃4K💖",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "http://www.xiaocgege.shop",
-          "http://xiaocge.fun",
-          "http://feimo.fun",
-          "http://xiaocgege.shop"
-        ]
-      },
-      "hide": 1
-    },
-    {
-      "key": "多多",
+      "key": "DuoPanCms",
       "name": "💖┃多多┃4K💖",
       "type": 3,
-      "api": "csp_PanWebShare",
+      "api": "csp_PanCms",
       "searchable": 1,
-      "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://tv.yydsys.top",
-          "https://tv.yydsys.cc",
-          "https://tv.214521.xyz"
-        ]
-      },
-      "hide": 1
+      "ext": "{\"site\":[\"https://tv.yydsys.top\",\"https://tv.yydsys.cc\",\"https://tv.214521.xyz\"],\"name\":\"网盘CMS\"}"
     },
     {
-      "key": "欧哥",
-      "name": "💖┃欧哥┃4K💖",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://woog.nxog.eu.org",
-          "https://woog.nxog.fun",
-          "https://woog.nxog.eu.org",
-          "https://woog.430520.xyz"
-        ]
-      },
-      "hide": 1
-    },
-    {
-      "key": "二小",
-      "name": "💖┃二小┃4K💖",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://2xiaopan.fun ",
-          "https://www.erxiaozhan.top",
-          "https://www.2xiaozhan.top",
-          "https://wexwp.cc"
-        ]
-      },
-      "hide": 1
-    },
-    {
-      "key": "快映",
+      "key": "KuaiYPanCms",
       "name": "💖┃快映┃4K💖",
       "type": 3,
-      "api": "csp_PanWebShare",
+      "api": "csp_PanCms",
       "searchable": 1,
-      "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "http://38.76.197.172:12521"
-        ]
-      },
-      "hide": 1
+      "ext": "{\"site\":[\"http://38.76.197.172:12521\"],\"name\":\"网盘CMS\"}"
     },
     {
-      "key": "虎斑",
+      "key": "HuBanYPanCms",
       "name": "💖┃虎斑┃4K💖",
       "type": 3,
-      "api": "csp_PanWebShare",
+      "api": "csp_PanCms",
+      "searchable": 1,
+      "filterable": 1,
+      "ext": "{\"site\":[\"http://38.76.197.172:16969\"],\"name\":\"网盘CMS\"}"
+    },
+    {
+      "key": "Star2",
+      "name": "💖┃剧透┃4K💖",
+      "type": 3,
+      "api": "csp_Star2",
+      "searchable": 1,
+      "filterable": 0,
+      "ext": "{\"site\":[\"https://1.star2.cn\"],\"name\":\"剧透社\"}"
+    },
+    {
+      "key": "Gz360",
+      "name": "🍂┃瓜子┃秒播",
+      "type": 3,
+      "api": "csp_Gz360",
+      "searchable": 1,
+      "filterable": 1
+    },
+     {
+      "key": "4kcz",
+      "name": "🍂┃厂长┃秒播",
+      "type": 3,
+      "api": "csp_Cz4k",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
+    },  
+    
+    {
+      "key": "AppDramaPingguo",
+      "name": "🍂┃苹果┃1080P",
+      "type": 3,
+      "api": "csp_AppDrama",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
       "ext": {
-        "site": [
-          " http://38.76.197.172:16969"
-        ]
-      },
-      "hide": 1
-    },
+        "appName": "小苹果",
+        "commonKey": "ed5fdsgucxumegqa",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.juechufsh.android.xpg1",
+        "host": "",
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "version": "1.0.0.3",
+        "decrypt": "1",
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+      },    
+    
+
+    
     {
-      "key": "双星",
-      "name": "💖┃双星┃4K💖",
+      "key": "AppRJ",
+      "name": "🍂┃热播┃高清",
       "type": 3,
-      "api": "csp_ShuangXing",
-      "style": {
-        "type": "list"
+      "api": "csp_AppRJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "url": "http://v.rbotv.cn",
+        "block": [
+          "线路二(点击切换)",
+          "CO4K"
+        ]
       }
     },
     {
-      "key": "夸父",
-      "name": "💖┃夸父┃4K💖",
+      "key": "Jianpian",
+      "name": "🍂┃荐片┃1080P",
       "type": 3,
-      "api": "csp_PanWebShareKF",
+      "api": "csp_Jianpian",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
       "ext": {
-        "site": [
-          "https://www.kfzys.net"
-        ],
-        "cookie": "bbs_sid=p5mugcm9r147o1d3qpi0su1ucm; bbs_token=gDMAOehNUQetTJv9Lnet0J_2FGJmgdvnx90iTZqzU_2FnO0_3D"
-      },
+        "site": "https://api.ztcgi.com"
+      }
+    },
+    {
+      "key": "YunDuo",
+      "name": "🍂┃大鹅┃1080P",
+      "type": 3,
+      "api": "csp_YunDuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "host": "https://323433ssdfd.top",
+        "block": [
+          "PO蓝光",
+          "CO4K",
+          "ZJ4k",
+          "NB蓝光"
+        ]
+      }
+    },
+    {
+      "key": "DongPian",
+      "name": "🍂┃懂片┃秒播",
+      "type": 3,
+      "api": "csp_DongPian",
+      "searchable": 1,
+      "filterable": 0
+    },
+    {
+      "key": "DyXia",
+      "name": "🍂┃影侠┃影视",
+      "type": 3,
+      "api": "csp_DyXia",
+      "searchable": 1,
+      "filterable": 0,
+      "ext": "{\"blockedFroms\":[\"4K\"]}"
+    },
+    {
+      "key": "JinPai",
+      "name": "🍂┃金牌┃秒播",
+      "type": 3,
+      "api": "csp_JinPai",
+      "searchable": 1,
+      "filterable": 1
+    },
+    {
+      "key": "Dubk",
+      "name": "🍂┃杜北┃秒播",
+      "type": 3,
+      "api": "csp_Dubk",
+      "searchable": 1,
+      "filterable": 1
+    },
+    
+    {
+      "key": "橘子",
+      "name": "🍂┃橘子┃影视",
+      "type": 3,
+      "api": "csp_AppDramaV5",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "appName": "橘汁",
+        "commonKey": "ed5fdsgucxumegqa",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.asjdhjhd.mgd.p3",
+        "site": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
+        "version": "3.0.7.0",
+        "decrypt": "1"
+      }
+    }, 
+    {
+      "key": "AppV7_Dsx",
+      "name": "🍂┃师兄┃影视",
+      "type": 3,
+      "api": "csp_DaShiXiong",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    }, 
+    
+    {
+      "key": "Gulu",
+      "name": "🍂┃咕噜┃影视",
+      "type": 3,
+      "api": "csp_Gulu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    
+    {
+      "key": "feifan",
+      "name": "🍀┃非凡┃资源",
+      "type": 1,
+      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "战争片",
+        "国产剧",
+        "大陆综艺"
+      ],
       "hide": 1
     },
-    
-    
-    
-    
-    
-    
     {
-      "key":"华谊",
-      "name":"🍁┃华谊┃APP",
-      "type":3,
-      "api":"csp_AppDrama",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":1,
-      "ext":{
-        "appName":"华谊",
-        "publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCp9Ek4wIlQAtwFnuBRlsFiow2tr+4UOciGeNKbY7nL74etUqUb6fvpOSOHhFEfaWlfwUpOB17x3JEL3No19nfjCeVYrYPjlJcgoqUWH/tfIfFAQWvtxBIBlKazkhw8d3ChysWmeWRikKqkBsVRY4oqNPuj4sjm6Zult0U4I4prRQIDAQAB",
-        "dataKey":"NDBYSZR1DMRRZ05NSUCWEJNIYWLBPT0=",
-        "dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg":"com.muyue.tool",
-        "host":"",
-        "site":"https://vip.123pan.cn/1851089669/oss/az5.txt",
-        "version":"1.0.0.4",
-        "decrypt":"1"
-      },
-      "hide":1
-    },
-    {
-      "key":"热播影视",
-      "name":"🍁┃热播┃APP",
-      "type":3,
-      "api":"csp_AppRJ",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":0,
-      "ext":{
-        "url":"http://v.rbotv.cn"
-      },
-      "hide":1
-    },
-    {
-      "key":"剧圈99",
-      "name":"🍁┃剧圈┃APP",
-      "type":3,
-      "api":"csp_App99",
-      "ext":{
-        "host":"http://124.221.3.182:19987/app/bn",
-        "appkey":"d1f0c269eab74d93821fffc9befdbbba",
-        "versionName":"1.2.0",
-        "name":"剧圈圈",
-        "package":"com.qingtangxiaozhuan.xyz",
-        "buildNumber":"2002",
-        "buildSignature":"054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
-      },
-      "hide":1
-    },
-    {
-      "key":"天堂",
-      "name":"🍁┃天堂┃APP",
-      "type":3,
-      "api":"csp_AppDrama",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":1,
-      "ext":{
-        "appName":"电影天堂",
-        "publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey":"D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
-        "dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg":"com.dytiantang.one",
-        "host":"",
-        "site":"https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
-        "version":"3.0.0.7",
-        "decrypt":"0"
-      },
-      "hide":1
-    },
-    {
-      "key":"苹果",
-      "name":"🍁┃苹果┃APP",
-      "type":3,
-      "api":"csp_AppDrama",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":1,
-      "ext":{
-        "appName":"小苹果",
-        "publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey":"S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-        "dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg":"com.juechufsh.android.xpg1",
-        "host":"",
-        "site":"https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-        "version":"1.0.0.3",
-        "decrypt":"0"
-      },
-      "hide":1
-    },
-    {
-      "key":"爱看机器人",
-      "name":"🍁┃爱看┃有广",
-      "type":3,
-      "api":"csp_Ikanbot",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":1
-    },
-    {
-      "key":"瓜子影视",
-      "name":"🍁┃瓜子┃影视",
-      "type":3,
-      "api":"csp_Gz360"
-    },
-    {
-      "key":"独播影视",
-      "name":"🍁┃独播┃影视",
-      "type":3,
-      "api":"csp_Duboku"
-    },
-    {
-      "key":"荐片",
-      "name":"🍁┃荐片┃磁力",
-      "api":"csp_JianPian",
-      "type":3
-    },
-    {
-      "key":"世界听书",
-      "name":"🎵┃世界┃听书",
-      "type":3,
-      "api":"csp_TingShijie",
-      "style":{
-        "type":"list"
-      }
-    },
-
-    {
-      "key":"feifan",
-      "name":"🍀┃非凡┃资源",
-      "type":1,
-      "api":"http://ffzy5.tv/api.php/provide/vod",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":1,
-      "categories":[
+      "key": "tiantang",
+      "name": "🍀┃天堂┃资源",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
         "韩国剧",
         "欧美剧",
         "台湾剧",
         "战争片",
         "国产剧",
-        "大陆综艺",
+        "大陆综艺"
       ],
-      "hide":1
-    },
-    {
-      "key":"ruyi",
-      "name":"🍀┃如意┃资源",
-      "type":1,
-      "api":"https://cj.rycjapi.com/api.php/provide/vod",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":1,
-      "categories":[
+      "hide": 1
+    },    
+     {
+      "key": "JuLiang",
+      "name": "🍀┃巨量┃资源",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
         "韩国剧",
         "欧美剧",
         "台湾剧",
         "战争片",
         "国产剧",
-        "大陆综艺",
+        "大陆综艺"
       ],
-      "hide":1
-    },
-
+      "hide": 1
+    },    
     {
-      "key": "HonHon",
-      "name": "🍅┃红红┃短剧",
+      "key": "KuKuMusic",
+      "name": "🎵┃库库┃音乐",
       "type": 3,
-      "api": "csp_HonHon",
+      "api": "csp_KuKuMusic",
       "searchable": 0,
       "quickSearch": 0,
-      "genre": "shortdrama",
-      "filterable": 0,
-      "ext": {
-        "host": "https://short.fishcloud.top",
-        "quality": "1080p",
-        "danmu": false
-      },
-      "jar":"https://qiniu.gongxueyun.com/upload/5695330/2026-09-18/leave/466454997_2_1789736334293.jar;md5;835b242eab0da4d3402724dd4705a9e8"
-    },
-    {
-      "key": "DJHub",
-      "name": "🎭┃短剧┃聚合",
-      "type": 3,
-      "api": "csp_DJHub",
-      "searchable": 0,
-      "quickSearch": 0,
-      "genre": "shortdrama",
       "filterable": 0,
       "changeable": 0,
-      "jar":"https://qiniu.gongxueyun.com/upload/5695330/2026-09-18/leave/466454997_2_1789736334293.jar;md5;835b242eab0da4d3402724dd4705a9e8"
-    },
-
-
-
-        {
-            "key": "戏 曲",
-            "name": "🎈┃国粹┃戏曲",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://z.qiqiv.cn/666/json/Blixq.json",
-            "jar":"https://z.qiqiv.cn/666/spider.jar"
-        },
-        {
-            "key": "相声小品",
-            "name": "🏮┃相声┃小品",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://z.qiqiv.cn/666/json/Blixs.json",
-            "jar":"https://z.qiqiv.cn/666/spider.jar"
-        },
-        {
-            "key": "演唱会",
-            "name": "🎸┃演唱会┃MV",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://z.qiqiv.cn/666/json/演唱会.json",
-            "jar":"https://z.qiqiv.cn/666/spider.jar"
-        },
-        {
-            "key": "MTV",
-            "name": "🎧┃明星┃MV",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://z.qiqiv.cn/666/json/MTV.json",
-            "jar":"https://z.qiqiv.cn/666/spider.jar"
-        },
-        {
-            "key": "哔哩哔哩",
-            "name": "🅱┃️哔哩┃大全",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://z.qiqiv.cn/666/json/Bili.json",
-            "jar":"https://z.qiqiv.cn/666/spider.jar"
-        },
-        {
-            "key": "csp_Bili短剧",
-            "name": "🅱️┃哔哩┃短剧",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://z.qiqiv.cn/666/json/Bili短剧.json",
-            "jar":"https://z.qiqiv.cn/666/spider.jar"
-        },
-        {
-            "key": "影视解说",
-            "name": "🎬┃影视┃解说",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://z.qiqiv.cn/666/json/影视解说.json",
-            "jar":"https://z.qiqiv.cn/666/spider.jar"
-        },
-
-    {
-      "key": "少儿教育",
-      "name": "🧒┆少儿┆教育",
-      "type": 3,
-      "api": "csp_Bili",
       "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
-      }
-    },
-    {
-      "key": "小学课堂",
-      "name": "📚┆小学┆课堂",
-      "type": 3,
-      "api": "csp_Bili",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
-      }
-    },
-    {
-      "key": "初中课堂",
-      "name": "📐┆初中┆课堂",
-      "type": 3,
-      "api": "csp_Bili",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt"
-      }
-    },
-    {
-      "key": "高中教育",
-      "name": "🎓┆高中┆课堂",
-      "type": 3,
-      "api": "csp_Bili",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
+        "type": "oval",
+        "ratio": 1
       }
     },
 
-
+    {
+      "key": "AppTd",
+      "name": "💃┃糖豆┃舞蹈",
+      "type": 3,
+      "api": "csp_AppTd",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    
+    
+    {
+      "key": "戏 曲",
+      "name": "🎈┃国粹┃戏曲",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://z.qiqiv.cn/666/json/Blixq.json"
+    },
+    {
+      "key": "相声小品",
+      "name": "🏮┃相声┃小品",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://z.qiqiv.cn/666/json/Blixs.json"
+    },
+    {
+      "key": "演唱会",
+      "name": "🎸┃演唱会┃MV",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://z.qiqiv.cn/666/json/演唱会.json"
+    },
+    {
+      "key": "MTV",
+      "name": "🎧┃明星┃MV",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://z.qiqiv.cn/666/json/MTV.json"
+    },
+    {
+      "key": "哔哩哔哩",
+      "name": "🅱┃️哔哩┃大全",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://z.qiqiv.cn/666/json/Bili.json"
+    },
+    {
+      "key": "csp_Bili短剧",
+      "name": "🅱️┃哔哩┃短剧",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://z.qiqiv.cn/666/json/Bili短剧.json"
+    },
+    {
+      "key": "影视解说",
+      "name": "🎬┃影视┃解说",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://z.qiqiv.cn/666/json/影视解说.json"
+    },
     {
       "key": "push_agent",
       "name": "资源加载更新....",
