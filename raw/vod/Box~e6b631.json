@@ -1,983 +1,228 @@
-
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GitHub Proxy - 免费 Git Clone 与文件下载加速</title>
-  <meta name="description" content="GitHubProxy.cc 为公开 GitHub 仓库提供只读 Git Clone、Release 附件、Raw 文件和 Archive 源码包下载加速，基于全球 CDN 边缘节点，完全免费、无需注册，不提供 GitHub 网页镜像。">
-  <meta name="keywords" content="github proxy, github 代理, github 加速, git proxy, ghproxy, git clone 加速, github release 下载加速, github 文件下载加速, github下载慢">
-  
-  <!-- Fast360 统计 -->
-  <script defer data-domain="githubproxy.cc" src="https://t.fast360.xyz/js/script.js"></script>
-
-  <!-- 百度统计 -->
-  <script>
-  var _hmt = _hmt || [];
-  (function() {
-    var hm = document.createElement("script");
-    hm.src = "https://hm.baidu.com/hm.js?168e4856bb9c081d57d797f7cd9d453d";
-    var s = document.getElementsByTagName("script")[0];
-    s.parentNode.insertBefore(hm, s);
-  })();
-  </script>
-
-  <!-- Google广告 -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5357083224122554" crossorigin="anonymous"></script>
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D653RNFZXQ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-D653RNFZXQ');
-  </script>
-
-  <!-- 语言切换链接 -->
-  <link rel="alternate" hreflang="zh-CN" href="https://githubproxy.cc/">
-  <link rel="alternate" hreflang="en" href="https://githubproxy.cc/en">
-
-
-
-  <!-- Canonical URL -->
-  <link rel="canonical" href="https://githubproxy.cc/">
-
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://githubproxy.cc/">
-  <meta property="og:title" content="GitHub Proxy - 免费 Git Clone 与文件下载加速">
-  <meta property="og:description" content="GitHubProxy.cc 为公开 GitHub 仓库提供只读 Git Clone、Release 附件、Raw 文件和 Archive 源码包下载加速，基于全球 CDN 边缘节点，完全免费、无需注册，不提供 GitHub 网页镜像。">
-  <meta property="og:image" content="https://img.githubproxy.cc/og-image.png">
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://githubproxy.cc/">
-  <meta property="twitter:title" content="GitHub Proxy - 免费 Git Clone 与文件下载加速">
-  <meta property="twitter:description" content="GitHubProxy.cc 为公开 GitHub 仓库提供只读 Git Clone、Release 附件、Raw 文件和 Archive 源码包下载加速，基于全球 CDN 边缘节点，完全免费、无需注册，不提供 GitHub 网页镜像。">
-  <meta property="twitter:image" content="https://img.githubproxy.cc/og-image.png">
-  <meta property="twitter:site" content="@githubproxy">
-
-  
-  <!-- WebApplication 结构化数据 -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "GitHub Proxy - GitHub 克隆与文件下载加速服务",
-    "description": "GitHubProxy.cc 为公开 GitHub 仓库提供只读 Git Clone、Release 附件、Raw 文件和 Archive 源码包下载加速，基于全球 CDN 边缘节点，完全免费、无需注册。",
-    "url": "https://githubproxy.cc/",
-    "applicationCategory": "DeveloperApplication",
-    "operatingSystem": "Any",
-    "browserRequirements": "Requires JavaScript. Requires HTML5.",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "CNY",
-      "availability": "https://schema.org/InStock"
-    },
-    "featureList": ["Git Clone 只读克隆加速","GitHub Release 附件下载加速","Raw 文件（raw.githubusercontent.com）下载加速","Archive 源码包（zip / tar.gz）下载加速","支持大文件流式下载","全球 CDN 边缘加速","完全免费无需注册","HTTPS 加密传输","pip 与 go mod 代理配置支持"],
-    "screenshot": "https://img.githubproxy.cc/og-image.png",
-    "author": {
-      "@type": "Organization",
-      "name": "GitHub Proxy"
-    },
-    "provider": {
-      "@type": "Organization",
-      "name": "GitHub Proxy",
-      "url": "https://githubproxy.cc/"
-    },
-    "keywords": "github proxy, github 代理, github 加速, git proxy, ghproxy, git clone 加速, github release 下载加速, github 文件下载加速",
-    "inLanguage": "zh-CN",
-    "isAccessibleForFree": true,
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://githubproxy.cc/"
-    }
-  }
-  </script>
-
-  <!-- FAQPage 结构化数据 -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "支持哪些类型的GitHub链接？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "支持公开GitHub仓库的只读克隆、Release 附件、Raw 文件以及 Archive 源码包下载。GitHub 网页、API 和私有仓库不代理。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "服务收费吗？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "完全免费，无需注册账户。为保障稳定性和防止滥用，异常请求可能受到限制。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "是否支持Push和私有仓库？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "不支持。服务严格只读，仅用于公开仓库的Clone、Fetch、Pull与文件下载，不接收GitHub凭据。"
-        }
-      }
-    ]
-  }
-  </script>
-
-  <!-- Robots -->
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-
-  
-  <!-- Fast360 统计 -->
-  <script defer data-domain="githubproxy.cc" src="https://t.fast360.xyz/js/script.js"></script>
-
-  <!-- 百度统计 -->
-  <script>
-  var _hmt = _hmt || [];
-  (function() {
-    var hm = document.createElement("script");
-    hm.src = "https://hm.baidu.com/hm.js?168e4856bb9c081d57d797f7cd9d453d";
-    var s = document.getElementsByTagName("script")[0];
-    s.parentNode.insertBefore(hm, s);
-  })();
-  </script>
-
-  <!-- Google广告 -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5357083224122554" crossorigin="anonymous"></script>
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D653RNFZXQ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-D653RNFZXQ');
-  </script>
-
-
-  <!-- 图标 -->
-  <link rel="apple-touch-icon" sizes="180x180" href="https://img.githubproxy.cc/icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="https://img.githubproxy.cc/icon.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="https://img.githubproxy.cc/icon.png">
-  <link rel="shortcut icon" href="https://img.githubproxy.cc/icon.png">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    .loading-spinner {
-      animation: spin 1s linear infinite;
-    }
-    @keyframes spin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    }
-    .gradient-bg {
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    }
-    .feature-card {
-      transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
-    }
-    .feature-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-    }
-
-    /* 移动端优化 */
-    @media (max-width: 768px) {
-      .mobile-stack {
-        flex-direction: column;
-        gap: 0.75rem;
-      }
-      .mobile-full {
-        width: 100%;
-      }
-      .mobile-text-sm {
-        font-size: 0.875rem;
-      }
-      .mobile-px-4 {
-        padding-left: 1rem;
-        padding-right: 1rem;
-      }
-      .mobile-py-2 {
-        padding-top: 0.5rem;
-        padding-bottom: 0.5rem;
-      }
-      /* 确保最小44px点击区域 */
-      .touch-target {
-        min-height: 44px;
-        min-width: 44px;
-      }
-      /* 移动端导航隐藏 */
-      .mobile-hidden {
-        display: none;
-      }
-      /* 移动端字体大小调整 */
-      .mobile-title {
-        font-size: 1.875rem; /* 3xl -> text-3xl */
-        line-height: 2.25rem;
-      }
-      .mobile-subtitle {
-        font-size: 1rem; /* lg -> text-base */
-        line-height: 1.5rem;
-      }
-    }
-
-    /* 小屏幕优化 320px */
-    @media (max-width: 480px) {
-      .small-mobile-title {
-        font-size: 1.5rem; /* 2xl */
-        line-height: 2rem;
-      }
-      .small-mobile-subtitle {
-        font-size: 0.875rem; /* sm */
-        line-height: 1.25rem;
-      }
-      .small-mobile-padding {
-        padding-left: 0.75rem;
-        padding-right: 0.75rem;
-      }
-    }
-  </style>
-</head>
-<body class="min-h-screen bg-gray-50">
-
-  <!-- Header -->
-  <header class="gradient-bg text-white sticky top-0 z-50 shadow-lg">
-    <div class="container mx-auto px-4 py-6 small-mobile-padding">
-      <div class="flex items-center justify-between">
-        <div class="flex items-center space-x-3">
-          <img src="https://img.githubproxy.cc/icon.png" alt="GitHub加速器" class="w-8 h-8">
-          <div>
-            <h1 class="text-xl font-bold md:text-xl sm:text-lg">GitHub Proxy 加速器</h1>
-            <p class="text-blue-100 text-sm small-mobile-subtitle">公开GitHub仓库克隆与文件下载加速服务</p>
-          </div>
-        </div>
-
-        <!-- 桌面端导航和语言切换 -->
-        <div class="hidden md:flex items-center space-x-6">
-          <nav class="flex space-x-6">
-            <a href="#features" class="hover:text-blue-200 transition-colors touch-target flex items-center">功能特色</a>
-            <a href="#supported-resources" class="hover:text-blue-200 transition-colors touch-target flex items-center">支持资源</a>
-            <a href="#usage" class="hover:text-blue-200 transition-colors touch-target flex items-center">使用说明</a>
-            <a href="#technical-principles" class="hover:text-blue-200 transition-colors touch-target flex items-center">技术原理</a>
-            <a href="#use-cases" class="hover:text-blue-200 transition-colors touch-target flex items-center">使用场景</a>
-            <a href="#comparison" class="hover:text-blue-200 transition-colors touch-target flex items-center">方案对比</a>
-            <a href="#faq" class="hover:text-blue-200 transition-colors touch-target flex items-center">常见问题</a>
-          </nav>
-          <!-- 语言切换按钮 -->
-          <a href="/en" class="text-blue-100 hover:text-white text-sm bg-blue-700 hover:bg-blue-800 px-3 py-1 rounded transition-colors touch-target">
-            English
-          </a>
-        </div>
-
-        <!-- 移动端菜单按钮 -->
-        <button class="md:hidden touch-target flex items-center justify-center" onclick="toggleMobileMenu()">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
-        </button>
-      </div>
-
-      <!-- 移动端导航菜单 -->
-      <div id="mobileMenu" class="hidden md:hidden mt-4 border-t border-blue-300 pt-4">
-        <div class="flex flex-col space-y-2">
-          <a href="#features" class="text-blue-100 hover:text-white py-2 touch-target">功能特色</a>
-          <a href="#supported-resources" class="text-blue-100 hover:text-white py-2 touch-target">支持资源</a>
-          <a href="#usage" class="text-blue-100 hover:text-white py-2 touch-target">使用说明</a>
-          <a href="#technical-principles" class="text-blue-100 hover:text-white py-2 touch-target">技术原理</a>
-          <a href="#use-cases" class="text-blue-100 hover:text-white py-2 touch-target">使用场景</a>
-          <a href="#comparison" class="text-blue-100 hover:text-white py-2 touch-target">方案对比</a>
-          <a href="#faq" class="text-blue-100 hover:text-white py-2 touch-target">常见问题</a>
-          <!-- 移动端语言切换 -->
-          <a href="/en" class="text-blue-100 hover:text-white py-2 touch-target bg-blue-700 hover:bg-blue-800 px-3 rounded mt-2">
-            English
-          </a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <div class="container mx-auto px-4 py-8 max-w-6xl small-mobile-padding" x-data="githubProxy()" x-init="init()">
-
-    <!-- 主要功能区域 -->
-    <div class="bg-white rounded-xl shadow-lg p-6 md:p-8 mb-8">
-      <div class="text-center mb-6 md:mb-8">
-        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4 mobile-title small-mobile-title">
-          GitHub 加速命令生成
-        </h2>
-        <p class="text-base md:text-lg text-gray-600 mobile-subtitle small-mobile-subtitle">
-          为公开GitHub仓库生成克隆、压缩包、pip、Go 模块与 Raw 文件的加速命令
-        </p>
-      </div>
-
-      <div class="mb-6">
-        <label class="block text-sm font-medium text-gray-700 mb-2">
-          GitHub 仓库地址
-        </label>
-        <input
-          type="url"
-          x-model="inputUrl"
-          @keyup.enter="generateLink()"
-          placeholder="https://github.com/user/repository"
-          class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm touch-target"
-        />
-        <p class="text-xs text-gray-500 mt-1">
-          仅支持公开仓库主页或以 .git 结尾的HTTPS地址
-        </p>
-      </div>
-
-      <div class="text-center mb-6">
-        <button
-          @click="generateLink()"
-          :disabled="loading"
-          :class="loading ? 'opacity-50 cursor-not-allowed' : 'hover:bg-blue-700'"
-          class="bg-blue-600 text-white font-semibold px-6 md:px-8 py-3 rounded-lg transition-colors touch-target w-full sm:w-auto"
-        >
-          <span x-text="loading ? '转换中...' : '⚡ 转换链接'"></span>
-        </button>
-      </div>
-
-      <!-- 结果展示区域 -->
-      <div x-show="result.show" class="mt-6">
-        <div x-show="result.success" class="p-4 md:p-6 rounded-lg bg-green-50 border border-green-200">
-          <h3 class="text-lg font-semibold text-green-800 mb-3 md:mb-4 flex items-center">
-            <span class="mr-2">✅</span>
-            <span x-text="'转换成功！'"></span>
-          </h3>
-
-          <div class="bg-white rounded-lg border mb-4">
-            <div class="px-3 pt-3 md:px-4 md:pt-4">
-              <p class="text-sm font-semibold text-gray-800">多场景加速命令</p>
-              <p class="text-xs text-gray-500 mt-1">输入仓库地址后，切换标签复制对应命令</p>
-            </div>
-
-            <!-- 场景 Tabs -->
-            <div class="flex flex-wrap gap-2 px-3 md:px-4 pt-3">
-              <template x-for="tab in getTabList()" :key="tab.id">
-                <button @click="activeTab = tab.id"
-                        :class="activeTab === tab.id ? 'bg-blue-600 text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'"
-                        class="px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition-colors touch-target whitespace-nowrap"
-                        x-text="tab.label"></button>
-              </template>
-            </div>
-
-            <!-- Raw 文件分支与路径输入 -->
-            <div x-show="activeTab === 'raw'" class="px-3 md:px-4 pt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <div>
-                <label class="block text-xs text-gray-600 mb-1">分支</label>
-                <input type="text" x-model="rawBranch" placeholder="main"
-                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm touch-target" />
-              </div>
-              <div>
-                <label class="block text-xs text-gray-600 mb-1">文件路径</label>
-                <input type="text" x-model="rawPath" :placeholder="'README.md'"
-                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm touch-target" />
-              </div>
-            </div>
-
-            <div class="p-3 md:p-4">
-              <div class="font-mono text-xs md:text-sm break-all bg-gray-50 p-3 rounded mobile-text-sm" x-text="getActiveCommand()"></div>
-              <p class="text-xs text-gray-500 mt-2" x-text="getActiveHint()"></p>
-              <div class="flex flex-wrap gap-2 mt-3 mobile-stack">
-                <button @click="copyToClipboard(getActiveCommand(), $event)"
-                        class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition-colors inline-flex items-center touch-target mobile-full justify-center">
-                  <span class="mr-2">📋</span>
-                  <span x-text="'复制命令'"></span>
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div x-show="result.show && !result.success" class="p-4 rounded-lg bg-red-50 border border-red-200">
-          <h3 class="text-lg font-semibold text-red-800 mb-2" x-text="'❌ 转换失败'"></h3>
-          <p class="text-red-700" x-text="result.error"></p>
-        </div>
-      </div>
-    </div>
-
-    <!-- 功能特色 -->
-    <section id="features" class="mb-8 md:mb-12">
-      <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-6 md:mb-8 text-center mobile-title small-mobile-title">🌟 GitHub Proxy 功能特色</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-          <div class="flex items-center mb-3">
-            <div class="text-3xl mr-3">⚡</div>
-            <h3 class="font-bold text-lg">Git Clone 加速</h3>
-          </div>
-          <p class="text-gray-600 text-sm">通过Cloudflare全球网络转发Git Smart HTTP克隆流量，加速公开仓库克隆</p>
-        </div>
-        <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-          <div class="flex items-center mb-3">
-            <div class="text-3xl mr-3">📁</div>
-            <h3 class="font-bold text-lg">Release 附件下载加速</h3>
-          </div>
-          <p class="text-gray-600 text-sm">GitHub Release 附件与构建产物直链加速，复制原始链接即可下载</p>
-        </div>
-        <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-          <div class="flex items-center mb-3">
-            <div class="text-3xl mr-3">🔧</div>
-            <h3 class="font-bold text-lg">Raw 文件加速</h3>
-          </div>
-          <p class="text-gray-600 text-sm">加速 raw.githubusercontent.com 上的源码与配置文件下载</p>
-        </div>
-        <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-          <div class="flex items-center mb-3">
-            <div class="text-3xl mr-3">💰</div>
-            <h3 class="font-bold text-lg">Archive 源码包下载</h3>
-          </div>
-          <p class="text-gray-600 text-sm">支持 zip / tar.gz 源码压缩包加速下载，便于离线阅读与构建</p>
-        </div>
-        <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-          <div class="flex items-center mb-3">
-            <div class="text-3xl mr-3">🔒</div>
-            <h3 class="font-bold text-lg">完全免费无需注册</h3>
-          </div>
-          <p class="text-gray-600 text-sm">无需注册或安装客户端，全程 HTTPS 加密传输，复制命令即可使用</p>
-        </div>
-        <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-          <div class="flex items-center mb-3">
-            <div class="text-3xl mr-3">📦</div>
-            <h3 class="font-bold text-lg">大文件流式下载</h3>
-          </div>
-          <p class="text-gray-600 text-sm">文件内容全程流式转发，支持大文件下载，不在服务端存储内容</p>
-        </div>
-      </div>
-
-      <!-- 支持的资源类型 -->
-      <div id="supported-resources" class="mt-12">
-        <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-4 text-center">📖 支持的代理类型</h3>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          <div class="bg-blue-50 border border-blue-200 rounded-lg p-4">
-            <div class="flex items-center mb-2">
-              <span class="text-2xl mr-2">📥</span>
-              <h4 class="font-semibold text-blue-800">Git Clone / Fetch / Pull</h4>
-            </div>
-            <p class="text-blue-600 text-sm">只读克隆公开GitHub仓库并拉取更新</p>
-          </div>
-          <div class="bg-green-50 border border-green-200 rounded-lg p-4">
-            <div class="flex items-center mb-2">
-              <span class="text-2xl mr-2">📄</span>
-              <h4 class="font-semibold text-green-800">Release 附件</h4>
-            </div>
-            <p class="text-green-600 text-sm">加速 github.com/.../releases/download 下的发布文件</p>
-          </div>
-          <div class="bg-purple-50 border border-purple-200 rounded-lg p-4">
-            <div class="flex items-center mb-2">
-              <span class="text-2xl mr-2">📁</span>
-              <h4 class="font-semibold text-purple-800">Raw 文件</h4>
-            </div>
-            <p class="text-purple-600 text-sm">加速 raw.githubusercontent.com 上的单个文件内容</p>
-          </div>
-          <div class="bg-indigo-50 border border-indigo-200 rounded-lg p-4">
-            <div class="flex items-center mb-2">
-              <span class="text-2xl mr-2">💎</span>
-              <h4 class="font-semibold text-indigo-800">Archive 源码包</h4>
-            </div>
-            <p class="text-indigo-600 text-sm">加速仓库 zip / tar.gz 源码压缩包下载</p>
-          </div>
-          <div class="bg-orange-50 border border-orange-200 rounded-lg p-4">
-            <div class="flex items-center mb-2">
-              <span class="text-2xl mr-2">📝</span>
-              <h4 class="font-semibold text-orange-800">浅克隆与 CI/CD</h4>
-            </div>
-            <p class="text-orange-600 text-sm">支持 git clone --depth 与自动化构建中的只读拉取</p>
-          </div>
-          <div class="bg-pink-50 border border-pink-200 rounded-lg p-4">
-            <div class="flex items-center mb-2">
-              <span class="text-2xl mr-2">🔗</span>
-              <h4 class="font-semibold text-pink-800">公开仓库</h4>
-            </div>
-            <p class="text-pink-600 text-sm">仅代理无需登录即可访问的GitHub仓库，不代理网页与私有仓库</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 技术原理 -->
-    <section id="technical-principles" class="mb-8 md:mb-12">
-      <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
-        <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-6 text-center mobile-title small-mobile-title">⚙️ GitHub Proxy 技术原理</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">🌐</div>
-              <h3 class="font-bold text-lg">全球 CDN 边缘加速</h3>
-            </div>
-            <p class="text-gray-600 text-sm">GitHub Proxy基于Cloudflare全球边缘网络，将请求转发至GitHub官方服务器</p>
-          </div>
-          <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">🔄</div>
-              <h3 class="font-bold text-lg">GitHub 代理流式传输</h3>
-            </div>
-            <p class="text-gray-600 text-sm">采用ReadableStream流式转发Git pack数据与文件内容，不在服务端缓存或解析仓库内容</p>
-          </div>
-          <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">🎯</div>
-              <h3 class="font-bold text-lg">GitHub Proxy 智能路由</h3>
-            </div>
-            <p class="text-gray-600 text-sm">严格校验Git协议方法、路径和内容类型，仅放行克隆、Release、Raw和Archive资源</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 使用场景 -->
-    <section id="use-cases" class="mb-8 md:mb-12">
-      <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
-        <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-6 text-center mobile-title small-mobile-title">🎯 GitHub 代理使用场景</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">👨‍💻</div>
-              <h3 class="font-bold text-lg">开发者场景</h3>
-            </div>
-            <p class="text-gray-600 text-sm">Git Proxy克隆大型仓库：使用GitHub Proxy加速TensorFlow、Linux Kernel等大型项目克隆，GitHub 代理解决网络超时问题</p>
-          </div>
-          <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">🏢</div>
-              <h3 class="font-bold text-lg">企业场景</h3>
-            </div>
-            <p class="text-gray-600 text-sm">CI/CD流程使用永久Git Clone地址拉取公开源码仓库</p>
-          </div>
-          <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">🎓</div>
-              <h3 class="font-bold text-lg">学习场景</h3>
-            </div>
-            <p class="text-gray-600 text-sm">学生和开发者通过Git Clone获取开源教程与代码示例</p>
-          </div>
-          <div class="feature-card bg-white rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">🔧</div>
-              <h3 class="font-bold text-lg">自动化脚本</h3>
-            </div>
-            <p class="text-gray-600 text-sm">把永久代理地址写入安装脚本和项目文档，便于团队复用</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 方案对比 -->
-    <section id="comparison" class="mb-8 md:mb-12">
-      <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
-        <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-6 text-center mobile-title small-mobile-title">🆚 GitHub Proxy vs 其他方案对比</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="feature-card bg-red-50 border border-red-200 rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">🔴</div>
-              <h3 class="font-bold text-lg text-red-800">传统VPN方案</h3>
-            </div>
-            <p class="text-red-700 text-sm">劣势：需要付费订阅，配置复杂，速度不稳定，可能影响其他网络访问</p>
-          </div>
-          <div class="feature-card bg-yellow-50 border border-yellow-200 rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">🟡</div>
-              <h3 class="font-bold text-lg text-yellow-800">其他GitHub镜像加速</h3>
-            </div>
-            <p class="text-yellow-700 text-sm">差异：部分镜像开放网页和文件代理，功能更多但内容安全风险更高</p>
-          </div>
-          <div class="feature-card bg-green-50 border border-green-200 rounded-xl shadow-lg p-6 touch-target">
-            <div class="flex items-center mb-3">
-              <div class="text-3xl mr-3">🟢</div>
-              <h3 class="font-bold text-lg text-green-800">我们的GitHub Proxy</h3>
-            </div>
-            <p class="text-green-700 text-sm">优势：聚焦只读Git协议，地址永久可分享，同时避免GitHub网页镜像风险</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 使用说明 -->
-    <section id="usage" class="mb-8 md:mb-12">
-      <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
-        <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-6 text-center mobile-title small-mobile-title">📖 使用说明</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-          <div class="text-center">
-            <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 touch-target">
-              <span class="text-2xl">1️⃣</span>
-            </div>
-            <h3 class="font-semibold text-lg mb-2">获取链接</h3>
-            <p class="text-gray-600 text-sm">复制公开GitHub仓库主页或.git地址</p>
-          </div>
-          <div class="text-center">
-            <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 touch-target">
-              <span class="text-2xl">2️⃣</span>
-            </div>
-            <h3 class="font-semibold text-lg mb-2">生成加速命令</h3>
-            <p class="text-gray-600 text-sm">粘贴到输入框，一键生成克隆、压缩包、pip、Go 与 Raw 命令</p>
-          </div>
-          <div class="text-center">
-            <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 touch-target">
-              <span class="text-2xl">3️⃣</span>
-            </div>
-            <h3 class="font-semibold text-lg mb-2">执行命令</h3>
-            <p class="text-gray-600 text-sm">在终端或 CI 中执行生成的命令，即可加速下载</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 常见问题 -->
-    <section id="faq" class="mb-8 md:mb-12">
-      <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
-        <h2 class="text-xl md:text-2xl font-bold text-gray-900 mb-6 md:mb-8 text-center mobile-title small-mobile-title">❓ 常见问题</h2>
-        <div class="space-y-6">
-          <div class="border-b border-gray-200 pb-6">
-            <h3 class="font-semibold text-base md:text-lg mb-2 text-gray-800">🤔 支持哪些类型的GitHub链接？</h3>
-            <p class="text-gray-600 text-sm leading-relaxed" style="white-space: pre-line;">支持公开GitHub仓库的只读克隆（https://github.com/user/repo 或 .git 地址）、Release 附件（/releases/download/...）、Raw 文件（raw.githubusercontent.com）以及 Archive 源码包（/archive/refs/heads/...）。GitHub 网页、API 和私有仓库不代理。</p>
-          </div>
-
-          <div class="border-b border-gray-200 pb-6">
-            <h3 class="font-semibold text-base md:text-lg mb-2 text-gray-800">⚡ 为什么下载速度会更快？</h3>
-            <p class="text-gray-600 text-sm leading-relaxed">请求通过Cloudflare全球边缘网络转发到GitHub，可改善部分网络环境下连接GitHub不稳定或超时的问题。实际速度取决于用户网络、文件大小和GitHub响应。</p>
-          </div>
-
-          <div class="border-b border-gray-200 pb-6">
-            <h3 class="font-semibold text-base md:text-lg mb-2 text-gray-800">🔒 服务是否安全可靠？</h3>
-            <p class="text-gray-600 text-sm leading-relaxed">服务直接连接GitHub官方服务器，采用HTTPS加密传输，不修改或存储仓库内容，也不提供GitHub网页镜像。恶意软件等滥用内容可通过 /report 页面举报。</p>
-          </div>
-
-          <div class="border-b border-gray-200 pb-6">
-            <h3 class="font-semibold text-base md:text-lg mb-2 text-gray-800">💰 服务收费吗？</h3>
-            <p class="text-gray-600 text-sm leading-relaxed">当前服务完全免费，无需注册账户。为保障稳定性和防止滥用，异常请求可能受到限制。</p>
-          </div>
-
-          <div class="border-b border-gray-200 pb-6">
-            <h3 class="font-semibold text-base md:text-lg mb-2 text-gray-800">🛠️ 如何使用生成的命令？</h3>
-            <div class="text-gray-600 text-sm leading-relaxed" style="white-space: pre-line;">复制生成结果，在终端执行对应的 git clone、wget 或 curl 命令。克隆后可以继续使用 git fetch 和 git pull，pip 与 go get 也可直接走代理地址。</div>
-          </div>
-
-          <div class="border-b border-gray-200 pb-6">
-            <h3 class="font-semibold text-base md:text-lg mb-2 text-gray-800">🔧 是否支持Push和私有仓库？</h3>
-            <p class="text-gray-600 text-sm leading-relaxed">不支持。服务严格只读，仅用于公开仓库的Clone、Fetch、Pull与文件下载，不接收GitHub凭据，也不代理GitHub网页。</p>
-          </div>
-
-          <div class="border-b border-gray-200 pb-6">
-            <h3 class="font-semibold text-base md:text-lg mb-2 text-gray-800">🆚 GitHub Proxy vs 传统VPN有什么优势？</h3>
-            <p class="text-gray-600 text-sm leading-relaxed">与传统VPN相比，GitHub 代理无需安装客户端，完全免费，专门针对GitHub克隆与文件下载优化。Git Proxy不会影响其他网络访问，GitHub Proxy更加专业和高效，是专业的GitHub加速网站。</p>
-          </div>
-
-          <div class="border-b border-gray-200 pb-6">
-            <h3 class="font-semibold text-base md:text-lg mb-2 text-gray-800">📋 支持哪些GitHub代理使用方式？</h3>
-            <p class="text-gray-600 text-sm leading-relaxed">支持Git命令行只读Clone/Fetch/Pull、Release 附件下载、Raw 文件下载、Archive 源码包下载，以及基于 git+https 的 pip 安装和 go mod 代理配置。不支持GitHub网页访问。</p>
-          </div>
-
-          <div>
-            <h3 class="font-semibold text-base md:text-lg mb-2 text-gray-800">❗ 遇到下载失败怎么办？</h3>
-            <div class="text-gray-600 text-sm leading-relaxed" style="white-space: pre-line;">请确认仓库公开存在、地址格式正确，并重新执行命令。私有、已删除或被服务封禁（返回 451）的仓库无法使用。</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </div>
-
-  <!-- Footer -->
-  <footer class="bg-gray-800 text-white mt-8 md:mt-16">
-    <div class="container mx-auto px-4 py-6 md:py-8 small-mobile-padding">
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 md:gap-8">
-        <div class="text-center md:text-left">
-          <div class="flex items-center justify-center md:justify-start space-x-2 mb-4">
-            <span class="text-2xl">🚀</span>
-            <span class="font-bold text-lg">GitHub Proxy 加速器</span>
-          </div>
-          <p class="text-gray-400 text-sm leading-relaxed">
-            公开GitHub仓库只读Git Clone加速服务。
-          </p>
-        </div>
-        <div class="text-center md:text-left">
-          <h4 class="font-semibold mb-4">友情链接</h4>
-          <ul class="text-gray-400 text-sm space-y-2">
-            <li><a href="https://sora2watermarkremover.net" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• Sora Watermark Remover</a></li><li><a href="https://aifasthub.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• HuggingFace Mirror</a></li><li><a href="https://vibevoice.info" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• VibeVoice</a></li><li><a href="https://voxcpm.net" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• VoxCPM</a></li><li><a href="https://githubproxy.cc" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• Github Proxy</a></li><li><a href="https://pixeldrainbypass.org" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• Pixeldrainbypass</a></li><li><a href="https://zimage.run/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• Z-image</a></li><li><a href="https://qwen-image-2512.com" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• Qwen-Image-2512</a></li><li><a href="https://qwen-image-layered.net" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• Qwen-Image-Layered</a></li><li><a href="https://ltx-2.run/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• LTX-2</a></li><li><a href="https://blurphoto.net/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• Blur Photo Online</a></li><li><a href="https://minimaxh3.info/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">• MiniMax H3</a></li>
-          </ul>
-        </div>
-        <div class="text-center md:text-left">
-          <h4 class="font-semibold mb-4">服务特点</h4>
-          <ul class="text-gray-400 text-sm space-y-2">
-            <li>• 免费使用</li><li>• 无需注册</li><li>• 全球 CDN 边缘加速</li><li>• 支持大文件流式下载</li>
-          </ul>
-        </div>
-        <div class="text-center md:text-left">
-          <h4 class="font-semibold mb-4">技术支持</h4>
-          <p class="text-gray-400 text-sm mb-2 leading-relaxed">
-            基于 全球CDN边缘网络 构建
-          </p>
-          <p class="text-gray-400 text-sm leading-relaxed">
-            遇到问题？检查链接格式或稍后重试
-          </p>
-        </div>
-      </div>
-      <div class="border-t border-gray-700 mt-6 md:mt-8 pt-6 text-center">
-        <a href="/report" class="text-gray-400 hover:text-white text-sm transition-colors inline-flex items-center touch-target">
-          <span class="mr-2">🛡️</span>举报滥用 / DMCA
-        </a>
-      </div>
-      <div class="border-t border-gray-700 mt-6 pt-6 md:pt-8 text-center">
-        <p class="text-gray-400 text-sm leading-relaxed">
-          © 2026 GitHub 加速器. 本服务仅代理公开仓库的只读Git克隆与文件下载，不提供GitHub网页镜像.
-        </p>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    // 移动端菜单切换
-    function toggleMobileMenu() {
-      const mobileMenu = document.getElementById('mobileMenu');
-      if (mobileMenu.classList.contains('hidden')) {
-        mobileMenu.classList.remove('hidden');
-      } else {
-        mobileMenu.classList.add('hidden');
-      }
-    }
-
-    function githubProxy() {
-      return {
-        inputUrl: '',
-        loading: false,
-        activeTab: 'clone',
-        owner: '',
-        repository: '',
-        rawBranch: 'main',
-        rawPath: 'README.md',
-        result: {
-          show: false,
-          success: false,
-          proxyUrl: '',
-          error: ''
-        },
-
-        // 初始化方法
-        init() {
-          console.log('GitHub Proxy initialized');
-          // 确保初始状态完全重置
-          this.loading = false;
-          this.activeTab = 'clone';
-          this.owner = '';
-          this.repository = '';
-          this.rawBranch = 'main';
-          this.rawPath = 'README.md';
-          this.result = {
-            show: false,
-            success: false,
-            proxyUrl: '',
-            error: ''
-          };
-        },
-
-        getLangTexts() {
-          const texts = {
-            zh: {
-              gitCloneLabel: '永久 Git Clone 命令',
-              invalidRepository: '请输入有效的 GitHub 公开仓库地址，例如 https://github.com/user/repo',
-              tabClone: 'Git Clone',
-              tabArchive: 'Archive 源码包',
-              tabPip: 'pip 安装',
-              tabGo: 'Go 模块代理',
-              tabRaw: 'Raw 文件',
-              hintArchive: '提示：将 main 替换为仓库默认分支。',
-              hintRaw: '提示：将 main 与文件路径替换为实际分支与文件路径。'
-            },
-            en: {
-              gitCloneLabel: 'Permanent Git Clone Command',
-              invalidRepository: 'Enter a valid public GitHub repository URL, for example https://github.com/user/repo',
-              tabClone: 'Git Clone',
-              tabArchive: 'Source Archive',
-              tabPip: 'pip Install',
-              tabGo: 'Go Module Proxy',
-              tabRaw: 'Raw File',
-              hintArchive: 'Tip: replace main with the repository\'s default branch.',
-              hintRaw: 'Tip: replace main and the file path with the actual branch and file path.'
-            }
-          };
-          const lang = window.location.pathname === '/en' ? 'en' : 'zh';
-          return texts[lang];
-        },
-
-        getTabList() {
-          const t = this.getLangTexts();
-          return [
-            { id: 'clone', label: t.tabClone },
-            { id: 'archive', label: t.tabArchive },
-            { id: 'pip', label: t.tabPip },
-            { id: 'go', label: t.tabGo },
-            { id: 'raw', label: t.tabRaw }
-          ];
-        },
-
-        getOutputLabel() {
-          return this.getLangTexts().gitCloneLabel;
-        },
-
-        getProxyRepoUrl() {
-          return window.location.origin + '/https://github.com/' + this.owner + '/' + this.repository;
-        },
-
-        getOutputCommand() {
-          return 'git clone ' + this.getProxyRepoUrl() + '.git';
-        },
-
-        getActiveCommand() {
-          if (!this.result.success) {
-            return '';
-          }
-          const origin = window.location.origin;
-          const o = this.owner;
-          const r = this.repository;
-          const branch = (this.rawBranch || 'main').trim() || 'main';
-          const path = (this.rawPath || '').trim() || 'README.md';
-
-          switch (this.activeTab) {
-            case 'archive':
-              return 'wget ' + origin + '/https://github.com/' + o + '/' + r + '/archive/refs/heads/' + encodeURIComponent(branch) + '.zip';
-            case 'pip':
-              return 'pip install git+' + origin + '/https://github.com/' + o + '/' + r + '.git';
-            case 'go':
-              return 'git config --global url."' + origin + '/https://github.com/".insteadOf "https://github.com/"';
-            case 'raw':
-              return 'curl -L ' + origin + '/https://raw.githubusercontent.com/' + o + '/' + r + '/' + encodeURIComponent(branch) + '/' + path.split('/').map(encodeURIComponent).join('/');
-            case 'clone':
-            default:
-              return this.getOutputCommand();
-          }
-        },
-
-        getActiveHint() {
-          const t = this.getLangTexts();
-          if (this.activeTab === 'archive') {
-            return t.hintArchive;
-          }
-          if (this.activeTab === 'raw') {
-            return t.hintRaw;
-          }
-          return '';
-        },
-
-        async generateLink() {
-          this.loading = true;
-
-          try {
-            const url = new URL(this.inputUrl.trim());
-            const pathParts = url.pathname.replace(/\/$/, '').split('/').filter(Boolean);
-
-            if (
-              url.protocol !== 'https:' ||
-              url.hostname !== 'github.com' ||
-              url.username ||
-              url.password ||
-              url.search ||
-              url.hash ||
-              pathParts.length !== 2
-            ) {
-              throw new Error('invalid repository');
-            }
-
-            const owner = pathParts[0];
-            const repository = pathParts[1].replace(/\.git$/, '');
-            if (
-              !/^[A-Za-z0-9][A-Za-z0-9-]{0,38}$/.test(owner) ||
-              !/^[A-Za-z0-9._-]{1,100}$/.test(repository) ||
-              repository === '.' ||
-              repository === '..'
-            ) {
-              throw new Error('invalid repository');
-            }
-
-            this.owner = owner;
-            this.repository = repository;
-            const proxyUrl = window.location.origin + '/https://github.com/' + owner + '/' + repository + '.git';
-            this.showSuccess(proxyUrl);
-          } catch {
-            this.showError(this.getLangTexts().invalidRepository);
-          } finally {
-            this.loading = false;
-          }
-        },
-
-        showSuccess(proxyUrl) {
-          this.activeTab = 'clone';
-          this.result = {
-            show: true,
-            success: true,
-            proxyUrl: proxyUrl,
-            error: ''
-          };
-        },
-
-        showError(message) {
-          this.result = {
-            show: true,
-            success: false,
-            proxyUrl: '',
-            error: message
-          };
-        },
-
-        async copyToClipboard(text, event) {
-          try {
-            await navigator.clipboard.writeText(text);
-
-            // 获取按钮元素
-            const button = event.target.closest('button');
-            if (button) {
-              // 保存原始内容
-              const originalHTML = button.innerHTML;
-
-              // 更新按钮状态为成功
-              button.innerHTML = '<span class="mr-2">✅</span>复制成功';
-              button.classList.remove('bg-gray-600', 'hover:bg-gray-700');
-              button.classList.add('bg-green-600', 'hover:bg-green-700');
-
-              // 2秒后恢复原状
-              setTimeout(() => {
-                button.innerHTML = originalHTML;
-                button.classList.remove('bg-green-600', 'hover:bg-green-700');
-                button.classList.add('bg-gray-600', 'hover:bg-gray-700');
-              }, 2000);
-            }
-          } catch (error) {
-            console.error('复制失败:', error);
-
-            // 获取按钮元素
-            const button = event.target.closest('button');
-            if (button) {
-              // 保存原始内容
-              const originalHTML = button.innerHTML;
-
-              // 更新按钮状态为失败
-              button.innerHTML = '<span class="mr-2">❌</span>复制失败';
-              button.classList.remove('bg-gray-600', 'hover:bg-gray-700');
-              button.classList.add('bg-red-600', 'hover:bg-red-700');
-
-              // 2秒后恢复原状
-              setTimeout(() => {
-                button.innerHTML = originalHTML;
-                button.classList.remove('bg-red-600', 'hover:bg-red-700');
-                button.classList.add('bg-gray-600', 'hover:bg-gray-700');
-              }, 2000);
-            }
-          }
-        }
-      };
-    }
-  </script>
-
-</body>
-</html>
-  
+{
+ "sites":[
+{"key":"csp_Kunyu77","name":"🌤酷云七七","type":3,"api":"csp_Kunyu77","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_Bd","name":"📯哔嘀影视","type":3,"api":"csp_Bdys01","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_CZSPP","name":"🏭厂长资源","type":3,"api":"csp_Czsapp","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_AppTT","name":"🖼图图影视","type":3,"api":"csp_AppTT","playerType":1,"searchable":1,"quickSearch":1,"filterable":1},
+{"key":"Lezhu_spider","name":"🐷乐猪影视","api":"csp_Lezhu","type":3,"filterable":1,"quickSearch":1,"searchable":1},
+{"key":"Smdyy","name":"🐎神马影院","type":3,"api":"csp_Smdyy","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"mjxq_spider","name":"🌏美剧星球","type":3,"api":"csp_Mjxq","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_dd5555","name":"🎖555 影视","api":"csp_Dy555","type":3,"filterable":1,"quickSearch":1,"searchable":1},
+{"key":"csp_DiDuan","name":"🛣低端影视","type":3,"api":"csp_Ddrk","searchable":1,"quickSearch":1,"filterable":0},
+{"key":"csp_SP293","name":"🎲293影视","type":3,"api":"csp_SP293","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_NianYing","name":"🎬念影","type":3,"api":"csp_Nianying","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"小苹果","name":"🍎苹果影视","type":3,"api":"csp_LiteApple","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"KanSJ_spider","name":"🦅看视界","api":"csp_KanSJ","type":3,"filterable":1,"quickSearch":1,"searchable":1,"ext":""},
+{"key":"追剧喵","name":"🐱追剧喵","type":3,"api":"csp_ZJMiao","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"小熊","name":"🐨小熊影院","type":3,"api":"csp_Xxys","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_Cokemv","name":"🎀Cokemv","type":3,"api":"csp_Cokemv","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_LibVio","name":"🍒LibVio","type":3,"api":"csp_Lib","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_Auete","name":"🐼Auete","type":3,"api":"csp_Auete","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_Bttoo","name":"✌两个BT","type":3,"api":"csp_Bttoo","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_剧荒","name":"👿剧荒影院","type":3,"api":"csp_Juhuang","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"快看","name":"👀快看影视","type":3,"api":"csp_Kuaikan","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"3EDY","name":"🌴3EDY","type":3,"api":"csp_EEEDY","searchable":1,"quickSearch":1,"filterable":0},
+{"key":"csp_Anime1","name":"🌸日本动漫","type":3,"api":"csp_Anime1","searchable":1,"quickSearch":1,"filterable":0},
+{"key":"360_spider","name":"🏵360影视(官)","api":"csp_SP360","type":3,"filterable":1,"quickSearch":1,"searchable":1},
+{"key":"youku","name":"👑优酷(官)","type":0,"api":"https://www.zycaiji.net:7788/api.php/provide/vod/from/youku/at/xml/","searchable":0,"quickSearch":0,"filterable":0,"categories":["综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","国产剧","港台剧","日韩剧","欧美剧","惊悚片","犯罪片","冒险片","悬疑片","动画片","武侠片","奇幻片","少儿","其他片"]},
+{"key":"PpTV","name":"📺PPTV(官)","type":0,"api":"https://www.zycaiji.net:7788/api.php/provide/vod/from/pptv/at/xml/","searchable":0,"quickSearch":0,"filterable":0,"categories":["综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片","国产剧","港台剧","日韩剧","欧美剧","惊悚片","犯罪片","冒险片","悬疑片","动画片","武侠片","少儿","其他片"]},
+{"key":"csp_BBB","name":"🅱️哔哩套餐","type":3,"api":"csp_Bili","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/BiLi.json"},
+{"key":"学习","name":"📝学习园地 B站","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/B站课堂.json"},
+{"key":"软件","name":"📚软件教程 B站","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/软件教程.json"},
+{"key":"美食","name":"🍔美食合集 B站","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/美食合集.json"},
+{"key":"音乐","name":"🎤音乐现场 B站","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/音乐现场.json"},
+{"key":"热舞","name":"💃女团热舞 B站","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/女团热舞.json"},
+{"key":"棋牌","name":"♟️棋牌天地 B站","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/棋牌天地.txt"},
+{"key":"戏曲","name":"👘戏曲合集 B站","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/戏曲合集.json"},
+{"key":"短视频聚合","name":"📱短视频聚合","type":3,"api":"csp_XYQBiu","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/聚合短视频.js"},
+{"key":"csp_Yj1211","name":"📸直播合集","type":3,"api":"csp_Yj1211","searchable":1,"quickSearch":1,"filterable":0},
+{"key":"虎牙","name":"🐯虎牙","type":3,"api":"csp_XYQBiu","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/虎牙.json"},
+{"key":"csp_biubiu_斗鱼","name":"🦈斗鱼","type":3,"api":"csp_XYQBiu","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/斗鱼.json"},
+{"key":"网易CC","name":"🐠网易CC","type":3,"api":"csp_XYQBiu","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/网易CC.json"},
+{"key":"csp_xpath_酷狗MV","name":"🐶酷狗MV","type":3,"api":"csp_XYQBiu","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/酷狗mv.json"},
+{"key":"csp_xpath_kuqimv","name":"🎤酷奇MV","type":3,"api":"csp_XYQBiu","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/ 酷奇MV.json"},
+{"key":"ASMR","name":"👄ASMR19","type":1,"api":"http://www.asmr19.in/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"csp_Alist","name":"🗂Alist合集","type":3,"api":"csp_Alist","searchable":1,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/Alist.json"},
+{"key":"csp_bendi","name":"📂本地视频","type":3,"api":"csp_LocalFile","searchable":0,"quickSearch":0,"filterable":0,"type_flag":1},
+{"key":"T4聚合","name":"🌏T4聚合","type":4,"api":"https://t4.secan.icu/vod?sites=all&ali_token=https://gitcode.net/bd/v/-/raw/main/txt/al.txt&timeout=5","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"Gitcafe","name":"🔖小纸条","type":3,"api":"csp_Gitcafe","searchable":1,"quickSearch":1,"filterable":0,"ext":"8f0b3f0dc1834f309f077ea5549e99a8"},
+{"key":"17kan","name":"⚽🏀17看球","type":3,"api":"csp_XYQBiu","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/17kan.json"},
+{"key":"csp_xpath_88kanqiu","name":"⚽🏀88看球","type":3,"api":"csp_XPathMac","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XPathMac/88看球.json"},
+{"key":"csp_XYQBiu_310直播","name":"⚽🏀310直播","type":3,"api":"csp_XYQBiu","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/310直播.json"},
+{"key":"csp_xpath_球迷直播","name":"⚽🏀球迷直播","type":3,"api":"csp_XPathFilter","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XPathFilter/球迷直播.json"},
+{"key":"JRS看球网","name":"⚽🏀JRS看球网","type":3,"api":"csp_XPath","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XPath/JRS看球网.json"},
+{"key":"csp_xpath_yinfans","name":"💥音范丝4K","type":3,"api":"csp_XPath","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XPath/音范丝.json"},
+{"key":"bdys","name":"🧲哔嘀磁力","type":3,"api":"csp_XPbd","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XPbd/磁力.json"},
+{"key":"csp_xBPQ_胖虎影视","name":"🐯胖虎影视","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/xBPQ/胖虎影视.json"},
+{"key":"csp_xBPQ_在线之家","name":"️🏠在线之家","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\">&&<\",\"副标题\":\"class=\\\"pic-text text-right\\\">&&</span>\",\"线路数组\": \"class=\\\"stui-vodlist__head&&</div>\",\"线路标题\": \"<h3>&&</h3>\",\"播放数组\":\"class=\\\"stui-content__playlist&&</ul>\",\"分类\":\"电影$1#美剧$2#韩剧$3#日剧$4#泰剧$5#动漫$6\",\"分类url\":\"https://zxzj.vip/vodshow/{cateId}-{area}-------{catePg}---{year}.html\",\"筛选\":\"1\"}"},
+{"key":"csp_xBPQ_蓝光影院","name":"💎蓝光影院","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"播放数组\":\"class=\\\"module-play-list&&</div>\",\"分类\":\"国产剧$13#动漫$5#日韩剧$2#港台剧$14#电影$1#综艺$3\",\"分类url\":\"https://www.lgyy.cc/vodtype/{cateId}/page/{catePg}---.html\"}"},
+{"key":"csp_xBPQ_影视工厂","name":"🏭影视工厂","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"副标题\":\"class=\\\"handle-btn-name\\\">&&</span>\",\"导演\":\"导演：&&</div\",\"主演\":\"主演：&&</div\",\"简介\":\"简介：&&</li>\",\"播放标题\":\">&&<\",\"播放数组\":\"class=\\\"myui-content__list&&</ul>\",\"分类\":\"电视剧$2#动漫$4#电影$1#综艺$3#国产剧$13#港台剧$14\",\"分类url\":\"http://www.ysgc.cc/vodshow/{cateId}--------{catePg}---.html\",\"年份\":\"2004-2022\",\"筛选\":\"1\"}"},
+{"key":"csp_xBPQ_极品影视","name":"🍹极品影视","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放标题\":\"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list&&</div>\",\"分类url\":\"https://www.jpys.me/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html\",\"年份\":\"2000-2022\",\"筛选\":\"1\"}"},
+{"key":"csp_xBPQ_干饭影视","name":"🍚干饭影视","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"module-info-introduction-content&&</div>\",\"播放标题\":\">&&<\",\"播放数组\":\"class=\\\"stui-content__playlist&&</div>\",\"分类\":\"电视剧$2#动漫$4#电影$1#综艺$3#专题$5\",\"分类url\":\"https://www.gfysys1.com/vodshow/{cateId}--------{catePg}---.html\"}"},
+{"key":"csp_xBPQ_番茄影视","name":"🍅番茄影视","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"module-info-introduction-content&&</div>\",\"副标题\":\"class=\\\"hl-lc-1 remarks\\\">&&</span>\",\"播放标题\":\">&&<\",\"播放数组\":\"class=\\\"hl-plays-list&&</div>\",\"分类\":\"国产电视剧$13#剧电影$1#电视剧$2#综艺$3#动漫$4#纪录片$5\",\"分类url\":\"https://www.tjomet.com/vodshow/{cateId}{catelog}-{area}-{by}------{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_爱酷影视","name":"🎩爱酷影视","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"副标题\":\"class=\\\"handle-btn-name\\\">&&</span>\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"简介：&&</li>\",\"播放标题\":\"span>&&</span\",\"播放数组\":\"module-play-list&&</div>\",\"分类\":\"电视剧$2#动漫$4#电影$1#综艺$3\",\"分类url\":\"https://www.zhanlangbu.com/index.php/vod/type/id/{cateId}.html\",\"年份\":\"2004-2022\",\"筛选\":\"0\"}"},
+{"key":"csp_xBPQ_大米星球","name":"️🌏大米星球","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</small>\",\"播放标题\":\"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list&&</div>\",\"分类\":\"电影$20#电视剧$21#综艺$22#动漫$23\",\"分类url\":\"https://www.dmxq.me/vodshow/{cateId}--------{catePg}---.html\"}"},
+{"key":"csp_xBPQ_巨人影院","name":"👣巨人影院","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"副标题\":\"class=\\\"hl-lc-1 remarks\\\">&&</span>\",\"导演\": \"导演：&&</li\",\"主演\": \"主演：&&</li\",\"简介\": \"hl-content-text\\\"><em>&&</em\",\"线路数组\": \"hl-tabs-btn hl-slide-swiper&&/a>\",\"线路标题\":\"></i>&&</a>\",\"播放数组\":\"id=\\\"hl-plays-list&&</ul>\",\"播放标题\":\">&&</a\",\"分类\":\"电视剧$2#动漫$3#电影$1#综艺$4#动画片$6\",\"分类url\":\"http://www.jurenm.com/vodtype/{cateId}/page/{catePg}.html\",\"年份\":\"2000-2022\",\"筛选\":\"0\"}"},
+{"key":"csp_xBPQ_核桃影院","name":"🥯核桃影院","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"show-desc&&</p>\",\"分类\":\"数字||$124\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list-content&&</div>\",\"分类url\":\"http://kkkk.plus/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_神马影院","name":"🐎神马影院 ","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"show-desc&&</p>\",\"分类\":\"数字||$124\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list-content&&</div>\",\"分类url\":\"http://www.cx99999.cn/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_555dy","name":"🌕555电影 ","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"show-desc&&</p>\",\"分类\":\"数字||福利$124\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list-content&&</div>\",\"分类url\":\"https://www.555yy1.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_app影院","name":"🍬app影院","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"副标题\":\"class=\\\"pic-text text-right\\\">&&</span>\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"简介：&&</li>\",\"播放标题\":\">&&<\",\"播放数组\":\"class=\\\"stui-content__playlist clearfix&&</ul>\",\"分类\":\"国产电视剧$13#电视剧$2#动漫$4#电影$1#综艺$3\",\"分类url\":\"https://app.movie/index.php/vod/type/id/{cateId}/page/{catePg}.html\",\"年份\":\"2000-2022\",\"筛选\":\"0\"}"},
+{"key":"csp_xBPQ_师兄影院","name":"🧥师兄影院","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"show-desc&&</p>\",\"分类\":\"数字||$124\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list-content&&</div>\",\"分类url\":\"https://dsxys.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_嗷呜视频","name":"🦁嗷呜视频","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"show-desc&&</p>\",\"分类\":\"数字||$124\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list-content&&</div>\",\"分类url\":\"http://www.cx99999.cn/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_好看影视","name":"👛好看影视","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"show-desc&&</p>\",\"分类\":\"数字||$124\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list-content&&</div>\",\"分类url\":\"https://kh666.cc/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_看戏影视","name":"👘看戏影视","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"0\",\"副标题\":\"class=\\\"pic-text text-center\\\">&&</span>\",\"导演\": \"导演：&&</p\",\"主演\": \"主演：&&</p\",\"播放标题\":\">&&<\",\"播放数组\":\"class=\\\"stui-content__playlist clearfix&&</ul>\",\"分类\":\"电视剧$2#电影$1#动漫$4#综艺$3\",\"分类url\":\"https://www.kanxi123.net/tags/{cateId}--------{catePg}---.html\",\"年份\":\"2000-2022\",\"筛选\":\"0\"}"},
+{"key":"csp_xBPQ_抓饭体育","name":"️🎾抓饭体育","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"分类url\":\"https://www.zhuafan.tech/sports-home/category/{cateId}\",\"分类\":\"全部$/all#足球$Football#篮球$Basketball#羽乒$Badminton#台球$Billiards#棒球$Baseball#户外$Outdoors#搏击$Wrestling#综合$Others#棋盘$Boardgame#电竞$Popular#网球$Tennis#排球$Volleyball#聊天$Chat#原声$Acoustic\",\"热门推荐\":\"1\",\"起始页\":\"1\",\"直接播放\":\"1\",\"数组\":\"{&&}\",\"图片\":\"imageUrl\\\":\\\"&&\\\"\",\"标题\":\"cname\\\":\\\"&&\\\"\",\"链接\":\"id\\\":\\\"&&\\\"\",\"链接前缀\":\"https://www.zhuafan.tech/\"}"},
+{"key":"csp_xBPQ_COKEMV","name":" 🎀COKEMV","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"show-desc&&</p>\",\"分类\":\"数字||$124\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list-content&&</div>\",\"分类url\":\"https://cokemv.me/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_真不卡","name":"️⚖真不卡","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\">&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"module-info-introduction-content&&</div>\",\"播放数组\":\"class=\\\"stui-content__playlist&&</div>\",\"分类url\":\"https://www.zbkk.net/vodshow/{cateId}--------{catePg}---.html\"}"},
+{"key":"csp_xBPQ_FREEOK","name":"️🥕FREEOK","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list&&</div>\",\"分类\":\"电影$2#剧集$1#综艺$4#动漫$3#学习$27\",\"分类url\":\"https://www.86516.tk/vodshow/{cateId}-{area}--{class}-----{catePg}---{year}/\"}"},
+{"key":"csp_xBPQ_UM影视","name":"🦋UM影视","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"module-info-introduction-content&&</div>\",\"播放标题\":\"span>&&<\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list&&</div>\",\"分类url\":\"https://www.umkan.com/index.php/vod/show/id/{cateId}/page/{catePg}.html\"}"},
+{"key":"csp_xBPQ_黑洞","name":"🌑黑洞网","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"0\",\"副标题\":\"class=\\\"hl-lc-1 remarks\\\">&&</span>\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"简介：&&</li>\",\"播放标题\":\">&&<\",\"播放数组\":\"hl-list-wrap&&</div>\",\"分类\":\"电视剧$2#动漫$4#电影$1#综艺$3\",\"分类url\":\"https://www.nulltm.com/vodshow/{cateId}--------{catePg}---.html\",\"年份\":\"2000-2022\",\"筛选\":\"0\"}"},
+{"key":"csp_xBPQ_瓜皮TV","name":"🍉瓜皮TV ","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"主演\": \"主演：&&</div>\",\"导演\": \"导演：&&</a>\",\"简介\": \"module-info-introduction-content\\\"&&</div>\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"播放标题\":\"span>&&<\",\"播放数组\":\"class=\\\"module-play-list-content&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"分类\":\"电影$1#电视剧$2#综艺$3#动漫$4#少儿$20#纪录片$21\",\"分类url\":\"https://guapitv.xyz/list-{cateId}/page/{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_皮皮泡","name":"🍗皮皮泡 ","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"0\",\"副标题\":\"class=\\\"pic-text text-right\\\">&&</span>\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"播放标题\":\">&&<\",\"播放数组\":\"class=\\\"stui-content__playlistclearfix&&</ul>\",\"分类\":\"国产剧$13#电视剧$dianshiju#动漫$dongman#电影$dianyin#综艺$zongyi#纪录片$jilupian\",\"分类url\":\"https://www.pipipao.com/vodshow/id/{cateId}/page/{catePg}.htmll\",\"年份\":\"2000-2022\",\"筛选\":\"0\"}"},
+{"key":"csp_xBPQ_鸭奈飞","name":"🦆鸭奈飞 ","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"播放标题\":\"span>&&<\",\"导演\": \"导演：&&</div\",\"主演\": \"主演：&&</div\",\"简介\": \"show-desc&&</p>\",\"分类\":\"数字||$124\",\"副标题\":\"class=\\\"module-item-note\\\">&&</div>\",\"线路数组\": \"class=\\\"module-tab-item tab-item&&</div>\",\"线路标题\": \"<span>&&</span>\",\"播放数组\":\"class=\\\"module-play-list-content&&</div>\",\"分类url\":\"https://yanetflix.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\"}"},
+{"key":"csp_xBPQ_花猫","name":"️🐱花猫TV ","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":0,"filterable":0,"ext":"{\"副标题\":\"class=\\\"pic-text\\\">&&</span>\",\"线路数组\": \"/span><h3 class=\\\"title&&/h3>\",\"线路标题\": \">&&<\",\"播放标题\":\">&&<\",\"播放数组\":\"class=\\\"stui-content__playlist&&</div>\",\"分类url\":\"http://www.huamaotv.com/type/{cateId}-{catePg}.html\"}"},
+{"key":"csp_xBPQ_热播酷","name":"💽热播酷 ","type":3,"api":"csp_xBPQ","searchable":1,"quickSearch":1,"filterable":0,"ext":"{\"免嗅\":\"1\",\"副标题\":\"></i>&&</span>\",\"导演\": \"导演：&&</p\",\"主演\": \"主演：&&</p\",\"简介\": \"zkjj_a\\\"&&</span\",\"播放数组\":\"class=\\\"player&&</ul>\",\"播放标题\":\">&&</a\",\"分类\":\"电视剧$2#动漫$4#电影$1#综艺$3\",\"分类url\":\"https://www.reboku.cc/k/{cateId}-{catePg}.html\",\"年份\":\"2000-2022\",\"筛选\":\"0\"}"},
+{"key":"csp_XYQHiker_氢视频","name":"🌑氢视频","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQHiker/氢视频.json"},
+{"key":"csp_XYQHiker_冷曦影视","name":"❄冷曦影视","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQHiker/冷曦影视.json"},
+{"key":"csp_XYQHiker_heihei","name":"😁️嘿嘿影视","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQHiker/嘿嘿视频.json"},
+{"key":"csp_XYQBiu_凌云影视","name":"🍨凌云影视","type":3,"api":"csp_XYQBiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/凌云影视.json"},
+{"key":"csp_XYQBiu_凌云韩国","name":"🍱凌云韩国","type":3,"api":"csp_XYQBiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/凌云韩国.json"},
+{"key":"csp_XYQBiu_万能影院","name":"🎞万能影院","type":3,"api":"csp_XYQBiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/万能影院.json"},
+{"key":"csp_XYQBiu_大米星球","name":"🍚大米星球","type":3,"api":"csp_XYQBiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XYQ/大米星球.json"},
+{
+ "key":"csp_xb_fenggou",
+ "name":"💠疯狗影视",
+ "type":3,
+ "api":"csp_XBiu",
+ "searchable":1,
+ "quickSearch":1,
+ "filterable":0,
+ "ext":"https://m.fenggoudy3.com/list-select-id-{cateId}-type--area--year--star--state--order-addtime-p-{catePg}.html",
+ "jar":"https://agit.ai/wzs1973/test/raw/branch/master/jar/XBiu.jar;md5;F5F56C383336AB7CC88311A04CEE9755"
+},
+{
+ "key":"csp_xb_huix",
+ "name":"💠回响影视",
+ "type":3,
+ "api":"csp_XBiu",
+ "searchable":1,
+ "quickSearch":1,
+ "filterable":0,
+ "ext":"http://hxys.tv/vodshow/{cateId}-{area}-------{catePg}---{year}.html",
+ "jar":"https://agit.ai/wzs1973/test/raw/branch/master/jar/XBiu.jar;md5;F5F56C383336AB7CC88311A04CEE9755"
+},
+{
+ "key":"csp_xb_aikan",
+ "name":"💠爱看影视",
+ "type":3,
+ "api":"csp_XBiu",
+ "searchable":1,
+ "quickSearch":1,
+ "filterable":0,
+ "ext":"https://ikan6.vip/vodshow/{cateId}--------{catePg}---",
+ "jar":"https://agit.ai/wzs1973/test/raw/branch/master/jar/XBiu.jar;md5;F5F56C383336AB7CC88311A04CEE9755"
+},
+{
+ "key":"csp_xb_xkyy",
+ "name":"💠星空影院",
+ "type":3,
+ "api":"csp_XBiu",
+ "searchable":1,
+ "quickSearch":1,
+ "filterable":0,
+ "ext":"https://m.7caa.com/list/{cateId}-{catePg}.html",
+ "jar":"https://agit.ai/wzs1973/test/raw/branch/master/jar/XBiu.jar;md5;F5F56C383336AB7CC88311A04CEE9755"
+},
+{"key":"csp_xp_jLgyy","name":"💎蓝光影院","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/蓝光影院.json"},
+{"key":"干饭影视","name":"🍚干饭影视","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/干饭影视.json"},
+{"key":"口袋影院","name":"👝口袋影院","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/口袋影院.json"},
+{"key":"比特影视","name":"💰比特影视","type":3,"api":"csp_XPath","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XPath/比特影视.json"},
+{"key":"花猫影视","name":"🐱花猫影视","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/花猫影视.json"},
+{"key":"csp_biubiu_骚火电影","name":"🔥骚火电影","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/骚火电影.json"},
+{"key":"六度影视","name":"🍨六度影视","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/六度影视.json"},
+{"key":"csp_XBiubiu_UM影视","name":"🦋UM影视","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/UM影视.json"},
+{"key":"csp_biubiu_cupfox","name":"🦊茶杯狐","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/茶杯狐.json"},
+{"key":"csp_dadagui","name":"🐢达达龟","type":3,"api":"csp_XPathFilter","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XPathFilter/达达龟.json"},
+{"key":"csp_biubiu_voflix","name":"🌀voflix","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/voflix.json"},
+{"key":"csp_XBiubiu_TVB云播","name":"🌤TVB云播","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/tvb云播.json"},
+{"key":"云播看看","name":"🌨云播看看","type":3,"api":"csp_XPath","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XPath/云播看看.json"},
+{"key":"小强影迷","name":"🐲小强影迷","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/小强影迷.json"},
+{"key":"人人影视","name":"👫人人影视","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/人人影视.json"},
+{"key":"csp_XBiubiu_金眼影视","name":"🌟金眼影视","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/金眼影视.json"},
+{"key":"csp_XBiubiu_Nike影视","name":"🌹Nike影视","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/Nike影视.json"},
+{"key":"csp_XBiubiu_0855","name":"🧳0855影视","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/0855影视.json"},
+{"key":"csp_XBiubiu_2345","name":"🎞️2345影视","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/2345影视.json"},
+{"key":"动漫直链","name":"🎭动漫直链","type":3,"api":"csp_XPath","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XPath/动漫直链.json"},
+{"key":"csp_biubiu_酷云影院","name":"📽️酷云影院","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/酷云影院.json"},
+{"key":"csp_biubiu_OmoFun动漫","name":"🧚OmoFun动漫","type":3,"api":"csp_XBiubiu","searchable":1,"quickSearch":1,"filterable":0,"ext":"https://agit.ai/wzs1973/test/raw/branch/master/XB/OmoFun动漫.json"},
+{"key":"9E03","name":"🎈9E03","type":3,"api":"csp_AppYsV2","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://vod.9e03.com/lvdou_api.php/v1.vod"},
+{"key":"北雁资源","name":"🦆北雁资源","type":1,"api":"https://zy.beiyan.cc:4433/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"playUrl":"","categories":["电影","国产剧","港台剧","日韩剧","欧美剧","综艺","动漫"]},
+{"key":"刺猬影视","name":"🦔刺猬影视","type":3,"api":"csp_AppYsV2","searchable":1,"quickSearch":1,"filterable":1,"ext":"http://www.cccvvv.top/api.php/iptv/vod/"},
+{"key":"多多影视","name":"🐶多多影视","type":1,"api":"https://www.ddzyz1.com/api.php/provide/vod/","playUrl":"","searchable":1,"quickSearch":1,"filterable":1,"categories":["国产剧","港台剧","日韩剧","欧美剧","综艺","动漫","动作片","喜剧片","爱情片","科幻片","恐怖片","剧情片","战争片"]},
+{"key":"鑫总资源","name":"☔鑫总资源","type":3,"api":"csp_AppYs","searchable":0,"quickSearch":0,"filterable":0,"ext":"http://app.mmhkj.xyz/lvdou_api.php/v1.vod"},
+{"key":"QC 影视","name":"🤠QC 影视","type":3,"api":"csp_AppYs","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://www.qcsvip.com/mogai_api.php/v1.vod"},
+{"key":"玖卿乐播","name":"🧯玖卿乐播","type":3,"api":"csp_AppYs","searchable":0,"quickSearch":0,"filterable":0,"ext":"https://vod.nqcode.cn/api.php/v1.vod"},
+{"key":"尘云影视","name":"☁尘云影视","type":3,"api":"csp_AppYs","searchable":0,"quickSearch":0,"filterable":0,"ext":"http://v.i7yc.cn/api.php/v1.vod"},
+{"key":"万能影院","name":"💳万能影院","type":3,"api":"csp_AppYsV2","searchable":0,"quickSearch":0,"filterable":0,"ext":"http://app.wnvod.net/lvdou_api.php/v1.vod"},
+{"key":"波比影视","name":"🍠波比影视","type":1,"api":"http://xxhhsc.top/api.php/provide/vod/","searchable":1,"quickSearch":1},
+{"key":"每天看看","name":"🍌每天看看","type":1,"api":"http://47.113.126.237:1234/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"木子看剧","name":"🍒木子看剧","type":1,"api":"https://mzkj.maccms.cf/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"忆梦资源","name":"🥕忆梦资源","type":1,"api":"http://anltv.cn/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"天堂资源","name":"🌶天堂资源","type":1,"api":"http://vipmv.cc/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"江湖官采","name":"🍳江湖官采","type":1,"api":"http://119.29.1.173/api.php/provide/vod/","searchable":1,"quickSearch":1},
+{"key":"土狗 360","name":"🥒土狗 360","type":1,"api":"http://360.tgzy.cc/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"红牛资源","name":"🐮红牛资源","type":1,"api":"https://www.hongniuzy2.com/api.php/provide/vod/","searchable":1,"quickSearch":1},
+{"key":"樱花资源","name":"🌸樱花资源","type":1,"api":"https://m3u8.apiyhzy.com/api.php/provide/vod/","searchable":1,"quickSearch":1},
+{"key":"卧龙资源","name":"🐉卧龙资源","type":1,"api":"https://collect.wolongzyw.com/api.php/provide/vod/","searchable":1,"quickSearch":1},
+{"key":"影图影视","name":"🥪影图影视","type":1,"api":"https://cj.vodimg.top/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"天天影视","name":"🥗天天影视","type":1,"api":"http://tttv.cf/api.php/provide/vod/","searchable":1,"quickSearch":1},
+{"key":"幻风影视","name":"🥫幻风影视","type":1,"api":"http://vip857.top/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"小鸟动漫","name":"🍚小鸟动漫","type":1,"api":"http://xydm.baicai.buzz/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"海玉影视","name":"🍬海玉影视","type":1,"api":"http://tv2.hykjtv.cn/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"百淘影视","name":"🍨百淘影视","type":1,"api":"http://ys.58g8.com/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"阿里影视","name":"🥤阿里影视","type":1,"api":"http://aliys.cn:90/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"千寻时光","name":"🍱千寻时光","type":1,"api":"http://wy.dqyhg.cn/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"MX 影院","name":"🌭MX 影院","type":1,"api":"http://49.235.107.145:81/api.php/provide/vod/","searchable":0,"quickSearch":0},
+{"key":"MBO影视","name":"🍹MBO 影视","type":0,"api":"https://www.mbomovie.com/api.php/provide/vod/at/xml/","searchable":0,"quickSearch":0},
+{"key":"影库资源","name":"🐾影库资源","type":1,"api":"https://api.ykapi.net/api.php/provide/vod/from/ykm3u8/","searchable":1,"quickSearch":1},
+{"key":"KK资源","name":"🐾KK资源","type":1,"api":"http://kkzy5.com/api.php/provide/vod/","searchable":1,"quickSearch":1},
+{"key":"Upyunso","name":"🌦UP云搜","type":3,"api":"csp_Upyunso","playerType":1,"searchable":1,"quickSearch":1,"filterable":0,"ext":"8f0b3f0dc1834f309f077ea5549e99a8"},
+{"key":"FindZY","name":"🔍找资源","type":3,"api":"csp_Zhaozy","searchable":1,"quickSearch":1,"filterable":0,"ext":"8f0b3f0dc1834f309f077ea5549e99a8"},
+{"key":"AliPS","name":"📀盘搜","type":3,"api":"csp_AliPS","searchable":1,"quickSearch":1,"filterable":0,"ext":"8f0b3f0dc1834f309f077ea5549e99a8"},
+{"key":"csp_Yiso","name":"🎯易搜","type":3,"api":"csp_Yiso","searchable":1,"quickSearch":1,"filterable":0,"ext":"8f0b3f0dc1834f309f077ea5549e99a8"},
+{"key":"push_agent","name":"📨推送","type":3,"api":"csp_PushAgent","searchable":1,"quickSearch":1,"filterable":0,"ext":"8f0b3f0dc1834f309f077ea5549e99a8"}
+],
+"spider":"https://agit.ai/wzs1973/test/raw/branch/master/jar/999.png;md5;3E92F56BD34DBC49F26EBCE77B845255",
+"wallpaper":"https://tool.weetai.cn/api",
+"lives":[{"group":"redirect","channels":[{"name":"live","urls":["proxy://do=live&type=txt&ext=aHR0cHM6Ly9naXRjb2RlLm5ldC9iZC92Ly0vcmF3L21haW4vbGl2ZS96Yi50eHQ="]}]}],
+"parses":[
+{"name":"解析聚合","type":3,"url":"Demo"},
+{"name":"Json并发","type":2,"url":"Parallel"},
+{"name":"Json轮询","type":2,"url":"Sequence"},
+{"name":"解析1","type":1,"url":"http://newjiexi.gotka.top/keyu3.php?url=","ext":{"flag":["qq","腾讯","qiyi","爱奇艺","奇艺","youku","优酷","mgtv","芒果","letv","乐视","pptv","PPTV","sohu","bilibili","哔哩哔哩","哔哩"],"header":{"User-Agent":"okhttp/4.1.0"}}},
+{"name":"解析2","type":1,"url":"http://newjiexi.gotka.top/keyu3.php?url=","ext":{"flag":["qq","腾讯","qiyi","爱奇艺","奇艺","youku","优酷","mgtv","芒果","letv","乐视","pptv","PPTV","sohu","bilibili","哔哩哔哩","哔哩"],"header":{"User-Agent":"okhttp/4.1.0"}}},
+{"name":"解析3","type":0,"url":"https://h5.freejson.xyz/player/?url=","ext":{"flag":["qq","腾讯","qiyi","爱奇艺","奇艺","youku","优酷","mgtv","芒果","letv","乐视","pptv","PPTV","sohu","bilibili","哔哩哔哩","哔哩"],"header":{"User-Agent":"okhttp/4.1.0"}}},
+{"name":"解析4","type":1,"url":"https://play.fuqizhishi.com/juhe/API.php?appkey=caijijuhe220902&url="},
+{"name":"解析5","type":1,"url":"https://play.fuqizhishi.com/jx/API.php?appkey=xiaobaiiiii&url="},
+{"name":"解析6","type":1,"url":"https://v.2080kk.com/home/api?type=ys&uid=1308653&key=behnpstwxBCHJMQ029&url="},
+{"name":"解析7","type":0,"url":"https://www.ckplayer.vip/jiexi/?url="},
+{"name":"解析8","type":0,"url":"https://www.nxflv.com/?url="},
+{"name":"解析9","type":0,"url":"https://svip.bljiex.cc/?v="},
+{"name":"解析10","type":0,"url":"http://www.ckmov.vip/api.php?url="},
+{"name":"解析11","type":0,"url":"https://jx.4kdv.com/?url="},
+{"name":"解析12","type":0,"url":"https://jx.m3u8.tv/jiexi/?url="},
+{"name":"解析13","type":0,"url":"https://www.playm3u8.cn/jiexi.php?url="},
+{"name":"解析14","type":0,"url":"https://okjx.cc/?url="},
+{"name":"解析15","type":0,"url":"https://www.8090g.cn/?url="},
+{"name":"解析16","type":0,"url":"https://play.fuqizhishi.com/jx/API.php?appkey=xiaobai888&url="},
+{"name":"解析17","type":0,"url":"https://jx.xmflv.com/?url="},
+{"name":"解析18","type":0,"url":"https://jx.bozrc.com:4433/player/?url="},
+{"name":"解析19","type":0,"url":"https://www.yemu.xyz/?url="},
+{"name":"解析20","type":0,"url":"https://parse.123mingren.com/?url="},
+{"name":"解析21","type":0,"url":"http://api.wpsseo.cn/?v="},
+{"name":"解析22","type":0,"url":"https://go.yh0523.cn/y.cy?url="},
+{"name":"解析23","type":0,"url":"https://www.pangujiexi.cc/jiexi.php?url="},
+{"name":"解析24","type":0,"url":"https://jx.iztyy.com/svip/?url="}
+],
+"flags":["youku","qq","iqiyi","qiyi","letv","sohu","tudou","pptv","mgtv","wasu","bilibili","renrenmi"],
+"ijk":[{"group":"软解码","options":[{"category":4,"name":"opensles","value":"0"},{"category":4,"name":"overlay-format","value":"842225234"},{"category":4,"name":"framedrop","value":"1"},{"category":4,"name":"soundtouch","value":"1"},{"category":4,"name":"start-on-prepared","value":"1"},{"category":1,"name":"http-detect-range-support","value":"0"},{"category":1,"name":"fflags","value":"fastseek"},{"category":2,"name":"skip_loop_filter","value":"48"},{"category":4,"name":"reconnect","value":"1"},{"category":4,"name":"enable-accurate-seek","value":"0"},{"category":4,"name":"mediacodec","value":"0"},{"category":4,"name":"mediacodec-auto-rotate","value":"0"},{"category":4,"name":"mediacodec-handle-resolution-change","value":"0"},{"category":4,"name":"mediacodec-hevc","value":"0"},{"category":1,"name":"dns_cache_timeout","value":"600000000"}]},{"group":"硬解码","options":[{"category":4,"name":"opensles","value":"0"},{"category":4,"name":"overlay-format","value":"842225234"},{"category":4,"name":"framedrop","value":"1"},{"category":4,"name":"soundtouch","value":"1"},{"category":4,"name":"start-on-prepared","value":"1"},{"category":1,"name":"http-detect-range-support","value":"0"},{"category":1,"name":"fflags","value":"fastseek"},{"category":2,"name":"skip_loop_filter","value":"48"},{"category":4,"name":"reconnect","value":"1"},{"category":4,"name":"enable-accurate-seek","value":"0"},{"category":4,"name":"mediacodec","value":"1"},{"category":4,"name":"mediacodec-auto-rotate","value":"1"},{"category":4,"name":"mediacodec-handle-resolution-change","value":"1"},{"category":4,"name":"mediacodec-hevc","value":"1"},{"category":1,"name":"dns_cache_timeout","value":"600000000"}]}],"ads":["mimg.0c1q0l.cn","www.googletagmanager.com","www.google-analytics.com","mc.usihnbcq.cn","mg.g1mm3d.cn","mscs.svaeuzh.cn","cnzz.hhttm.top","tp.vinuxhome.com","cnzz.mmstat.com","www.baihuillq.com","s23.cnzz.com","z3.cnzz.com","c.cnzz.com","stj.v1vo.top","z12.cnzz.com","img.mosflower.cn","tips.gamevvip.com","ehwe.yhdtns.com","xdn.cqqc3.com","www.jixunkyy.cn","sp.chemacid.cn","hm.baidu.com","s9.cnzz.com","z6.cnzz.com","um.cavuc.com","mav.mavuz.com","wofwk.aoidf3.com","z5.cnzz.com","xc.hubeijieshikj.cn","tj.tianwenhu.com","xg.gars57.cn","k.jinxiuzhilv.com","cdn.bootcss.com","ppl.xunzhuo123.com","xomk.jiangjunmh.top","img.xunzhuo123.com","z1.cnzz.com","s13.cnzz.com","xg.huataisangao.cn","z7.cnzz.com","xg.huataisangao.cn","z2.cnzz.com","s96.cnzz.com","q11.cnzz.com","thy.dacedsfa.cn","xg.whsbpw.cn","s19.cnzz.com","z8.cnzz.com","s4.cnzz.com","f5w.as12df.top","ae01.alicdn.com","www.92424.cn","k.wudejia.com","vivovip.mmszxc.top","qiu.xixiqiu.com","cdnjs.hnfenxun.com","cms.qdwght.com"]}
