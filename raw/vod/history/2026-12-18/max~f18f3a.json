@@ -1,0 +1,765 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Proxy - 免费 GitHub 下载与 Git Clone 加速</title>
+  <meta name="description" content="使用 GitHubProxy.cc 代理下载公开 GitHub 仓库的 Release 附件、源码压缩包和 Raw 文件，或生成 Git Clone 命令。免费、无需注册；不提供网页镜像或私有仓库代理。">
+  <meta name="keywords" content="github proxy, github 代理, github 加速, git proxy, ghproxy, git clone 加速, github release 下载加速, github 文件下载加速, github下载慢">
+  
+  <!-- Fast360 统计 -->
+  <script>
+    if (typeof window.plausible !== 'function') {
+      window.plausible = function() {
+        if (window.plausible.q.length < 50) {
+          window.plausible.q.push(arguments);
+        }
+      };
+      window.plausible.q = [];
+    }
+  </script>
+  <script defer data-domain="githubproxy.cc" src="https://t.fast360.xyz/js/script.js"></script>
+
+  <!-- 百度统计 -->
+  <script>
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "https://hm.baidu.com/hm.js?168e4856bb9c081d57d797f7cd9d453d";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+  </script>
+
+  
+  <!-- Google广告 -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5357083224122554" crossorigin="anonymous"></script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D653RNFZXQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D653RNFZXQ');
+  </script>
+
+  <!-- 语言切换链接 -->
+  <link rel="alternate" hreflang="zh-CN" href="https://githubproxy.cc/">
+  <link rel="alternate" hreflang="en" href="https://githubproxy.cc/en">
+
+
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://githubproxy.cc/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://githubproxy.cc/">
+  <meta property="og:title" content="GitHub Proxy - 免费 GitHub 下载与 Git Clone 加速">
+  <meta property="og:description" content="使用 GitHubProxy.cc 代理下载公开 GitHub 仓库的 Release 附件、源码压缩包和 Raw 文件，或生成 Git Clone 命令。免费、无需注册；不提供网页镜像或私有仓库代理。">
+  <meta property="og:image" content="https://img.githubproxy.cc/og-image.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://githubproxy.cc/">
+  <meta property="twitter:title" content="GitHub Proxy - 免费 GitHub 下载与 Git Clone 加速">
+  <meta property="twitter:description" content="使用 GitHubProxy.cc 代理下载公开 GitHub 仓库的 Release 附件、源码压缩包和 Raw 文件，或生成 Git Clone 命令。免费、无需注册；不提供网页镜像或私有仓库代理。">
+  <meta property="twitter:image" content="https://img.githubproxy.cc/og-image.png">
+  <meta property="twitter:site" content="@githubproxy">
+
+  
+  <!-- WebApplication 结构化数据 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "GitHub Proxy - GitHub 克隆与文件下载加速服务",
+    "description": "使用 GitHubProxy.cc 代理下载公开 GitHub 仓库的 Release 附件、源码压缩包和 Raw 文件，或生成 Git Clone 命令。免费、无需注册；不提供网页镜像或私有仓库代理。",
+    "url": "https://githubproxy.cc/",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript. Requires HTML5.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CNY",
+      "availability": "https://schema.org/InStock"
+    },
+    "featureList": ["Git Clone 只读克隆加速","GitHub Release 附件下载加速","Raw 文件（raw.githubusercontent.com）下载加速","Archive 源码包（zip / tar.gz）下载加速","支持大文件流式下载","全球 CDN 边缘加速","完全免费无需注册","HTTPS 加密传输","pip 安装与 Git URL 替换配置"],
+    "screenshot": "https://img.githubproxy.cc/og-image.png",
+    "author": {
+      "@type": "Organization",
+      "name": "GitHub Proxy"
+    },
+    "provider": {
+      "@type": "Organization",
+      "name": "GitHub Proxy",
+      "url": "https://githubproxy.cc/"
+    },
+    "keywords": "github proxy, github 代理, github 加速, git proxy, ghproxy, git clone 加速, github release 下载加速, github 文件下载加速",
+    "inLanguage": "zh-CN",
+    "isAccessibleForFree": true,
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://githubproxy.cc/"
+    }
+  }
+  </script>
+
+  <!-- FAQPage 结构化数据 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "GitHub Proxy是什么，能代理什么？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "GitHubProxy.cc 为公开 GitHub 仓库提供只读克隆和文件下载代理，支持 Git Clone、Release 附件、源码压缩包及 Raw 文件。不代理网页、API、私有仓库或 Git LFS，不支持 Push，也不接受 GitHub 凭据。实际速度取决于网络和上游响应。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "GitHub下载慢，应该用仓库链接还是附件链接？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "克隆仓库或下载源码 ZIP 时，在生成器填写公开仓库主页或 HTTPS .git 地址。下载已发布的安装包或其他 Release 附件时，复制具体附件直链并按使用说明中的格式添加本站前缀；下载单个文件则使用 Raw 地址。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "如何通过代理执行git clone？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "将公开仓库主页或 HTTPS .git 地址填入生成器，复制 Git Clone 命令后在已安装 Git 的终端运行。使用说明中静态模板的 OWNER/REPO 需替换为真实仓库。单次 Clone 命令无需更改全局代理配置；生成命令不会验证仓库存在，也不表示克隆已经完成。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "怎么下载GitHub Release附件，为什么表单不接受它？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "进入项目的 Release 页面，复制具体附件的 /releases/download/TAG/ASSET 下载链接，先核对原始链接，再在完整 HTTPS 链接前加 https://githubproxy.cc/。不要复制 Release 列表页。表单只接受仓库主页或 HTTPS .git 地址，不接受附件直链；代理不保证一定更快。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "怎么下载Raw文件，为什么blob页面链接不一样？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Raw 返回文件原始内容，github.com/.../blob/... 是 HTML 页面，不能当作 Raw 地址。可先将公开仓库主页填入生成器，再在 Raw 标签中填写实际分支与文件路径；默认 main 和 README.md 不一定适用。Raw 边缘缓存为 15 分钟，限制为 100 MiB（104,857,600 字节），不保证更新即时可见；无长度或长度不实的响应超限会中断连接。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "下载源码ZIP和git clone有什么区别？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "源码 ZIP 是指定分支或版本的文件快照，不含 Git 历史，适合阅读和离线构建；git clone 创建可用 Git 管理的本地仓库，之后可 Fetch/Pull。生成器的 Archive 命令默认 main 分支，使用前应核对并替换实际分支。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "有没有免费且无需注册的GitHub下载代理？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "本站当前免费，无需注册。仅代理公开仓库的只读克隆与支持的文件下载，异常请求可能受限。使用模板前请替换所有大写占位符。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "服务有哪些安全边界？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "HTTPS 仅保护传输，不保证上游文件安全；下载后仍应核对发布者、版本与校验信息。Raw 文件可能短期缓存。Go 标签生成的 Git URL 替换命令会写入本机全局 Git 配置，并非通用 GOPROXY 服务。可在 /report 举报滥用。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "遇到下载失败怎么办？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "核对仓库是否公开存在、链接类型、分支和文件路径，再核对原始 GitHub 链接或稍后重试。私有、已删除或被封禁（HTTP 451）的资源无法使用；Raw 超过 100 MiB 时可能返回 413 或中断传输。"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Robots -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  
+  <!-- Google广告 -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5357083224122554" crossorigin="anonymous"></script>
+
+  <!-- 图标 -->
+  <link rel="apple-touch-icon" sizes="180x180" href="https://img.githubproxy.cc/icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://img.githubproxy.cc/icon.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://img.githubproxy.cc/icon.png">
+  <link rel="shortcut icon" href="https://img.githubproxy.cc/icon.png">
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; --paper:#F6F5F1; --surface:#FFF; --ink:#242824; --muted:#5D655F; --line:#D8DDD6; --control-border:#7D8A80; --accent:#355F50; --accent-hover:#294A3F; --accent-soft:#EAF0EB; --error:#9B3434; }
+    * { box-sizing:border-box; }
+    [x-cloak] { display:none !important; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif; font-size:17px; line-height:28px; }
+    a { color:var(--accent); text-underline-offset:4px; overflow-wrap:anywhere; }
+    a:hover { color:var(--accent-hover); }
+    button,input { font:inherit; }
+    button,a,input,summary { -webkit-tap-highlight-color:transparent; }
+    button { cursor:pointer; }
+    button,input { min-height:44px; border:1px solid var(--control-border); border-radius:6px; }
+    button { padding:10px 18px; color:var(--accent); background:var(--surface); font-size:16px; line-height:24px; transition:background-color 120ms,color 120ms; }
+    button:hover { background:var(--accent-soft); }
+    button:disabled { cursor:wait; opacity:.7; }
+    :focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+    input { width:100%; min-width:0; padding:12px 14px; color:var(--ink); background:var(--surface); }
+    input::placeholder { color:var(--muted); opacity:1; }
+    input[aria-invalid="true"] { border-color:var(--error); }
+    .shell { width:calc(100% - 64px); max-width:1160px; margin-inline:auto; }
+    .site-header { border-bottom:1px solid var(--line); }
+    .header-inner { min-height:84px; display:flex; align-items:center; gap:32px; }
+    .brand { color:var(--ink); font-size:22px; line-height:30px; font-weight:600; text-decoration:none; letter-spacing:-.5px; }
+    .site-nav { display:flex; align-items:center; gap:28px; margin-left:auto; }
+    .site-nav a,.language-link { display:inline-flex; align-items:center; min-height:44px; font-size:16px; line-height:24px; font-weight:500; text-decoration:none; }
+    .language-link { color:var(--ink); }
+    main { padding-top:48px; }
+    h1,h2,h3,p { margin:0; }
+    h1 { max-width:1000px; font-size:38px; line-height:50px; font-weight:600; letter-spacing:-1px; }
+    h2 { font-size:28px; line-height:38px; font-weight:600; letter-spacing:-.5px; }
+    h3 { font-size:18px; line-height:28px; font-weight:600; }
+    .hero-intro { max-width:900px; color:var(--muted); margin-top:18px; }
+    .workbench { margin-top:28px; border:1px solid var(--control-border); border-radius:8px; background:var(--surface); overflow:hidden; }
+    .input-area,.output-area { padding:28px 32px; }
+    label { display:block; font-size:16px; line-height:24px; font-weight:500; margin-bottom:10px; }
+    .input-row { display:flex; align-items:stretch; gap:12px; }
+    .input-row input { flex:1; }
+    .primary-button { background:var(--accent); color:white; border-color:var(--accent); font-weight:500; flex-shrink:0; }
+    .primary-button:hover { background:var(--accent-hover); }
+    .field-help,.status,.command-hint,.copy-feedback { font-size:16px; line-height:26px; color:var(--muted); }
+    .field-help { margin-top:8px; }
+    .output-area { border-top:1px solid var(--line); }
+    .output-heading { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+    .output-heading h2 { font-size:18px; line-height:28px; letter-spacing:0; }
+    .output-heading span { color:var(--muted); font-size:14px; line-height:22px; letter-spacing:1px; }
+    .empty-output { display:flex; align-items:center; color:var(--muted); font-size:16px; line-height:26px; }
+    .command-options { display:flex; flex-wrap:wrap; gap:4px 16px; margin:16px 0; border-bottom:1px solid var(--line); }
+    .command-options button { border:0; border-bottom:2px solid transparent; border-radius:0; padding:10px 2px; font-size:16px; color:var(--muted); background:transparent; }
+    .command-options button:hover { color:var(--accent); }
+    .command-options button[aria-pressed="true"] { color:var(--accent); border-bottom-color:var(--accent); font-weight:600; }
+    .command-parameters { display:grid; grid-template-columns:1fr 2fr; gap:16px; margin-bottom:16px; }
+    .command-parameters > div { min-width:0; }
+    .command-surface { background:var(--paper); padding:20px; border-radius:6px; }
+    pre { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; }
+    code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:16px; line-height:26px; }
+    .command-hint { margin-top:12px; }
+    .copy-row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:16px; }
+    .error { color:var(--error); font-size:16px; line-height:26px; }
+    .error strong { display:block; margin-bottom:4px; }
+    .content-section { margin-top:64px; scroll-margin-top:24px; }
+    .section-header { display:flex; align-items:baseline; gap:16px; margin-bottom:24px; }
+    .section-number { font-family:ui-monospace,monospace; font-size:14px; color:var(--muted); }
+    .section-intro { max-width:960px; margin:16px 0 28px; color:var(--muted); font-size:16px; line-height:26px; }
+    .resource-guide { width:100%; table-layout:fixed; border-collapse:collapse; font-size:16px; line-height:26px; }
+    .resource-guide caption { text-align:left; color:var(--muted); margin-bottom:16px; }
+    .resource-guide th,.resource-guide td { padding:20px 16px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+    .resource-guide th:first-child,.resource-guide td:first-child { padding-left:0; }
+    .resource-guide thead th { font-size:14px; line-height:22px; color:var(--muted); font-weight:500; border-top:1px solid var(--line); }
+    .resource-guide thead th:nth-child(1) { width:20%; }
+    .resource-guide thead th:nth-child(2) { width:23%; }
+    .resource-guide thead th:nth-child(3) { width:31%; }
+    .resource-guide thead th:nth-child(4) { width:26%; }
+    .resource-guide th[scope="row"] { font-weight:600; }
+    .template-list { margin:0; }
+    .template-list > div { display:grid; grid-template-columns:220px minmax(0,1fr); gap:24px; padding:20px 0; border-bottom:1px solid var(--line); }
+    .template-label { font-size:16px; line-height:26px; font-weight:500; }
+    dd { margin:0; min-width:0; }
+    .resource-template { display:block; padding:12px 16px; background:var(--surface); white-space:pre-wrap; overflow-wrap:anywhere; }
+    .usage-notes { color:var(--muted); padding-left:24px; margin:28px 0 12px; font-size:16px; line-height:26px; }
+    .usage-notes li { margin-bottom:12px; }
+    .back-link { display:inline-flex; min-height:44px; align-items:center; font-size:16px; }
+    .faq-list { border-top:1px solid var(--line); }
+    details { border-bottom:1px solid var(--line); }
+    summary { min-height:56px; padding:16px 32px 16px 0; cursor:pointer; font-weight:500; position:relative; list-style:none; }
+    summary::-webkit-details-marker { display:none; }
+    summary::after { content:'+'; position:absolute; right:4px; top:16px; color:var(--accent); }
+    details[open] summary::after { content:'−'; }
+    details p { max-width:960px; color:var(--muted); font-size:16px; line-height:28px; padding:0 0 28px; }
+    .site-footer { margin-top:64px; border-top:1px solid var(--line); padding:28px 0; font-size:14px; line-height:24px; color:var(--muted); }
+    .footer-top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px 24px; }
+    .footer-links { display:flex; flex-wrap:wrap; gap:0 20px; }
+    .footer-links a,.report-link { display:inline-flex; align-items:center; min-height:44px; }
+    .copyright { margin-top:8px; }
+    @media(max-width:700px) {
+      .shell { width:calc(100% - 40px); }
+      .header-inner { flex-wrap:wrap; gap:0; padding-top:12px; }
+      .brand { order:0; }
+      .language-link { margin-left:auto; order:1; }
+      .site-nav { width:100%; min-width:0; flex-wrap:wrap; margin-left:0; gap:0 20px; order:2; padding:4px 0 8px; }
+      main { padding-top:32px; }
+      h1 { font-size:28px; line-height:38px; letter-spacing:-.6px; }
+      h2 { font-size:26px; line-height:36px; }
+      .input-area,.output-area { padding:20px 16px; }
+      .input-row { flex-direction:column; }
+      .command-parameters { grid-template-columns:1fr; }
+      .content-section { margin-top:40px; }
+      .section-header { gap:12px; margin-bottom:16px; }
+      .resource-guide,.resource-guide tbody { display:block; }
+      .resource-guide caption { display:block; width:100%; }
+      .resource-guide thead { display:none; }
+      .resource-guide tr { display:block; padding:16px 0; border-bottom:1px solid var(--line); }
+      .resource-guide th,.resource-guide td { display:block; width:100%; padding:8px 0; border:0; }
+      .resource-guide th[scope="row"] { padding-top:0; font-size:16px; }
+      .resource-guide td::before { content:attr(data-label); display:block; font-size:14px; line-height:22px; color:var(--muted); margin-bottom:4px; }
+      .template-list > div { grid-template-columns:1fr; gap:8px; }
+      .resource-template { padding:12px; }
+      .command-surface { padding:16px; }
+      code { font-size:15px; line-height:25px; }
+      .site-footer { margin-top:40px; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none !important; animation:none !important; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="GitHubProxy.cc">GitHubProxy.cc</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#supported-resources">支持资源</a>
+        <a href="#usage">使用说明</a>
+        <a href="#faq">常见问题</a>
+        <a href="/blog">使用指南</a>
+      </nav>
+      <a href="/en" class="language-link" lang="en">English</a>
+    </div>
+  </header>
+
+  <main class="shell" x-data="githubProxy()" x-init="init()">
+    <section id="command-generator" aria-labelledby="page-title">
+      <h1 id="page-title">GitHub Proxy：GitHub 代理下载与 Clone 加速</h1>
+      <p class="hero-intro">公开仓库的只读克隆与文件下载。当前免费，无需注册。</p>
+      <div class="workbench">
+        <div class="input-area">
+          <label for="repo-url">GitHub 仓库地址</label>
+          <div class="input-row">
+            <input id="repo-url" type="url" x-model="inputUrl" @input="onRepositoryInput()"
+              @keyup.enter="generateLink('enter')" placeholder="https://github.com/user/repository"
+              :aria-invalid="result.show && !result.success ? 'true' : 'false'"
+              :aria-describedby="result.show && !result.success ? 'repository-help generation-error' : 'repository-help'" autocomplete="off" spellcheck="false" />
+            <button type="button" class="primary-button" data-testid="generate-button" @click="generateLink('button')" :disabled="loading">
+              <span x-text="loading ? '转换中...' : '生成命令'"></span>
+            </button>
+          </div>
+          <p id="repository-help" class="field-help">仅支持公开仓库主页或以 .git 结尾的HTTPS地址</p>
+        </div>
+        <div class="output-area">
+          <div class="output-heading"><h2>命令输出</h2><span>HTTPS / PUBLIC</span></div>
+          <p class="empty-output" x-show="!result.show">粘贴仓库地址并生成命令；Release 附件请查看使用说明。</p>
+          <div id="generation-error" data-testid="generation-error" class="error" x-cloak x-show="result.show && !result.success" role="status" aria-live="polite">
+            <strong>请检查仓库地址</strong><p x-text="result.error"></p>
+          </div>
+          <div data-testid="generation-result" x-cloak x-show="result.show && result.success">
+            <p class="status" role="status" aria-live="polite" x-text="result.show && result.success ? '命令已生成，尚未执行或验证仓库。' : ''"></p>
+            <div class="command-options" role="group" aria-label="命令类型">
+              <template x-for="tab in getTabList()" :key="tab.id">
+                <button type="button" @click="selectCommand(tab.id)" :data-command="tab.id" :aria-pressed="activeTab === tab.id ? 'true' : 'false'" x-text="tab.label"></button>
+              </template>
+            </div>
+            <div class="command-parameters" x-show="activeTab === 'archive' || activeTab === 'raw'">
+              <div>
+                <label for="raw-branch">分支</label>
+                <input id="raw-branch" type="text" x-model="rawBranch" @input="onCommandParametersChange()" placeholder="main" spellcheck="false" />
+              </div>
+              <div x-show="activeTab === 'raw'">
+                <label for="raw-path">文件路径</label>
+                <input id="raw-path" type="text" x-model="rawPath" @input="onCommandParametersChange()" placeholder="README.md" spellcheck="false" />
+              </div>
+            </div>
+            <div class="command-surface"><pre><code data-testid="command-output" x-text="getActiveCommand()"></code></pre></div>
+            <p class="command-hint" x-show="getActiveHint()" x-text="getActiveHint()"></p>
+            <div class="copy-row">
+              <button type="button" data-testid="copy-button" @click="copyToClipboard(getActiveCommand(), $event)" :disabled="copyState === 'pending'" :aria-busy="copyState === 'pending' ? 'true' : 'false'" x-text="getCopyLabel()"></button>
+              <p class="copy-feedback" role="status" aria-live="polite" x-text="getCopyFeedback()"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="supported-resources" class="content-section" aria-labelledby="resources-title">
+      <span id="features"></span><span id="comparison"></span>
+      <div class="section-header"><span class="section-number" aria-hidden="true">01</span><h2 id="resources-title">支持资源与链接选择</h2></div>
+      
+        <table id="resource-guide-table" class="resource-guide">
+          <caption>按任务选择 GitHub 链接与下载方法（仅限公开仓库）</caption>
+          <thead><tr><th scope="col">任务 / 资源</th><th scope="col">需要的链接</th><th scope="col">操作步骤</th><th scope="col">区别与限制</th></tr></thead>
+          <tbody><tr><th scope="row">克隆仓库 / Git Clone</th><td data-label="需要的链接">公开仓库主页或 HTTPS .git 地址</td><td data-label="操作步骤">填入生成器，复制 Git Clone 命令，在已安装 Git 的终端运行。</td><td data-label="区别与限制">包含 Git 历史，可继续 Fetch/Pull；只读，不支持 Push。</td></tr><tr><th scope="row">下载源码 ZIP / Archive</th><td data-label="需要的链接">公开仓库主页或 HTTPS .git 地址</td><td data-label="操作步骤">使用生成器的 Archive 标签，核对实际分支后执行命令。</td><td data-label="区别与限制">文件快照，不含 Git 历史；默认 main 需核对。</td></tr><tr><th scope="row">下载 Release 附件</th><td data-label="需要的链接">具体附件的 /releases/download/TAG/ASSET 直链</td><td data-label="操作步骤">打开项目 Release 页面，复制具体附件链接，核对原始链接后添加本站前缀。</td><td data-label="区别与限制">不要使用 Release 列表页；附件直链不能填入仓库生成器。</td></tr><tr><th scope="row">下载 Raw 文件</th><td data-label="需要的链接">手动拼接使用 Raw 直链；生成器使用公开仓库主页</td><td data-label="操作步骤">生成器先填仓库主页，再在 Raw 标签填实际分支与路径；Raw 直链仅按下方模板手动拼接，不填入生成器。</td><td data-label="区别与限制">blob 是网页，不能当 Raw 链接；15 分钟边缘缓存，100 MiB 上限。</td></tr></tbody>
+        </table>
+    </section>
+
+    <section id="usage" class="content-section" aria-labelledby="usage-title">
+      <span id="technical-principles"></span><span id="use-cases"></span>
+      <div class="section-header"><span class="section-number" aria-hidden="true">02</span><h2 id="usage-title">使用说明</h2></div>
+      
+        <h3>静态操作模板</h3>
+        <p class="section-intro">请替换所有大写占位符 OWNER、REPO、BRANCH、TAG、ASSET 和 PATH，并核对真实分支、文件路径或附件名称。这些示例不会自动发起请求，也不代表仓库或文件存在。</p>
+        <dl class="template-list"><div><dt class="template-label">Git Clone</dt><dd><code class="resource-template">git clone https://githubproxy.cc/https://github.com/OWNER/REPO.git</code></dd></div><div><dt class="template-label">源码 ZIP</dt><dd><code class="resource-template">wget https://githubproxy.cc/https://github.com/OWNER/REPO/archive/refs/heads/BRANCH.zip</code></dd></div><div><dt class="template-label">Release 原始附件链接</dt><dd><code class="resource-template">https://github.com/OWNER/REPO/releases/download/TAG/ASSET</code></dd></div><div><dt class="template-label">Release 代理链接</dt><dd><code class="resource-template">https://githubproxy.cc/https://github.com/OWNER/REPO/releases/download/TAG/ASSET</code></dd></div><div><dt class="template-label">Raw 代理链接</dt><dd><code class="resource-template">https://githubproxy.cc/https://raw.githubusercontent.com/OWNER/REPO/BRANCH/PATH</code></dd></div></dl>
+      <ul class="usage-notes"><li>将公开仓库主页或 HTTPS .git 地址粘贴到生成器，复制命令后在终端执行。</li><li>Archive 与 Raw 默认 main 分支，请替换为实际分支及文件路径。</li><li>Release 附件：在原始 HTTPS 附件直链前加本站地址与斜杠；表单不接收此类直链。</li><li>Go 标签生成 Git URL 替换配置，执行会写入本机全局 Git 配置，并非通用 GOPROXY 服务。</li>
+        <li>仅支持公开仓库：不代理网页、API、私有仓库或 Git LFS，不支持 Push。下载由上游流式转发，实际速度取决于网络与 GitHub。</li>
+        <li>Raw 边缘缓存 15 分钟，上限 100 MiB（104,857,600 字节）；超限可能返回 413 或中断传输。</li>
+      </ul>
+      <a href="#command-generator" class="back-link">返回命令生成器</a>
+    </section>
+
+    <section id="faq" class="content-section" aria-labelledby="faq-title">
+      <div class="section-header"><span class="section-number" aria-hidden="true">03</span><h2 id="faq-title">常见问题</h2></div>
+      <div class="faq-list"><details><summary>GitHub Proxy是什么，能代理什么？</summary><p>GitHubProxy.cc 为公开 GitHub 仓库提供只读克隆和文件下载代理，支持 Git Clone、Release 附件、源码压缩包及 Raw 文件。不代理网页、API、私有仓库或 Git LFS，不支持 Push，也不接受 GitHub 凭据。实际速度取决于网络和上游响应。</p></details><details><summary>GitHub下载慢，应该用仓库链接还是附件链接？</summary><p>克隆仓库或下载源码 ZIP 时，在生成器填写公开仓库主页或 HTTPS .git 地址。下载已发布的安装包或其他 Release 附件时，复制具体附件直链并按使用说明中的格式添加本站前缀；下载单个文件则使用 Raw 地址。</p></details><details><summary>如何通过代理执行git clone？</summary><p>将公开仓库主页或 HTTPS .git 地址填入生成器，复制 Git Clone 命令后在已安装 Git 的终端运行。使用说明中静态模板的 OWNER/REPO 需替换为真实仓库。单次 Clone 命令无需更改全局代理配置；生成命令不会验证仓库存在，也不表示克隆已经完成。</p></details><details><summary>怎么下载GitHub Release附件，为什么表单不接受它？</summary><p>进入项目的 Release 页面，复制具体附件的 /releases/download/TAG/ASSET 下载链接，先核对原始链接，再在完整 HTTPS 链接前加 https://githubproxy.cc/。不要复制 Release 列表页。表单只接受仓库主页或 HTTPS .git 地址，不接受附件直链；代理不保证一定更快。</p></details><details><summary>怎么下载Raw文件，为什么blob页面链接不一样？</summary><p>Raw 返回文件原始内容，github.com/.../blob/... 是 HTML 页面，不能当作 Raw 地址。可先将公开仓库主页填入生成器，再在 Raw 标签中填写实际分支与文件路径；默认 main 和 README.md 不一定适用。Raw 边缘缓存为 15 分钟，限制为 100 MiB（104,857,600 字节），不保证更新即时可见；无长度或长度不实的响应超限会中断连接。</p></details><details><summary>下载源码ZIP和git clone有什么区别？</summary><p>源码 ZIP 是指定分支或版本的文件快照，不含 Git 历史，适合阅读和离线构建；git clone 创建可用 Git 管理的本地仓库，之后可 Fetch/Pull。生成器的 Archive 命令默认 main 分支，使用前应核对并替换实际分支。</p></details><details><summary>有没有免费且无需注册的GitHub下载代理？</summary><p>本站当前免费，无需注册。仅代理公开仓库的只读克隆与支持的文件下载，异常请求可能受限。使用模板前请替换所有大写占位符。</p></details><details><summary>服务有哪些安全边界？</summary><p>HTTPS 仅保护传输，不保证上游文件安全；下载后仍应核对发布者、版本与校验信息。Raw 文件可能短期缓存。Go 标签生成的 Git URL 替换命令会写入本机全局 Git 配置，并非通用 GOPROXY 服务。可在 /report 举报滥用。</p></details><details><summary>遇到下载失败怎么办？</summary><p>核对仓库是否公开存在、链接类型、分支和文件路径，再核对原始 GitHub 链接或稍后重试。私有、已删除或被封禁（HTTP 451）的资源无法使用；Raw 超过 100 MiB 时可能返回 413 或中断传输。</p></details></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <span>GitHubProxy.cc</span>
+        <div class="footer-links"><a href="https://sora2watermarkremover.net" target="_blank" rel="noopener noreferrer">Sora Watermark Remover</a><a href="https://aifasthub.com" target="_blank" rel="noopener noreferrer">HuggingFace Mirror</a><a href="https://vibevoice.info" target="_blank" rel="noopener noreferrer">VibeVoice</a><a href="https://voxcpm.net" target="_blank" rel="noopener noreferrer">VoxCPM</a><a href="https://githubproxy.cc" target="_blank" rel="noopener noreferrer">Github Proxy</a><a href="https://pixeldrainbypass.org" target="_blank" rel="noopener noreferrer">Pixeldrainbypass</a><a href="https://zimage.run/" target="_blank" rel="noopener noreferrer">Z-image</a><a href="https://qwen-image-2512.com" target="_blank" rel="noopener noreferrer">Qwen-Image-2512</a><a href="https://qwen-image-layered.net" target="_blank" rel="noopener noreferrer">Qwen-Image-Layered</a><a href="https://ltx-2.run/" target="_blank" rel="noopener noreferrer">LTX-2</a><a href="https://blurphoto.net/" target="_blank" rel="noopener noreferrer">Blur Photo Online</a><a href="https://minimaxh3.info/" target="_blank" rel="noopener noreferrer">MiniMax H3</a></div>
+        <a href="/report" class="report-link">举报滥用 / DMCA</a>
+      </div>
+      <p class="copyright">© 2026 GitHub 加速器. 本服务仅代理公开仓库的只读Git克隆与文件下载，不提供GitHub网页镜像.</p>
+    </div>
+  </footer>
+
+  <script>
+    // 仅发送固定枚举，不接收或传递仓库地址、命令和异常内容。
+    function trackProxyEvent(name, entryType, commandType, result) {
+      try {
+        const commands = ['clone', 'archive', 'pip', 'go', 'raw'];
+        const generation = name === 'proxy_generate_attempt' || name === 'proxy_generate_result';
+        if (generation) {
+          if (!['button', 'enter'].includes(entryType) || commandType !== 'none') return;
+          if (name === 'proxy_generate_result' && !['success', 'invalid_input'].includes(result)) return;
+        } else if (name === 'proxy_command_select') {
+          if (entryType !== 'result_tabs' || !commands.includes(commandType)) return;
+        } else if (name === 'proxy_copy_result') {
+          if (entryType !== 'result_copy' || !commands.includes(commandType) || !['success', 'failure'].includes(result)) return;
+        } else {
+          return;
+        }
+        const props = {
+          page_language: window.location.pathname === '/en' ? 'en' : 'zh',
+          measurement_version: 'phase1',
+          measurement_context: new URLSearchParams(window.location.search).get('proxy_validation') === '1' ? 'validation' : 'production',
+          entry_type: entryType,
+          command_type: commandType
+        };
+        if (name === 'proxy_generate_result' || name === 'proxy_copy_result') {
+          props.result = result;
+        }
+        if (typeof window.guideTrackProxyEvent === 'function') {
+          window.guideTrackProxyEvent(name, entryType, commandType, result);
+        } else if (typeof window.plausible === 'function') {
+          window.plausible(name, { props: props });
+        }
+      } catch {
+        // 统计不可用时保留原有生成、切换与复制行为。
+      }
+    }
+
+    function githubProxy() {
+      const proxyOrigin = "https://githubproxy.cc";
+      return {
+        inputUrl: '',
+        loading: false,
+        activeTab: 'clone',
+        owner: '',
+        repository: '',
+        rawBranch: 'main',
+        rawPath: 'README.md',
+        copyState: 'idle',
+        copySequence: 0,
+        outputRevision: 0,
+        copyFeedbackTimer: null,
+        result: {
+          show: false,
+          success: false,
+          proxyUrl: '',
+          error: ''
+        },
+
+        // 初始化方法
+        init() {
+          // 确保初始状态完全重置
+          this.resetCopyFeedback();
+          this.loading = false;
+          this.activeTab = 'clone';
+          this.owner = '';
+          this.repository = '';
+          this.rawBranch = 'main';
+          this.rawPath = 'README.md';
+          this.result = {
+            show: false,
+            success: false,
+            proxyUrl: '',
+            error: ''
+          };
+        },
+
+        getLangTexts() {
+          const texts = {
+            zh: {
+              gitCloneLabel: 'Git Clone 命令',
+              invalidRepository: '请输入有效的 GitHub 公开仓库地址，例如 https://github.com/user/repo',
+              tabClone: 'Git Clone',
+              tabArchive: 'Archive 源码包',
+              tabPip: 'pip 安装',
+              tabGo: 'Go Git 配置',
+              tabRaw: 'Raw 文件',
+              hintArchive: '提示：将 main 替换为仓库默认分支。',
+              hintRaw: '提示：将 main 与文件路径替换为实际分支与文件路径。'
+            },
+            en: {
+              gitCloneLabel: 'Git Clone Command',
+              invalidRepository: 'Enter a valid public GitHub repository URL, for example https://github.com/user/repo',
+              tabClone: 'Git Clone',
+              tabArchive: 'Source Archive',
+              tabPip: 'pip Install',
+              tabGo: 'Go Git Config',
+              tabRaw: 'Raw File',
+              hintArchive: 'Tip: replace main with the repository\'s default branch.',
+              hintRaw: 'Tip: replace main and the file path with the actual branch and file path.'
+            }
+          };
+          const lang = window.location.pathname === '/en' ? 'en' : 'zh';
+          return texts[lang];
+        },
+
+        getTabList() {
+          const t = this.getLangTexts();
+          return [
+            { id: 'clone', label: t.tabClone },
+            { id: 'archive', label: t.tabArchive },
+            { id: 'pip', label: t.tabPip },
+            { id: 'go', label: t.tabGo },
+            { id: 'raw', label: t.tabRaw }
+          ];
+        },
+
+        selectCommand(commandType) {
+          if (this.activeTab === commandType || !this.getTabList().some(tab => tab.id === commandType)) return;
+          this.focusBeforeHidingParameters(commandType);
+          this.resetCopyFeedback();
+          this.activeTab = commandType;
+          trackProxyEvent('proxy_command_select', 'result_tabs', commandType);
+        },
+
+        resetCopyFeedback() {
+          this.outputRevision += 1;
+          if (this.copyFeedbackTimer !== null) clearTimeout(this.copyFeedbackTimer);
+          this.copyFeedbackTimer = null;
+          this.copyState = 'idle';
+        },
+
+        focusBeforeHidingParameters(commandType) {
+          if (typeof document === 'undefined') return;
+          const id = document.activeElement && document.activeElement.id;
+          if ((id === 'raw-path' && commandType !== 'raw') ||
+              (id === 'raw-branch' && !['raw', 'archive'].includes(commandType))) {
+            const button = document.querySelector('[data-command="' + commandType + '"]');
+            if (button) button.focus();
+          }
+        },
+
+        focusBeforeHidingResult() {
+          if (typeof document === 'undefined') return;
+          const result = document.querySelector('[data-testid="generation-result"]');
+          if (result && result.contains(document.activeElement)) {
+            const input = document.getElementById('repo-url');
+            if (input) input.focus();
+          }
+        },
+
+        onRepositoryInput() {
+          this.focusBeforeHidingResult();
+          this.resetCopyFeedback();
+          this.result = { show: false, success: false, proxyUrl: '', error: '' };
+        },
+
+        onCommandParametersChange() {
+          this.resetCopyFeedback();
+        },
+
+        getCopyLabel() {
+          const en = window.location.pathname === '/en';
+          const labels = en
+            ? { idle: 'Copy command', pending: 'Copying…', success: 'Copied', failure: 'Retry copy' }
+            : { idle: '复制命令', pending: '复制中…', success: '已复制', failure: '重试复制' };
+          return labels[this.copyState] || labels.idle;
+        },
+
+        getCopyFeedback() {
+          if (this.copyState !== 'failure') return '';
+          return window.location.pathname === '/en'
+            ? 'Copy failed. Try again, or select the command and copy it manually.'
+            : '复制失败，请重试，或手动选取命令并复制。';
+        },
+
+        getOutputLabel() {
+          return this.getLangTexts().gitCloneLabel;
+        },
+
+        getProxyRepoUrl() {
+          return proxyOrigin + '/https://github.com/' + this.owner + '/' + this.repository;
+        },
+
+        getOutputCommand() {
+          return 'git clone ' + this.getProxyRepoUrl() + '.git';
+        },
+
+        getActiveCommand() {
+          if (!this.result.success) {
+            return '';
+          }
+          const origin = proxyOrigin;
+          const o = this.owner;
+          const r = this.repository;
+          const branch = (this.rawBranch || 'main').trim() || 'main';
+          const path = (this.rawPath || '').trim() || 'README.md';
+
+          switch (this.activeTab) {
+            case 'archive':
+              return 'wget ' + origin + '/https://github.com/' + o + '/' + r + '/archive/refs/heads/' + encodeURIComponent(branch) + '.zip';
+            case 'pip':
+              return 'pip install git+' + origin + '/https://github.com/' + o + '/' + r + '.git';
+            case 'go':
+              return 'git config --global url."' + origin + '/https://github.com/".insteadOf "https://github.com/"';
+            case 'raw':
+              return 'curl -L ' + origin + '/https://raw.githubusercontent.com/' + o + '/' + r + '/' + encodeURIComponent(branch) + '/' + path.split('/').map(encodeURIComponent).join('/');
+            case 'clone':
+            default:
+              return this.getOutputCommand();
+          }
+        },
+
+        getActiveHint() {
+          const t = this.getLangTexts();
+          if (this.activeTab === 'archive') {
+            return t.hintArchive;
+          }
+          if (this.activeTab === 'raw') {
+            return t.hintRaw;
+          }
+          if (this.activeTab === 'go') {
+            return window.location.pathname === '/en'
+              ? 'Running this command writes local global Git configuration. It is not a general GOPROXY service.'
+              : '执行此命令会写入本机全局 Git 配置，并非通用 GOPROXY 服务。';
+          }
+          return '';
+        },
+
+        async generateLink(entryType = 'button') {
+          this.focusBeforeHidingResult();
+          this.resetCopyFeedback();
+          this.loading = true;
+          trackProxyEvent('proxy_generate_attempt', entryType, 'none');
+
+          try {
+            const url = new URL(this.inputUrl.trim());
+            const pathParts = url.pathname.replace(/\/$/, '').split('/').filter(Boolean);
+
+            if (
+              url.protocol !== 'https:' ||
+              url.hostname !== 'github.com' ||
+              url.username ||
+              url.password ||
+              url.search ||
+              url.hash ||
+              pathParts.length !== 2
+            ) {
+              throw new Error('invalid repository');
+            }
+
+            const owner = pathParts[0];
+            const repository = pathParts[1].replace(/\.git$/, '');
+            if (
+              !/^[A-Za-z0-9][A-Za-z0-9-]{0,38}$/.test(owner) ||
+              !/^[A-Za-z0-9._-]{1,100}$/.test(repository) ||
+              repository === '.' ||
+              repository === '..'
+            ) {
+              throw new Error('invalid repository');
+            }
+
+            this.owner = owner;
+            this.repository = repository;
+            const proxyUrl = proxyOrigin + '/https://github.com/' + owner + '/' + repository + '.git';
+            this.showSuccess(proxyUrl);
+            trackProxyEvent('proxy_generate_result', entryType, 'none', 'success');
+          } catch {
+            this.showError(this.getLangTexts().invalidRepository);
+            trackProxyEvent('proxy_generate_result', entryType, 'none', 'invalid_input');
+          } finally {
+            this.loading = false;
+          }
+        },
+
+        showSuccess(proxyUrl) {
+          this.activeTab = 'clone';
+          this.result = {
+            show: true,
+            success: true,
+            proxyUrl: proxyUrl,
+            error: ''
+          };
+        },
+
+        showError(message) {
+          this.result = {
+            show: true,
+            success: false,
+            proxyUrl: '',
+            error: message
+          };
+        },
+
+        async copyToClipboard(text, event) {
+          if (this.copyState === 'pending') return;
+          const commandType = this.activeTab;
+          const revision = this.outputRevision;
+          const sequence = ++this.copySequence;
+          if (this.copyFeedbackTimer !== null) clearTimeout(this.copyFeedbackTimer);
+          this.copyFeedbackTimer = null;
+          this.copyState = 'pending';
+          let copyResult = 'failure';
+          try {
+            await navigator.clipboard.writeText(text);
+            copyResult = 'success';
+          } catch {
+            // 剪贴板失败仅提供手动复制提示，不输出异常或命令内容。
+          } finally {
+            trackProxyEvent('proxy_copy_result', 'result_copy', commandType, copyResult);
+            if (this.outputRevision === revision && this.copySequence === sequence) {
+              this.copyState = copyResult;
+              this.copyFeedbackTimer = setTimeout(() => {
+                if (this.outputRevision === revision && this.copySequence === sequence) {
+                  this.copyState = 'idle';
+                  this.copyFeedbackTimer = null;
+                }
+              }, 2000);
+            }
+          }
+        }
+      };
+    }
+  </script>
+
+</body>
+</html>
+  
