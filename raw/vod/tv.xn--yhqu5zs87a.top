@@ -1,462 +1,538 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FongMi - 影视APP - 下载</title>
-<style>
-  :root {
-    --text: #f4f7ff;
-    --text-dim: rgba(244, 247, 255, 0.72);
-    --glass: rgba(255, 255, 255, 0.12);
-    --glass-strong: rgba(255, 255, 255, 0.2);
-    --glass-border: rgba(255, 255, 255, 0.28);
-    --accent: #7dd3fc;
-    --warn: #fde68a;
-    --shadow: 0 8px 32px rgba(10, 14, 50, 0.35);
-  }
-
-  * { box-sizing: border-box; }
-
-  html, body { margin: 0; min-height: 100%; }
-
-  body {
-    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
-    color: var(--text);
-    line-height: 1.7;
-    background: #1b1f4b;
-    background-image:
-      radial-gradient(60vmax 60vmax at 10% 10%, #5b4bdb 0%, transparent 60%),
-      radial-gradient(55vmax 55vmax at 90% 20%, #0ea5a4 0%, transparent 60%),
-      radial-gradient(60vmax 60vmax at 50% 100%, #d946a8 0%, transparent 60%);
-    background-attachment: fixed;
-    padding: 48px 16px 64px;
-  }
-
-  .wrap {
-    max-width: 720px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  h1 {
-    margin: 0 0 4px;
-    font-size: clamp(1.6rem, 5vw, 2.2rem);
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    text-align: center;
-    text-shadow: 0 2px 16px rgba(0, 0, 0, 0.25);
-  }
-
-  .glass {
-    background: var(--glass);
-    border: 1px solid var(--glass-border);
-    border-radius: 20px;
-    padding: 22px 24px;
-    box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-    -webkit-backdrop-filter: blur(18px) saturate(160%);
-    backdrop-filter: blur(18px) saturate(160%);
-  }
-
-  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-    .glass { background: rgba(40, 44, 100, 0.85); }
-  }
-
-  .glass h2 {
-    margin: 0 0 12px;
-    font-size: 1.05rem;
-    font-weight: 600;
-  }
-
-  ul { margin: 0; padding: 0; list-style: none; }
-
-  .glass li { padding: 3px 0; color: var(--text-dim); }
-  .glass li::marker { content: ""; }
-
-  .tips li {
-    position: relative;
-    padding-left: 18px;
-  }
-  .tips li::before {
-    content: "";
-    position: absolute;
-    left: 2px;
-    top: 0.85em;
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--warn);
-  }
-
-  .config-row {
-    display: flex;
-    align-items: stretch;
-    gap: 8px;
-    margin: 6px 0;
-  }
-
-  .copy-btn {
-    flex: none;
-    padding: 0 18px;
-    border-radius: 12px;
-    border: 1px solid var(--glass-border);
-    background: var(--glass-strong);
-    color: var(--text);
-    font: inherit;
-    font-size: 0.92rem;
-    cursor: pointer;
-    transition: background 0.2s;
-  }
-  .copy-btn:hover { background: rgba(255, 255, 255, 0.32); }
-  .copy-btn.done {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: #0b2a3a;
-    font-weight: 600;
-  }
-
-  .config {
-    display: block;
-    flex: 1;
-    min-width: 0;
-    margin: 0;
-    padding: 10px 14px;
-    border-radius: 12px;
-    background: rgba(0, 0, 0, 0.22);
-    border: 1px solid var(--glass-border);
-    color: var(--text);
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: 0.95rem;
-    word-break: break-all;
-    user-select: all;
-  }
-
-  .path {
-    color: var(--text);
-    font-weight: 600;
-  }
-
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-
-  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
-  .links a,
-  .links button {
-    padding: 8px 16px;
-    border-radius: 999px;
-    background: var(--glass-strong);
-    border: 1px solid var(--glass-border);
-    color: var(--text);
-    font: inherit;
-    font-size: 0.95rem;
-    cursor: pointer;
-  }
-  .links a:hover,
-  .links button:hover { background: rgba(255, 255, 255, 0.3); text-decoration: none; }
-
-  .meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 24px;
-    margin-top: 14px;
-    padding-top: 12px;
-    border-top: 1px solid var(--glass-border);
-    color: var(--text-dim);
-    font-size: 0.92rem;
-  }
-
-  .downloads {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-  }
-
-  .dl {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    padding: 16px 18px;
-    border-radius: 16px;
-    background: var(--glass);
-    border: 1px solid var(--glass-border);
-    color: var(--text);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
-    transition: background 0.2s, transform 0.2s;
-  }
-  .dl:hover {
-    background: rgba(255, 255, 255, 0.24);
-    transform: translateY(-2px);
-    text-decoration: none;
-  }
-  .dl .name { font-weight: 600; }
-  .dl .hint { font-size: 0.85rem; color: var(--text-dim); }
-  .dl.rec { border-color: rgba(125, 211, 252, 0.7); background: rgba(125, 211, 252, 0.16); }
-  .dl.rec .name::after {
-    content: "推荐";
-    margin-left: 8px;
-    padding: 1px 8px;
-    border-radius: 999px;
-    background: var(--accent);
-    color: #0b2a3a;
-    font-size: 0.75rem;
-    font-weight: 700;
-    vertical-align: 1px;
-  }
-
-  .modal {
-    position: fixed;
-    inset: 0;
-    z-index: 100;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 16px;
-    background: rgba(8, 10, 35, 0.5);
-    -webkit-backdrop-filter: blur(6px);
-    backdrop-filter: blur(6px);
-  }
-  .modal.open { display: flex; }
-
-  .modal-card {
-    position: relative;
-    width: min(380px, 100%);
-    max-height: 94vh;
-    overflow-y: auto;
-    text-align: center;
-    background: rgba(60, 64, 130, 0.55);
-  }
-  .modal-card h2 { margin-bottom: 14px; }
-
-  .modal-close {
-    position: absolute;
-    top: 10px;
-    right: 12px;
-    width: 32px;
-    height: 32px;
-    border: 0;
-    border-radius: 50%;
-    background: transparent;
-    color: var(--text-dim);
-    font-size: 1.4rem;
-    line-height: 1;
-    cursor: pointer;
-  }
-  .modal-close:hover { color: var(--text); background: var(--glass); }
-
-  .tabs { display: flex; justify-content: center; gap: 8px; margin-bottom: 16px; }
-  .tab {
-    padding: 6px 20px;
-    border-radius: 999px;
-    border: 1px solid var(--glass-border);
-    background: var(--glass);
-    color: var(--text);
-    font: inherit;
-    font-size: 0.92rem;
-    cursor: pointer;
-  }
-  .tab.active { background: var(--accent); border-color: var(--accent); color: #0b2a3a; font-weight: 600; }
-
-  .qr {
-    display: block;
-    width: auto;
-    height: auto;
-    max-width: 100%;
-    max-height: 60vh;
-    margin: 0 auto;
-    border-radius: 14px;
-    background: #fff;
-  }
-  .qr[hidden] { display: none; }
-  .qr-hint { margin: 12px 0 0; color: var(--text-dim); font-size: 0.88rem; }
-
-  :focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 3px;
-  }
-
-  @media (max-width: 520px) {
-    body { padding: 32px 12px 48px; }
-    .glass { padding: 18px 18px; border-radius: 18px; }
-    .downloads { grid-template-columns: 1fr; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .dl { transition: none; }
-    .dl:hover { transform: none; }
-  }
-</style>
-</head>
-<body>
-<div class="wrap">
-  <h1>FongMi - 影视APP - 下载</h1>
-
-  <section class="glass">
-    <h2>使用教程</h2>
-    <ul>
-      <li>下载软件后直接复制👇</li>
-      <li>
-        <div class="config-row">
-          <span class="config" id="config-url">https://tv.菜妮丝.top</span>
-          <button type="button" class="copy-btn" id="copy-btn">复制</button>
-        </div>
-      </li>
-      <li>到 <span class="path">设置</span> - <span class="path">点播</span> - 使用配置接口</li>
-    </ul>
-    <div class="links">
-      <a target="_blank" rel="noopener" href="https://ys.菜妮丝.top">在线观影</a>
-      <a target="_blank" rel="noopener" href="https://web.haokalingqu.com/home/f59a02b8a031c5c7">领取流量卡</a>
-      <button type="button" id="sponsor-btn">❤ 打赏</button>
-    </div>
-  </section>
-
-  <section class="glass">
-    <h2>温馨提示</h2>
-    <ul class="tips">
-      <li>本站没有任何群和公众号</li>
-      <li>接口完全免费，切勿付费购买。</li>
-      <li>请勿相信视频中任何广告</li>
-    </ul>
-  </section>
-
-  <section class="glass">
-    <h2>本次更新</h2>
-    <ul>
-      <li># 電視版 5.9.3</li>
-<li>* 新增迅雷字幕搜尋。</li>
-<li>* 播放時顯示目前使用的翻譯服務。</li>
-<li>* 新增 Gemini 音軌即時翻譯與預取支援。</li>
-<li>* 改善 OpenAI 音軌預取與即時音軌字幕的繁體中文轉換。</li>
-<li># 手機版 5.9.3</li>
-<li>* 新增迅雷字幕搜尋。</li>
-<li>* 播放時顯示目前使用的翻譯服務。</li>
-<li>* 新增 Gemini 音軌即時翻譯與預取支援。</li>
-<li>* 改善 OpenAI 音軌預取與即時音軌字幕的繁體中文轉換。</li>
-    </ul>
-    <div class="meta">
-      <span>当前版本：5.9.3</span>
-      <span>更新时间：2026-12-06 12:44:52</span>
-    </div>
-  </section>
-
-  <section class="glass">
-    <h2>下载地址</h2>
-    <div class="downloads">
-      <a class="dl" target="_blank" rel="noopener" href="https://cns.菜妮丝.top/https://github.com/FongMi/Release/releases/download/5.9.3/mobile-armeabi_v7a.apk">
-        <span class="name">手机版-32</span>
-        <span class="hint">点击下载</span>
-      </a>
-      <a class="dl rec" target="_blank" rel="noopener" href="https://cns.菜妮丝.top/https://github.com/FongMi/Release/releases/download/5.9.3/mobile-arm64_v8a.apk">
-        <span class="name">手机版-64</span>
-        <span class="hint">点击下载</span>
-      </a>
-      <a class="dl rec" target="_blank" rel="noopener" href="https://cns.菜妮丝.top/https://github.com/FongMi/Release/releases/download/5.9.3/leanback-armeabi_v7a.apk">
-        <span class="name">电视版-32</span>
-        <span class="hint">点击下载</span>
-      </a>
-      <a class="dl" target="_blank" rel="noopener" href="https://cns.菜妮丝.top/https://github.com/FongMi/Release/releases/download/5.9.3/leanback-arm64_v8a.apk">
-        <span class="name">电视版-64</span>
-        <span class="hint">点击下载</span>
-      </a>
-    </div>
-  </section>
-
-</div>
-
-<div class="modal" id="sponsor-modal" role="dialog" aria-modal="true" aria-labelledby="sponsor-title" aria-hidden="true">
-  <div class="glass modal-card">
-    <button type="button" class="modal-close" id="modal-close" aria-label="关闭">×</button>
-    <h2 id="sponsor-title">感谢打赏</h2>
-    <div class="tabs">
-      <button type="button" class="tab active" data-target="qr-alipay">支付宝</button>
-      <button type="button" class="tab" data-target="qr-wechat">微信</button>
-    </div>
-    <!-- 收款码图片链接：把下面两个 src 改成你的图片地址（完整 URL 或相对路径均可） -->
-    <img class="qr" id="qr-alipay" src="alipay.jpg" alt="支付宝收款码">
-    <img class="qr" id="qr-wechat" src="wechat.jpg" alt="微信收款码" hidden>
-    <p class="qr-hint">打开对应 App 扫一扫即可</p>
-  </div>
-</div>
-
-<script>
-  (function () {
-    var btn = document.getElementById('copy-btn');
-    var text = document.getElementById('config-url').textContent.trim();
-    var timer;
-
-    function done(ok) {
-      btn.textContent = ok ? '已复制' : '请手动复制';
-      btn.classList.toggle('done', ok);
-      clearTimeout(timer);
-      timer = setTimeout(function () {
-        btn.textContent = '复制';
-        btn.classList.remove('done');
-      }, 1800);
-    }
-
-    function fallback() {
-      var ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      var ok = false;
-      try { ok = document.execCommand('copy'); } catch (e) {}
-      document.body.removeChild(ta);
-      done(ok);
-    }
-
-    btn.addEventListener('click', function () {
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
-      } else {
-        fallback();
-      }
-    });
-  })();
-</script>
-<script>
-  (function () {
-    var modal = document.getElementById('sponsor-modal');
-    var openBtn = document.getElementById('sponsor-btn');
-    var closeBtn = document.getElementById('modal-close');
-    var tabs = modal.querySelectorAll('.tab');
-    var imgs = modal.querySelectorAll('.qr');
-
-    function open() {
-      modal.classList.add('open');
-      modal.setAttribute('aria-hidden', 'false');
-      document.body.style.overflow = 'hidden';
-      closeBtn.focus();
-    }
-
-    function close() {
-      modal.classList.remove('open');
-      modal.setAttribute('aria-hidden', 'true');
-      document.body.style.overflow = '';
-      openBtn.focus();
-    }
-
-    openBtn.addEventListener('click', open);
-    closeBtn.addEventListener('click', close);
-
-    modal.addEventListener('click', function (e) {
-      if (e.target === modal) close();      // 点击遮罩关闭
-    });
-
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && modal.classList.contains('open')) close();
-    });
-
-    tabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        tabs.forEach(function (t) { t.classList.toggle('active', t === tab); });
-        imgs.forEach(function (img) { img.hidden = img.id !== tab.dataset.target; });
-      });
-    });
-  })();
-</script>
-</body>
-</html>
+{
+    "菜妮丝": "https://菜妮丝.top",
+    "友情提醒": "接口完全免费，切勿付费购买。",
+    "spider": "https://tv.菜妮丝.top/jar/fty1016.jar;md5;aa8d37525617af470b3b8dfc91db8669",
+	"logo": "https://q2.qlogo.cn/headimg_dl?dst_uin=524187805&spec=100",
+    "wallpaper": "https://api.hanximeng.com/ranimg/?size=m",
+    "sites": [
+        {
+            "key": "豆瓣",
+            "name": "豆瓣┃推荐",
+            "type": 3,
+            "api": "csp_DouDouGuard",
+            "searchable": 0,
+            "changeable": 0,
+            "quickSearch": 0
+        },
+		{
+            "key": "MDrive",
+            "name": "我的云盘┃配置",
+            "type": 3,
+            "api": "csp_MyDriveGuard",
+            "searchable": 0,
+            "changeable": 0,
+            "quickSearch": 0,
+			"indexs": 0,
+            "style": {
+                "type": "oval"
+            },
+            "ext": {
+                "Cloud-drive": "tvfan/Cloud-drive.txt"
+            }
+        },
+		{
+            "key": "荐片",
+            "name": "荐片┃P2P",
+            "type": 3,
+            "api": "csp_JPJGuard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1
+        },
+        {
+            "key": "Local",
+            "name": "本地┃文件",
+            "type": 3,
+            "api": "csp_Local",
+            "searchable": 0,
+            "changeable": 0,
+            "quickSearch": 0,
+            "jar": "https://tv.菜妮丝.top/jar/fm1004.jar;md5;dbc93cb9a14cff520dc4f26e6eddb68c"
+        },
+        
+        
+        
+        
+        {
+            "key": "玩偶",
+            "name": "玩偶哥哥┃4K弹幕",
+            "type": 3,
+            "api": "csp_WoGGGuard",
+            "timeout": 30,
+            "searchable": 1,
+            "changeable": 0,
+            "quickSearch": 1,
+            "ext": {
+                "Cloud-drive": "tvfan/Cloud-drive.txt"
+            }
+        },
+		{
+            "key": "seed",
+            "name": "聚剧剧┃四盘",
+            "type": 3,
+            "api": "csp_SeedhubGuard",
+            "ext": "5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5",
+            "searchable": 1,
+            "changeable": 0,
+            "quickSearch": 1,
+            "indexs": 0
+        },
+		{
+            "key": "ZPan",
+            "name": "聚盘搜┃四盘",
+            "type": 3,
+            "api": "csp_S_zpsGuard",
+            "searchable": 1,
+            "changeable": 0,
+            "quickSearch": 1,
+            "ext": {
+                "siteUrl": "http://107.173.211.148/"
+            },
+            "indexs": 0,
+            "style": {
+                "type": "list"
+            }
+        },
+		{
+            "key": "YpanSo",
+            "name": "盘她┃夸父",
+            "type": 3,
+            "api": "csp_YpanSoGuard",
+            "searchable": 1,
+            "changeable": 0,
+            "quickSearch": 1,
+            "ext": {
+                "Cloud-drive": "tvfan/Cloud-drive.txt"
+            }
+        },
+		{
+            "key": "BpanSo",
+            "name": "盘他┃嘟嘟",
+            "type": 3,
+            "api": "csp_BpanSoGuard",
+            "searchable": 1,
+            "changeable": 0,
+            "quickSearch": 1,
+            "ext": {
+                "Cloud-drive": "tvfan/Cloud-drive.txt"
+            }
+        },
+		{
+            "key": "抠搜",
+            "name": "抠抠┃搜搜",
+            "type": 3,
+            "api": "csp_KkSsGuard",
+            "searchable": 1,
+            "changeable": 0,
+            "quickSearch": 1,
+            "ext": {
+                "Cloud-drive": "tvfan/Cloud-drive.txt"
+            }
+        },
+		{
+            "key": "UC",
+            "name": "优汐┃搜搜",
+            "type": 3,
+            "api": "csp_UuSsGuard",
+            "searchable": 1,
+            "changeable": 0,
+            "quickSearch": 1,
+            "ext": {
+                "Cloud-drive": "tvfan/Cloud-drive.txt"
+            }
+        },
+		{
+            "key": "光影",
+            "name": "光影┃不卡",
+            "type": 3,
+            "api": "csp_T4Guard",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "ext": "rfOIzPkSUkANv6AT2prC8en3+Trbx4j10CIoZMv3Ag4bdEYQqTMqu/Z3YPtC2NJv6n6YeZdgyWlo4WJjBL5gUt6B7LvCEDT4CLrWka31GRq7jwVkfQRB/Jy9HkG7E8xUBIJi5DdVFk3qAuGnwUWqQNRblRxzHW+tdSm6zoFcG/QkZ97bzWOXn0fzbgwjBDkBHgcPIYjlULlctCNKgJ9DzGNSl+zMZDZgmxczsZeeahRS38Cst3qvaHn1T2lmLBGVGXPaRovi77LPRRDOJSNRrdpvCHdRikYwgar0MU56hXMGeGBiKp/OmGTIYR8dFRGvZ/m8xGOqs8U13h6wvADOGlYoP9VaQBqTcDnz9Q0Urhw3oFXWyvIlUrDhX9la5L2NYzagbyk3afqhxeSXXp07nAFsNy2CojHRTbmz4eohLoIJTSi2DzPpheVx1DAapfgRdTc7Ax5ddYpN338GiDAa0GnEgLe04a1pZ5jF+/Q7HJswqlSO+DXCQ3FjRbb/ZPQcozcCWwzhUHE1QUAt799V9DPMuiHGyudIcZarGQmezB+Lb45RdHIRy0PXD+NRVPJlfDFD5FMGSqsiVklibvuwlVHT8J5vHgh/1nEZoI1RlYYLrkjTts2EeQmrpB/sgLyo1vnjFw=="
+        },
+		{
+            "key": "原创",
+            "name": "原创┃不卡",
+            "type": 3,
+            "api": "csp_YCyzGuard",
+            "timeout": 15,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1
+        },
+		{
+            "key": "厂长",
+            "name": "厂长┃不卡",
+            "type": 3,
+            "api": "csp_NewCzGuard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1
+        },
+		{
+            "key": "立播",
+            "name": "立播┃不卡",
+            "type": 3,
+            "api": "csp_LibvioGuard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "ext": {
+                "Cloud-drive": "tvfan/Cloud-drive.txt",
+                "siteUrl": "https://www.libvio.pw/"
+            }
+        },
+		{
+            "key": "比特",
+            "name": "比特┃不卡",
+            "type": 3,
+            "api": "csp_BttwooGuard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1
+        },
+		{
+            "key": "糯米",
+            "name": "糯米┃多线",
+            "type": 3,
+            "api": "csp_NmyswvGuard",
+            "timeout": 15,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1
+        },
+		{
+            "key": "文采",
+            "name": "文采┃秒播",
+            "type": 3,
+            "api": "csp_JpysGuard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1
+        },
+		{
+            "key": "奶酪",
+            "name": "奶酪┃秒播",
+            "type": 3,
+            "api": "csp_T4Guard",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "ext": "rfOIzPkSUkANv6AT2prC8en3+TzKx9TnlT8vaY37HhtYfAQe6C5xqrVuJPhQwYV6r3eRdMBGm3Qm6Th+BushR86B6KqJGXDsHazHw7alBG/7zUxkN1tK/NypRxnpBNoeUtpw4jcCGhytI75yO4g4zG6SOPA0RSwhksM0IF2friAkrHCWoW3v+0mdw6sjz4t4XB1Df7yL/R5cfaA/5LQYq3I8OkvMrJMU9Q1P7JXwx7NSF2zTyH/ANVmZ4u5m567DW1KVG7OuQjXPjZiOXTYk0+wjpfBRTf19yIq6q/C76k2Fs80joAMPw0ueDR+QHxtuDcTom2rmHkI1Fonkzi6BotbpUcbSi4PiIgmfdbvVwhG6Z+i4nvt+IYa48l5aLA7PLgDiERpuOs31aHaXlgFswT87XyTb8QaF4CuzKWJuXptwNTjvXAS9KHdxH49Ay+hfBAB2bCvUf4CMoldF2wZUv0mI2qY966erFpOFg+FOc7t88EUH8j8ACXQtHJiKC9RQ+SaLIF0="
+        },
+		{
+            "key": "热播",
+            "name": "热播┃多线",
+            "type": 3,
+            "api": "csp_AppTTGuard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "ext": "uqGL1bNENExT7/hGxpSE5qU="
+        },
+        {
+            "key": "视界",
+            "name": "茉莉┃多线",
+            "type": 3,
+            "api": "csp_App99Guard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "ext": "rfOX1voDIQhH8epBwtCFsuby/mmdmIu8kGlnJc+7VkMRLQ1K+jMy+KN1MKQe0MZ6tmGSO5oFzD8/vWwiSqEpFczDqLrdGT3iH6fZmryrFzKijwYkJUMctdztE0O4CsgYZdBu8XhZSwuhSqqllQz4AZMa1l0sT+1NrbhNIxHkrY0upiYSTLNqEaledgZikMCviOXWr3cPBP4COOeoGUyJSJrrybmUppnWGeDAOHhHOVUSXjwSb+QQvcJIT2lmrf1Bk68myGs7qOqc19tD/rnzf2WOb2MzJZqtURBmUFgaW6ea2dL8OPSpSeVAvaGCAnqwuUNGE9hHpK8jfOs0bLJRdkFLnijAn5Q+ofVM5hgGb8c="
+        },
+		{
+            "key": "剧圈",
+            "name": "剧圈┃多线",
+            "type": 3,
+            "api": "csp_AppSxGuard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "ext": "rfOX1voDIQhH8epBwpmIsuSluiuZl4+/lm1iJsy3HwNWMxpf9CY77fshI+kByoxy7DyPatUZ1jk0ty1p"
+        },
+		{
+            "key": "新6V",
+            "name": "新6V┃磁力",
+            "type": 3,
+            "api": "csp_SixVGuard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 0,
+            "quickSearch": 1,
+            "ext": "https://www.xb6v.com/"
+        },
+		{
+            "key": "咕咕",
+            "name": "咕咕┃动漫",
+            "type": 3,
+            "api": "csp_AppSxGuard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "ext": "rfOX1voDIQhH8epBwpmIsuS/sSCZxc/l0mxkeoroQVYOelMAvX1kuYptSLB36YxEjVawS9p37Cgo"
+        },
+		{
+            "key": "Dm84",
+            "name": "巴士┃动漫",
+            "type": 3,
+            "api": "csp_Dm84Guard",
+            "timeout": 10,
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1
+        },
+        {
+            "key": "Aid",
+            "name": "🚑急救┃教学",
+            "type": 3,
+            "api": "csp_FirstAidGuard",
+            "searchable": 0,
+            "changeable": 0,
+            "quickSearch": 0,
+            "style": {
+                "type": "rect",
+                "ratio": 3.8
+            }
+        },
+        {
+            "key": "少儿教育",
+            "name": "📚少儿┃教育",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "style": {
+                "type": "rect",
+                "ratio": 1.597
+            },
+            "searchable": 0,
+            "changeable": 0,
+            "quickSearch": 0,
+            "ext": {
+                "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
+            }
+        },
+        {
+            "key": "小学课堂",
+            "name": "📚小学┃课堂",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "style": {
+                "type": "rect",
+                "ratio": 1.597
+            },
+            "searchable": 0,
+            "changeable": 0,
+            "quickSearch": 0,
+            "ext": {
+                "json": "https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
+            }
+        },
+        {
+            "key": "初中课堂",
+            "name": "📚初中┃课堂",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "style": {
+                "type": "rect",
+                "ratio": 1.597
+            },
+            "searchable": 0,
+            "changeable": 0,
+            "quickSearch": 0,
+            "ext": {
+                "json": "https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt"
+            }
+        },
+        {
+            "key": "高中教育",
+            "name": "📚高中┃课堂",
+            "type": 3,
+            "api": "csp_BiliGuard",
+            "style": {
+                "type": "rect",
+                "ratio": 1.597
+            },
+            "searchable": 0,
+            "changeable": 0,
+            "quickSearch": 0,
+            "ext": {
+                "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
+            }
+        },
+		
+		
+		
+		
+        {
+            "key": "360影视",
+            "name": "360┃解析",
+            "type": 3,
+            "api": "csp_SP360",
+            "searchable": 1,
+            "changeable": 1,
+            "jar": "https://tv.菜妮丝.top/jar/xyq0728.jar;md5;ab7a2bf5947c745657f25c80b337224b"
+        },
+		{
+            "key": "非凡",
+            "name": "非凡┃影视",
+            "type": 1,
+            "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+            "searchable": 1,
+            "changeable": 1
+        },
+        
+        
+        
+        
+        {
+            "key": "push_agent",
+            "name": "推送┃链接",
+            "type": 3,
+            "api": "csp_PushGuard",
+            "searchable": 0,
+            "changeable": 0,
+            "ext": {
+                "Cloud-drive": "tvfan/Cloud-drive.txt"
+            }
+        },
+        
+        
+        
+        
+        {
+            "key": "公告",
+            "name": "——————————",
+            "type": 3,
+            "api": "csp_XPath",
+            "searchable": 0,
+            "changeable": 0
+        },
+        {
+            "key": "说明1",
+            "name": "https://菜妮丝.top",
+            "type": 3,
+            "api": "csp_XPath",
+            "searchable": 0,
+            "changeable": 0
+        },
+        {
+            "key": "说明2",
+            "name": "免费接口更新维护",
+            "type": 3,
+            "api": "csp_XPath",
+            "searchable": 0,
+            "changeable": 0
+        },
+        {
+            "key": "说明3",
+            "name": "请勿相信视频中任何广告",
+            "type": 3,
+            "api": "csp_XPath",
+            "searchable": 0,
+            "changeable": 0
+        }
+    ],
+    
+    
+    
+    
+    "parses": [
+        {
+            "name": "解析聚合",
+            "type": 3,
+            "url": "Web"
+        },
+        {
+            "name": "HLS",
+            "type": 0,
+            "url": "https://jx.hls.one/?url="
+        },
+        {
+            "name": "虾米",
+            "type": 0,
+            "url": "https://jx.xmflv.com/?url="
+        },
+        {
+            "name": "虾米2",
+            "type": 0,
+            "url": "https://jx.xmflv.cc/?url="
+        }
+    ],
+    
+    
+    
+    
+    "flags": [
+        "youku",
+        "tudou",
+        "qq",
+        "qiyi",
+        "iqiyi",
+        "leshi",
+        "letv",
+        "sohu",
+        "imgo",
+        "mgtv",
+        "bilibili",
+        "pptv",
+        "PPTV",
+        "migu"
+    ],
+    
+    
+    
+    
+    "doh": [
+        {
+            "name": "Google",
+            "url": "https://dns.google/dns-query",
+            "ips": [
+                "8.8.4.4",
+                "8.8.8.8"
+            ]
+        },
+        {
+            "name": "Cloudflare",
+            "url": "https://cloudflare-dns.com/dns-query",
+            "ips": [
+                "1.1.1.1",
+                "1.0.0.1",
+                "2606:4700:4700::1111",
+                "2606:4700:4700::1001"
+            ]
+        },
+        {
+            "name": "AdGuard",
+            "url": "https://dns.adguard.com/dns-query",
+            "ips": [
+                "94.140.14.140",
+                "94.140.14.141"
+            ]
+        },
+        {
+            "name": "DNSWatch",
+            "url": "https://resolver2.dns.watch/dns-query",
+            "ips": [
+                "84.200.69.80",
+                "84.200.70.40"
+            ]
+        },
+        {
+            "name": "Quad9",
+            "url": "https://dns.quad9.net/dns-quer",
+            "ips": [
+                "9.9.9.9",
+                "149.112.112.112"
+            ]
+        }
+    ]
+}
