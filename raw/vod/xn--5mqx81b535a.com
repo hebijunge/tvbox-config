@@ -16,7 +16,7 @@
     {
       "name": "港澳台",
       "type": 0,
-      "url": "http://rihou.cc:567/gggg.nzk",
+      "url": "http://62.210.89.250:24696/?list=txt",
       "playerType": 1
     }
   ],
@@ -138,7 +138,16 @@
       "filterable": 0,
       "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
     },  
-    
+    {
+  "key": "MiNO",
+  "name": "🍂┃MiNO┃影视",
+  "type": 3,
+  "api": "csp_MiNO",
+  "quickSearch": 1,
+  "searchable": 1,
+  "filterable": 1
+    },
+
     {
       "key": "AppDramaPingguo",
       "name": "🍂┃苹果┃1080P",
@@ -176,8 +185,7 @@
       "ext": {
         "url": "http://v.rbotv.cn",
         "block": [
-          "线路二(点击切换)",
-          "CO4K"
+          "线路二(点击换线)"
         ]
       }
     },
