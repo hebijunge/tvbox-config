@@ -1,0 +1,42 @@
+{
+  "spider": "../jar/spider-b.jar;md5;bbb",
+  "sites": [
+    {
+      "key": "b1",
+      "name": "A2点播（镜像）",
+      "type": 1,
+      "api": "http://api.example.com/vod",
+      "quickSearch": 0
+    },
+    {
+      "key": "b2",
+      "name": "B2爬虫",
+      "type": 3,
+      "api": "csp_BSpider",
+      "ext": { "siteId": "9" },
+      "searchable": 1
+    },
+    {
+      "key": "dup",
+      "name": "另一个撞key的站点",
+      "type": 1,
+      "api": "http://b.example.com/api.php/provide/vod/"
+    },
+    {
+      "key": "b3",
+      "name": "B3套娃",
+      "type": 3,
+      "api": "csp_XPath",
+      "ext": "{\"siteId\":\"1\"}"
+    }
+  ],
+  "lives": [
+    { "name": "央视一套（重复）", "url": "http://live.example.com/cctv1.m3u8/" },
+    { "name": "卫视", "url": "http://live.example.com/ws.m3u8" }
+  ],
+  "parses": [
+    { "name": "解析线路1", "type": 1, "url": "https://jx.example.com/1" },
+    { "name": "解析线路2", "type": 1, "url": "https://jx.example.com/2" }
+  ],
+  "flags": ["qq", "mgtv"]
+}
