@@ -1,212 +1,368 @@
 {
-  "spider": "file://F:\\sync\\compose-mutiplatform-workspace\\My\\CatVodSpider\\jar\\spider.jar",
   "sites": [
     {
-      "key": "Douban",
-      "name": "豆瓣|首页",
+      "key": "JavaDemo",
+      "name": "Java 完整範例",
       "type": 3,
-      "api": "csp_Douban",
+      "api": "csp_Demo",
+      "lang": "zh-TW",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      },
+      "ext": {
+        "image_base": "",
+        "web_url": "https://example.com/",
+        "cookie_name": "session_id"
+      }
+    },
+    {
+      "key": "PythonDemo",
+      "name": "Python 完整範例",
+      "type": 3,
+      "api": "./python/spider.py",
+      "lang": "zh-TW",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      },
+      "ext": {
+        "image_base": "",
+        "web_url": "https://example.com/",
+        "cookie_name": "session_id"
+      }
+    },
+    {
+      "key": "QuickJSDemo",
+      "name": "QuickJS 完整範例",
+      "type": 3,
+      "api": "./javascript/spider.js",
+      "lang": "zh-TW",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      },
+      "ext": {
+        "image_base": "",
+        "web_url": "https://example.com/",
+        "cookie_name": "session_id"
+      }
+    },
+    {
+      "key": "local",
+      "name": "本機檔案",
+      "type": 3,
+      "api": "./python/file_media.py",
       "searchable": 0,
-      "changeable": 0,
-      "ext": {
-      }
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0
     },
     {
-      "key": "BD",
-      "name": "BD|首页",
+      "key": "local-lan",
+      "name": "區網檔案",
       "type": 3,
-      "api": "csp_BD",
+      "api": "./python/file_media.py",
       "searchable": 1,
-      "changeable": 0,
-      "ext": {
-      }
-    },
-    {
-      "key": "NN",
-      "name": "泥泥|首页",
-      "type": 3,
-      "api": "csp_NiNi",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "ng",
-      "name": "南瓜",
-      "type": 3,
-      "api": "csp_NG",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-      }
-    },
-    {
-      "key": "ChangZhang",
-      "name": "厂长影视",
-      "type": 3,
-      "api": "csp_ChangZhang",
-      "searchable": "1",
-      "filterable": "0",
-      "changeable": 0,
-      "ext": {
-      }
-    },
-    {
-      "key": "Zxzj",
-      "name": "在线之家",
-      "type": 3,
-      "api": "csp_Zxzj",
-      "searchable": "1",
-      "filterable": "0",
-      "changeable": 0,
-      "ext": {
-      }
-    },
-    {
-      "key": "Mtyy",
-      "name": "麦田影院",
-      "type": 3,
-      "api": "csp_Mtyy",
-      "searchable": "1",
-      "filterable": "0",
-      "changeable": 0,
-      "ext": {
-      }
-    },
-    {
-      "key": "bili",
-      "name": "哔哩",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/bili.json",
-        "type": "帕梅拉#太极拳#广场舞#演唱会",
-        "cookie": ""
-      }
-    },
-    {
-      "key": "IkBot",
-      "name": "爱看|首页",
-      "type": 3,
-      "api": "csp_IkBot",
-      "searchable": 0,
-      "changeable": 0,
-      "ext": {
-      }
-    },
-    {
-      "key": "haiwaikan",
-      "name": "海外看",
-      "type": 1,
-      "api": "https://haiwaikan.com/api.php/provide/vod",
-      "searchable": 1,
-      "changeable": 1,
-      "categories": [
-        "日本动漫",
-        "国产动漫",
-        "欧美动漫",
-        "国产剧",
-        "韩剧",
-        "日剧",
-        "台剧",
-        "泰剧",
-        "港剧",
-        "欧美剧",
-        "动画电影",
-        "韩国综艺",
-        "国产综艺",
-        "日本综艺",
-        "欧美综艺",
-        "冒险片",
-        "剧情片",
-        "动作片",
-        "同性片",
-        "喜剧片",
-        "奇幻片",
-        "恐怖片",
-        "悬疑片",
-        "惊悚片",
-        "战争片",
-        "歌舞片",
-        "灾难片",
-        "爱情片",
-        "犯罪片",
-        "科幻片",
-        "纪录片",
-        "经典片"
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": [
+        {
+          "id": "smb",
+          "name": "SMB",
+          "source": "smb",
+          "url": "",
+          "username": "",
+          "password": ""
+        },
+        {
+          "id": "webdav",
+          "name": "WebDAV",
+          "source": "webdav",
+          "url": "",
+          "username": "",
+          "password": ""
+        },
+        {
+          "id": "dlna",
+          "name": "DLNA",
+          "source": "dlna",
+          "url": ""
+        }
       ]
     },
     {
-      "key": "玩偶",
-      "name": "玩偶",
+      "key": "smb",
+      "name": "SMB",
       "type": 3,
-      "api": "csp_Wogg",
+      "api": "./python/file_media.py",
       "searchable": 1,
-      "changeable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
       "ext": {
+        "source": "smb",
+        "url": "",
+        "username": "",
+        "password": ""
       }
     },
     {
-      "key": "csp_AList",
-      "name": "AList┃网盘",
-      "type": "3",
-      "api": "csp_AList",
-      "searchable": "0",
-      "filterable": "1",
+      "key": "webdav",
+      "name": "WebDAV",
+      "type": 3,
+      "api": "./python/file_media.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": {
+        "source": "webdav",
+        "url": "",
+        "username": "",
+        "password": ""
+      }
+    },
+    {
+      "key": "dlna",
+      "name": "DLNA",
+      "type": 3,
+      "api": "./python/file_media.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": {
+        "source": "dlna",
+        "url": ""
+      }
+    },
+    {
+      "key": "emby",
+      "name": "Emby",
+      "type": 3,
+      "api": "./python/server_media.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": {
+        "source": "emby",
+        "client": "TV",
+        "clientVersion": "1.0",
+        "url": "",
+        "username": "",
+        "password": ""
+      }
+    },
+    {
+      "key": "jellyfin",
+      "name": "Jellyfin",
+      "type": 3,
+      "api": "./python/server_media.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": {
+        "source": "jellyfin",
+        "client": "TV",
+        "clientVersion": "1.0",
+        "url": "",
+        "username": "",
+        "password": ""
+      }
+    },
+    {
+      "key": "plex",
+      "name": "Plex",
+      "type": 3,
+      "api": "./python/server_media.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": {
+        "source": "plex",
+        "client": "TV",
+        "clientVersion": "1.0",
+        "url": "",
+        "token": ""
+      }
+    },
+    {
+      "key": "xtream",
+      "name": "Xtream 點播",
+      "type": 3,
+      "api": "./python/xtream.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": {
+        "url": "",
+        "username": "",
+        "password": ""
+      }
+    },
+    {
+      "key": "stalker",
+      "name": "Stalker Portal 點播",
+      "type": 3,
+      "api": "./python/stalker.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": {
+        "url": "",
+        "mac": "",
+        "username": "",
+        "password": ""
+      }
+    },
+    {
+      "key": "market",
+      "name": "Market",
+      "type": 3,
+      "api": "csp_Market",
+      "searchable": 0,
       "changeable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/alist.json"
+      "ext": "./market.json"
     },
     {
-      "key": "PanSou",
-      "name": "盘搜┃搜索",
+      "key": "push_agent",
+      "name": "Push",
       "type": 3,
-      "api": "csp_PanSou",
-      "searchable": 1,
-      "changeable": 1,
-      "timeout": 30
-    },
-    {
-      "key": "PanSearch",
-      "name": "PanSearch┃搜索",
-      "type": 3,
-      "api": "csp_PanSearch",
-      "searchable": 1,
-      "changeable": 1,
-      "timeout": 30
-    },
-    {
-      "key": "YiSo",
-      "name": "易搜┃搜索",
-      "type": 3,
-      "api": "csp_YiSo",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "找資源",
-      "name": "找資源|搜索",
-      "type": 3,
-      "api": "csp_Zhaozy",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": "$$$fanty$$$qqq111"
-    },
-    {
-      "key": "Yingso",
-      "name": "影搜",
-      "type": 3,
-      "api": "csp_Yingso",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "yppan",
-      "name": "云盘盘",
-      "type": 3,
-      "api": "csp_YpPan",
-      "searchable": 1,
-      "changeable": 1
+      "api": "csp_Push",
+      "searchable": 0,
+      "changeable": 0,
+      "timeout": 60
     }
+  ],
+  "spider": "../jar/custom_spider.jar",
+  "lives": [
+    {
+      "name": "Java 完整範例",
+      "api": "csp_Demo",
+      "ext": {
+        "image_base": "",
+        "web_url": "https://example.com/",
+        "cookie_name": "session_id"
+      }
+    },
+    {
+      "name": "Python 完整範例",
+      "api": "./python/spider.py",
+      "ext": {
+        "image_base": "",
+        "web_url": "https://example.com/",
+        "cookie_name": "session_id"
+      }
+    },
+    {
+      "name": "QuickJS 完整範例",
+      "api": "./javascript/spider.js",
+      "ext": {
+        "image_base": "",
+        "web_url": "https://example.com/",
+        "cookie_name": "session_id"
+      }
+    },
+    {
+      "name": "TVHeadend",
+      "api": "./python/tvheadend.py",
+      "ext": {
+        "url": "",
+        "profile": "pass",
+        "username": "",
+        "password": ""
+      }
+    },
+    {
+      "name": "Xtream 直播",
+      "api": "./python/xtream.py",
+      "epg": "",
+      "ext": {
+        "url": "",
+        "username": "",
+        "password": "",
+        "output": "m3u8",
+        "xmltv": true
+      }
+    },
+    {
+      "name": "Stalker Portal 直播",
+      "api": "./python/stalker.py",
+      "ext": {
+        "url": "",
+        "mac": "",
+        "username": "",
+        "password": "",
+        "liveFormat": "ts"
+      }
+    },
+    {
+      "name": "MQiTV",
+      "api": "csp_MQiTV",
+      "ext": [
+        {
+          "name": "Hotel A",
+          "url": "https://127.0.0.1:4433"
+        },
+        {
+          "name": "Hotel B",
+          "url": "http://127.0.0.1"
+        }
+      ]
+    }
+  ],
+  "doh": [
+    {
+      "name": "Google",
+      "url": "https://dns.google/dns-query",
+      "ips": [
+        "8.8.4.4",
+        "8.8.8.8"
+      ]
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://cloudflare-dns.com/dns-query",
+      "ips": [
+        "1.1.1.1",
+        "1.0.0.1",
+        "2606:4700:4700::1111",
+        "2606:4700:4700::1001"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "name": "sniffer",
+      "hosts": [
+        "api.52wyb.com"
+      ],
+      "regex": [
+        "m3u8?pt=m3u8"
+      ]
+    },
+    {
+      "name": "click",
+      "hosts": [
+        "www.maolvys.com"
+      ],
+      "script": [
+        "document.getElementsByClassName('swal-button swal-button--confirm')[0].click()"
+      ]
+    }
+  ],
+  "ads": [
+    "static-mozai.4gtv.tv",
+    "s3t3d2y8.afcdn.net"
   ]
 }
