@@ -1,0 +1,117 @@
+{
+  "spider": "p10e-global.jar;md5;943e510cf94e907e85738c4b52173aa2;sha256;2d7907bab54819f5ac600128b8d534f4e519a1bb3a8daf702e611a1ecbf64a33",
+  "sites": [
+    {
+      "key": "p10e_http",
+      "name": "P10E HTTP JSON",
+      "type": 1,
+      "api": "site-http.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "playerType": 1,
+      "header": {
+        "User-Agent": "okhttp/3.15"
+      }
+    },
+    {
+      "key": "p10e_xml",
+      "name": "P10E HTTP XML",
+      "type": 0,
+      "api": "site-xml.xml",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "p10e_tpl",
+      "name": "P10E Type4 Template",
+      "type": 4,
+      "api": "site-http.json?t={category}&pg={page}&ac={ac}",
+      "searchable": 0,
+      "quickSearch": 0
+    },
+    {
+      "key": "p10e_js",
+      "name": "P10E FongMi JS",
+      "type": 3,
+      "api": "spider.js",
+      "ext": "https://cdn.jsdelivr.net/gh/zuopie2024/MAZHA@4e2955eb9282f1dcdabd1a1ae003c8a72510c3e7/docs/migration/fixtures/p10e/ext.json",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "p10e_jar",
+      "name": "P10E JAR Spider",
+      "type": 3,
+      "api": "csp_P10ESpider",
+      "ext": "p10e-jar-ext",
+      "jar": "p10e-spider.jar;md5;3886143c1a36b0fcdf7fb43e4c799c7e;sha256;325e8596957617e7204a1d227653ba16e737e627b274b8e8b4e38cc665ce8f46",
+      "searchable": 1,
+      "quickSearch": 1
+    }
+  ],
+  "parses": [
+    {
+      "name": "P10E JSON parse",
+      "type": 1,
+      "url": "parse.json?url=",
+      "ext": {
+        "flag": ["demo", "js", "jar1"],
+        "header": {
+          "X-P10E-Parse": "1"
+        }
+      }
+    },
+    {
+      "name": "P10E JAR parse type2",
+      "type": 2,
+      "url": "P10E",
+      "ext": {
+        "flag": ["jar2"]
+      }
+    },
+    {
+      "name": "P10E JAR parse type3",
+      "type": 3,
+      "url": "P10E",
+      "ext": {
+        "flag": ["jar3"]
+      }
+    }
+  ],
+  "lives": [
+    {
+      "name": "P10E M3U",
+      "type": 0,
+      "url": "live.m3u",
+      "epg": "epg.xml",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "P10E TXT",
+      "type": 0,
+      "url": "live.txt",
+      "epg": "epg.xml",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "P10E JSON",
+      "type": 1,
+      "url": "live.json",
+      "epg": "epg.xml",
+      "header": {
+        "User-Agent": "okhttp/3.15"
+      }
+    },
+    {
+      "name": "P10E Live Spider",
+      "type": 0,
+      "api": "csp_P10ESpider",
+      "url": "",
+      "epg": "epg.xml",
+      "ext": {
+        "source": "live-spider"
+      }
+    }
+  ]
+}
