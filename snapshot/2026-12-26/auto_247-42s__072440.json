@@ -1,0 +1,1061 @@
+{
+  "spider": "",
+  "wallpaper": "",
+  "sites": [
+    {
+      "key": "suoni_zy",
+      "name": "索尼资源 [1080P]",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "zuida_zy",
+      "name": "最大资源 [1080P]",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "mtzy5com-9196",
+      "name": "茅台资源 [1080P]",
+      "type": 1,
+      "api": "https://mtzy5.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xigua_zy",
+      "name": "西瓜资源 [1080P]",
+      "type": 1,
+      "api": "https://xiguazy.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "live009",
+      "name": "360资源 [1080P]",
+      "type": 1,
+      "api": "https://caiji.360zy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ikun_zy",
+      "name": "爱坤资源 [1080P]",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "modu_zy",
+      "name": "魔都资源 [1080P]",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "shandian_zy",
+      "name": "闪电资源 [1080P]",
+      "type": 1,
+      "api": "https://sdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_diyi",
+      "name": "第一资源",
+      "type": 1,
+      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "web_jbcat_com",
+      "name": "金贝猫·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.jbcat.com",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "path": "/list/1-{pg}.html"
+          },
+          {
+            "id": "2",
+            "name": "电视剧",
+            "path": "/list/2-{pg}.html"
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "path": "/list/3-{pg}.html"
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "path": "/list/4-{pg}.html"
+          }
+        ],
+        "home_path": "/list/1.html",
+        "search_path": "/sow/-------------.html?wd={wd}",
+        "item_selector": "a[href^=\"/vod/\"]",
+        "title_selector": "h3, .title, a[title], img",
+        "poster_selector": "img",
+        "link_selector": "a[href*=\"/vod/\"], a[href]",
+        "remarks_selector": ".badge, .tag, span",
+        "detail_desc_selector": ".detail-desc, .desc, p",
+        "episode_group_selector": ".ep-square-list",
+        "episode_link_selector": "a[href*=\"/play/\"], a[href]"
+      }
+    },
+    {
+      "key": "web_haopianwang_com",
+      "name": "好片网·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://haopianwang.com",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "path": "/vodshow/1--------{pg}---.html"
+          },
+          {
+            "id": "2",
+            "name": "剧集",
+            "path": "/vodshow/2--------{pg}---.html"
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "path": "/vodshow/3--------{pg}---.html"
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "path": "/vodshow/4--------{pg}---.html"
+          }
+        ],
+        "home_path": "/vodshow/1.html",
+        "search_path": "/vodsearch.html?wd={wd}",
+        "item_selector": ".hp-card",
+        "title_selector": ".hp-card-poster, a[title], h3",
+        "poster_selector": ".hp-card-img, img",
+        "link_selector": ".hp-card-poster, a[href]",
+        "remarks_selector": ".hp-card-badge, .hp-card-note, span",
+        "detail_desc_selector": ".hp-detail-desc, p",
+        "episode_group_selector": ".hp-ep-grid",
+        "episode_link_selector": "a.hp-ep-btn, a[href]"
+      }
+    },
+    {
+      "key": "web_xiaoxintv_cc",
+      "name": "小宝影院·网页 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://xiaoxintv.cc",
+        "pass_referer": true,
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "path": "/index.php/vod/type/id/1/page/{pg}.html"
+          },
+          {
+            "id": "2",
+            "name": "剧集",
+            "path": "/index.php/vod/type/id/2/page/{pg}.html"
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "path": "/index.php/vod/type/id/3/page/{pg}.html"
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "path": "/index.php/vod/type/id/4/page/{pg}.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/index.php/vod/search.html?wd={wd}",
+        "item_selector": ".myui-vodlist__box",
+        "title_selector": ".myui-vodlist__detail .title a, a[title]",
+        "poster_selector": "a.myui-vodlist__thumb, img",
+        "link_selector": "a[href]",
+        "remarks_selector": ".pic-text",
+        "detail_desc_selector": ".myui-content__detail .desc, .sketch",
+        "episode_group_selector": ".myui-content__list",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "web_drys_top",
+      "name": "多乐影院·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.drys.top",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "movies",
+            "name": "电影",
+            "path": "/movies/page/{pg}/"
+          },
+          {
+            "id": "tv",
+            "name": "电视剧",
+            "path": "/tv-series/page/{pg}/"
+          },
+          {
+            "id": "anime",
+            "name": "动漫",
+            "path": "/ainmes/page/{pg}/"
+          },
+          {
+            "id": "variety",
+            "name": "综艺",
+            "path": "/variety-show/page/{pg}/"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/?s={wd}",
+        "item_selector": ".bt_img li",
+        "title_selector": "a[href*=\"/movie/\"], img[alt]",
+        "poster_selector": "img",
+        "link_selector": "a[href*=\"/movie/\"]",
+        "remarks_selector": ".hdinfo, .jidi",
+        "detail_desc_selector": ".yp_context, .moviedteail_list",
+        "episode_group_selector": ".paly_list_btn",
+        "episode_link_selector": "a[href*=\"/v_play/\"]"
+      }
+    },
+    {
+      "key": "web_len_tv",
+      "name": "冷映·网页 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://len.tv",
+        "pass_referer": true,
+        "categories": [
+          {
+            "id": "movie",
+            "name": "电影",
+            "path": "/type/movie?page={pg}"
+          },
+          {
+            "id": "tv",
+            "name": "电视剧",
+            "path": "/type/tv?page={pg}"
+          },
+          {
+            "id": "action",
+            "name": "动作片",
+            "path": "/type/movie/action?page={pg}"
+          },
+          {
+            "id": "scifi",
+            "name": "科幻片",
+            "path": "/type/movie/sci-fi?page={pg}"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/search?q={wd}",
+        "item_selector": "a.group.block",
+        "title_selector": "h3, p, span, img",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": "span",
+        "detail_desc_selector": "p",
+        "episode_group_selector": "a[href*=\"/vod/\"]",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "web_4k01_pianku_online",
+      "name": "片库·网页 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://4k01.pianku.online",
+        "pass_referer": true,
+        "categories": [
+          {
+            "id": "20",
+            "name": "电影",
+            "path": "/vodshow/20--------{pg}---.html"
+          },
+          {
+            "id": "37",
+            "name": "剧集",
+            "path": "/vodshow/37--------{pg}---.html"
+          },
+          {
+            "id": "45",
+            "name": "综艺",
+            "path": "/vodshow/45--------{pg}---.html"
+          },
+          {
+            "id": "43",
+            "name": "动漫",
+            "path": "/vodshow/43--------{pg}---.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/vodsearch/-------------.html?wd={wd}",
+        "item_selector": ".vod-item",
+        "title_selector": "a[title], .vod-title, h3",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": ".vod-remarks, .note, .pic-text",
+        "detail_desc_selector": ".vod-desc, .desc, .content",
+        "episode_group_selector": ".url-grid-play",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "web_nivod_cc",
+      "name": "泥视频·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.nivod.cc",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "movie",
+            "name": "电影",
+            "path": "/class.html?channel=movie&page={pg}"
+          },
+          {
+            "id": "tv",
+            "name": "电视剧",
+            "path": "/class.html?channel=tv&page={pg}"
+          },
+          {
+            "id": "show",
+            "name": "综艺",
+            "path": "/class.html?channel=show&page={pg}"
+          },
+          {
+            "id": "anime",
+            "name": "动漫",
+            "path": "/class.html?channel=anime&page={pg}"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/search.html?keyword={wd}",
+        "item_selector": ".qy-mod-li",
+        "title_selector": ".link-txt, .title-wrap a",
+        "poster_selector": "img",
+        "link_selector": "a.qy-mod-link, a[href*=\"/voddetail/\"]",
+        "remarks_selector": ".qy-mod-label",
+        "detail_desc_selector": ".d-desc, .desc, .summary",
+        "episode_group_selector": ".list-ruku",
+        "episode_link_selector": "a[href*=\"/vodplay/\"]"
+      }
+    },
+    {
+      "key": "web_acgfta_com",
+      "name": "饭团动漫·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://acgfta.com",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "archive",
+            "name": "新番归档",
+            "path": "/anime/archive?page={pg}"
+          },
+          {
+            "id": "movies",
+            "name": "剧场版",
+            "path": "/anime/movies?page={pg}"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/anime/search?q={wd}",
+        "item_selector": ".position-relative",
+        "title_selector": "img[alt], .ft-title, a[title]",
+        "poster_selector": "img",
+        "link_selector": "a[href*=\"/anime/\"]",
+        "remarks_selector": ".ft-cover-remark",
+        "detail_desc_selector": ".ft-detail-desc, .desc, p",
+        "episode_group_selector": ".ft-ep-grid",
+        "episode_link_selector": "a[href*=\"/play/\"]"
+      }
+    },
+    {
+      "key": "web_xifanacg_com",
+      "name": "稀饭动漫·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://next.xifanacg.com",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "all",
+            "name": "全部番剧",
+            "path": "/browse?page={pg}"
+          }
+        ],
+        "home_path": "/browse",
+        "search_path": "/browse?q={wd}",
+        "item_selector": "body > div > div, .motion-stagger > div",
+        "title_selector": "h3, h2, p",
+        "poster_selector": "img",
+        "link_selector": "a[href*=\"/anime/\"]",
+        "remarks_selector": "span",
+        "detail_desc_selector": "p",
+        "episode_group_selector": "ul.grid",
+        "episode_link_selector": "a[href*=\"/play/\"]"
+      }
+    },
+    {
+      "key": "web_2kys_net",
+      "name": "2K影视·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.2kys.net",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "path": "/vodshow/1--------{pg}---.html"
+          },
+          {
+            "id": "2",
+            "name": "剧集",
+            "path": "/vodshow/2--------{pg}---.html"
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "path": "/vodshow/3--------{pg}---.html"
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "path": "/vodshow/4--------{pg}---.html"
+          },
+          {
+            "id": "5",
+            "name": "纪录片",
+            "path": "/vodshow/5--------{pg}---.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/vodsearch/{wd}-------------.html",
+        "item_selector": ".module-poster-item, .module-item",
+        "title_selector": ".module-poster-item-title, .module-item-title, img[alt]",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": ".module-item-note",
+        "detail_desc_selector": ".module-info-introduction-content, .show-desc",
+        "episode_group_selector": ".module-play-list-content",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "web_fanqe_cc",
+      "name": "番茄酱影视·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://fanqe.cc",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "path": "/index.php/vod/show/id/1/page/{pg}.html"
+          },
+          {
+            "id": "2",
+            "name": "电视剧",
+            "path": "/index.php/vod/show/id/2/page/{pg}.html"
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "path": "/index.php/vod/show/id/3/page/{pg}.html"
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "path": "/index.php/vod/show/id/4/page/{pg}.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/index.php/vod/search.html?wd={wd}",
+        "item_selector": ".public-list-box",
+        "title_selector": ".time-title, a[title]",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": ".public-list-prb",
+        "detail_desc_selector": ".text.cor3",
+        "episode_group_selector": ".anthology-list-play",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "web_2rk_cc",
+      "name": "二矿动漫·网页 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.2rk.cc",
+        "pass_referer": true,
+        "categories": [
+          {
+            "id": "hot",
+            "name": "热映动漫",
+            "path": "/"
+          },
+          {
+            "id": "adventure",
+            "name": "冒险",
+            "path": "/search?w=%E5%86%92%E9%99%A9"
+          },
+          {
+            "id": "comedy",
+            "name": "搞笑",
+            "path": "/search?w=%E6%90%9E%E7%AC%91"
+          },
+          {
+            "id": "fantasy",
+            "name": "奇幻",
+            "path": "/search?w=%E5%A5%87%E5%B9%BB"
+          },
+          {
+            "id": "campus",
+            "name": "校园",
+            "path": "/search?w=%E6%A0%A1%E5%9B%AD"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/search?w={wd}",
+        "item_selector": "article.j, article.z",
+        "title_selector": "h2 a span, a span",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": "span.o",
+        "detail_desc_selector": "section.aj",
+        "episode_group_selector": "article.af ul",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "web_xzweiheng_com",
+      "name": "皮皮影院·网页 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.xzweiheng.com",
+        "pass_referer": true,
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "path": "/vodshow/1--------{pg}---.html"
+          },
+          {
+            "id": "2",
+            "name": "剧集",
+            "path": "/vodshow/2--------{pg}---.html"
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "path": "/vodshow/3--------{pg}---.html"
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "path": "/vodshow/4--------{pg}---.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/search/-------------.html?wd={wd}",
+        "item_selector": ".hl-list-item",
+        "title_selector": ".hl-item-title a, a[title]",
+        "poster_selector": "a.hl-item-thumb, img",
+        "link_selector": "a[href]",
+        "remarks_selector": ".hl-pic-text",
+        "detail_desc_selector": ".hl-content-text",
+        "episode_group_selector": ".hl-plays-list",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "hongniu_zy",
+      "name": "红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "web_bttwoo_com",
+      "name": "两个BT·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.bttwoo.com",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "movie",
+            "name": "电影",
+            "path": "/movie?page={pg}"
+          },
+          {
+            "id": "tv",
+            "name": "电视剧",
+            "path": "/tv?page={pg}"
+          },
+          {
+            "id": "anime",
+            "name": "动漫",
+            "path": "/anime?page={pg}"
+          }
+        ],
+        "home_path": "/movie",
+        "search_path": "/search?q={wd}",
+        "item_selector": ".movie-card",
+        "title_selector": "h3, a[title], img",
+        "poster_selector": "img",
+        "link_selector": "a[href*=\"/play/\"], a[href]",
+        "remarks_selector": "span",
+        "detail_desc_selector": "p",
+        "episode_group_selector": "main",
+        "episode_link_selector": "a.episode-link"
+      }
+    },
+    {
+      "key": "jinying_zy",
+      "name": "金鹰资源",
+      "type": 1,
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "web_jsard_com",
+      "name": "JSARD影视·网页 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.jsard.com",
+        "pass_referer": true,
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "path": "/vodshow/1--------{pg}---.html"
+          },
+          {
+            "id": "2",
+            "name": "剧集",
+            "path": "/vodshow/2--------{pg}---.html"
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "path": "/vodshow/3--------{pg}---.html"
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "path": "/vodshow/4--------{pg}---.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/vodsearch.html?wd={wd}",
+        "item_selector": ".module-item, .module-poster-item",
+        "title_selector": ".module-poster-item-title, .module-item-title, a[title]",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": ".module-item-note",
+        "detail_desc_selector": ".module-info-introduction-content, .show-desc",
+        "episode_group_selector": ".module-play-list-content, .module-play-list",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "web_mutedm_com",
+      "name": "MuteDM日漫·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.mutedm.com",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "20",
+            "name": "日漫新番",
+            "path": "/category/20?page={pg}"
+          },
+          {
+            "id": "24",
+            "name": "国产动漫",
+            "path": "/category/24?page={pg}"
+          },
+          {
+            "id": "25",
+            "name": "剧场版",
+            "path": "/category/25?page={pg}"
+          },
+          {
+            "id": "26",
+            "name": "热门番剧",
+            "path": "/category/26?page={pg}"
+          }
+        ],
+        "home_path": "/category/20",
+        "search_path": "/search?wd={wd}",
+        "item_selector": ".video-grid > a, .video-grid > article, .video-card",
+        "title_selector": "h3, h2, .title, span, img",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": ".badge, .meta, span",
+        "detail_desc_selector": "p, .desc",
+        "episode_group_selector": ".episode-list",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "web_imtlink_com",
+      "name": "影视森林·网页 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.imtlink.com",
+        "pass_referer": true,
+        "categories": [
+          {
+            "id": "dianying",
+            "name": "电影",
+            "path": "/vodtype/dianying-{pg}.html"
+          },
+          {
+            "id": "dsj",
+            "name": "电视剧",
+            "path": "/vodtype/dsj-{pg}.html"
+          },
+          {
+            "id": "zongyi",
+            "name": "综艺",
+            "path": "/vodtype/zongyi-{pg}.html"
+          },
+          {
+            "id": "dongman",
+            "name": "动漫",
+            "path": "/vodtype/dongman-{pg}.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/vodsearch.html?wd={wd}",
+        "item_selector": ".col-xs-4",
+        "title_selector": "h4 a, h3 a, .name a, a[title]",
+        "poster_selector": "img, .pic",
+        "link_selector": "a[href]",
+        "remarks_selector": ".pic-text, .note, .tag",
+        "detail_desc_selector": ".desc, .detail-content, .ewave-content__desc",
+        "episode_group_selector": ".ewave-playlist-content",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "web_xmfyy_com",
+      "name": "小蜜蜂影院·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.xmfyy.com",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "dianying",
+            "name": "电影",
+            "path": "/type/dianying-{pg}.html"
+          },
+          {
+            "id": "dianshiju",
+            "name": "电视剧",
+            "path": "/type/dianshiju-{pg}.html"
+          },
+          {
+            "id": "zongyi",
+            "name": "综艺",
+            "path": "/type/zongyi-{pg}.html"
+          },
+          {
+            "id": "dongman",
+            "name": "动漫",
+            "path": "/type/dongman-{pg}.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/search.html?wd={wd}",
+        "item_selector": ".col-4.col-md-2",
+        "title_selector": ".vod-title, h3, h5, p, img",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": ".vod-badge, .vod-note, span",
+        "detail_desc_selector": ".detail-desc, .desc, p",
+        "episode_group_selector": ".episode-grid",
+        "episode_link_selector": "a[href*=\"/vodplay/\"], a[href]"
+      }
+    },
+    {
+      "key": "web_mtyy1_com",
+      "name": "麦田影院·网页 [2K]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.mtyy1.com",
+        "pass_referer": true,
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "path": "/vodshow/1--------{pg}---.html"
+          },
+          {
+            "id": "2",
+            "name": "剧集",
+            "path": "/vodshow/2--------{pg}---.html"
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "path": "/vodshow/3--------{pg}---.html"
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "path": "/vodshow/4--------{pg}---.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/vodsearch/-------------.html?wd={wd}",
+        "item_selector": ".public-list-box",
+        "title_selector": ".time-title, a[title]",
+        "poster_selector": "img",
+        "link_selector": "a[href*=\"/voddetail/\"]",
+        "remarks_selector": ".public-list-prb",
+        "detail_desc_selector": ".text.cor3",
+        "episode_group_selector": ".anthology-list-play",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "live083",
+      "name": "母鸡资源",
+      "type": 1,
+      "api": "https://mujiziyuan00.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "web_wooyun_tv",
+      "name": "乌云影视·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://wooyun.tv",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "home",
+            "name": "精选推荐",
+            "path": "/"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/search?wd={wd}",
+        "item_selector": "a[href^=\"/play/\"]",
+        "title_selector": "p, span, h3, img",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": "span",
+        "detail_desc_selector": "p",
+        "episode_group_selector": "main",
+        "episode_link_selector": "a[href*=\"--\"]"
+      }
+    },
+    {
+      "key": "web_feikuai_tv",
+      "name": "飞快TV·网页 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.feikuai.tv",
+        "pass_referer": true,
+        "categories": [
+          {
+            "id": "1",
+            "name": "电影",
+            "path": "/vodshow/1--------{pg}---.html"
+          },
+          {
+            "id": "2",
+            "name": "剧集",
+            "path": "/vodshow/2--------{pg}---.html"
+          },
+          {
+            "id": "3",
+            "name": "综艺",
+            "path": "/vodshow/3--------{pg}---.html"
+          },
+          {
+            "id": "4",
+            "name": "动漫",
+            "path": "/vodshow/4--------{pg}---.html"
+          }
+        ],
+        "home_path": "/",
+        "search_path": "/vodsearch/-------------.html?wd={wd}",
+        "item_selector": ".module-item, .module-poster-item",
+        "title_selector": ".module-poster-item-title, .module-item-title, a[title]",
+        "poster_selector": "img",
+        "link_selector": "a[href]",
+        "remarks_selector": ".module-item-note",
+        "detail_desc_selector": ".module-info-introduction-content, .show-desc",
+        "episode_group_selector": ".module-play-list-content, .module-play-list",
+        "episode_link_selector": "a[href]"
+      }
+    },
+    {
+      "key": "ruyi_zy",
+      "name": "如意资源 [SD]",
+      "type": 1,
+      "api": "https://bycj.rytvapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "adys_hidden",
+      "name": "爱迪影视",
+      "type": 1,
+      "api": "https://adys.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "changzhang_2",
+      "name": "厂长二号",
+      "type": 1,
+      "api": "https://api.changzhang.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "web_4kvm_org",
+      "name": "4K影视·嗅探 [1080P]",
+      "type": 2,
+      "rule": {
+        "base_url": "https://www.4kvm.org",
+        "pass_referer": true,
+        "sniff": true,
+        "categories": [
+          {
+            "id": "movie",
+            "name": "电影",
+            "path": "/movie?page={pg}"
+          },
+          {
+            "id": "tv",
+            "name": "电视剧",
+            "path": "/tv?page={pg}"
+          },
+          {
+            "id": "anime",
+            "name": "动漫",
+            "path": "/anime?page={pg}"
+          }
+        ],
+        "home_path": "/movie",
+        "search_path": "/search?q={wd}",
+        "item_selector": ".movie-card",
+        "title_selector": "h3, h4, img.lazy, img:not(.ranking-number-svg)",
+        "poster_selector": "img.lazy, img:not(.ranking-number-svg)",
+        "link_selector": "a[href*=\"/play/\"]",
+        "remarks_selector": ".badge, span",
+        "detail_desc_selector": "p, .desc",
+        "episode_group_selector": "div.grid.grid-cols-6",
+        "episode_link_selector": "a[href*=\"/play/\"]"
+      }
+    },
+    {
+      "key": "bfzy_zy",
+      "name": "暴风资源",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "tianya_zy",
+      "name": "天涯资源",
+      "type": 1,
+      "api": "https://tyyszy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "baiduyun_zy",
+      "name": "百度云资源",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "yzzy_1080",
+      "name": "优质资源",
+      "type": 1,
+      "api": "https://api.1080zyku.com/inc/apijson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lzzy_zy",
+      "name": "量子资源",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ]
+}
