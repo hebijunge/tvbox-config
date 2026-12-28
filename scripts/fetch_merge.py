@@ -3448,7 +3448,11 @@ def parse_tvbox(raw: bytes):
     try:
         cfg = json.loads(cleaned)
     except json.JSONDecodeError:
-        cfg = json.loads(cleaned, strict=False)
+        try:
+            cfg = json.loads(cleaned, strict=False)
+        except json.JSONDecodeError:
+            from lenient_config import loads_lenient
+            cfg = loads_lenient(txt)
     if not isinstance(cfg, dict):
         raise ValueError("top-level is not an object")
     return cfg
