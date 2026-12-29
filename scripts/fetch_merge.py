@@ -4079,6 +4079,11 @@ def build_live_outputs(entries) -> dict:
                       "fallback_urls": (sum(1 for _n, _u, ms in ranked if ms is None) if lat else 0)}
         if not ranked:
             continue
+        # 出口二次红线：与 adult_leak_check 同源词表（live_aggregate.adult_rule_of），
+        # 防止上游/回写链路带进门禁 hit（2026-12-28/29 松視1臺两次 exit 2 的直接原因）。
+        ranked = [(name, url, ms) for name, url, ms in ranked if not _la.adult_rule_of(name)]
+        if not ranked:
+            continue
         path = os.path.join(LIVES_DIR, f"live_{key}.txt")
         with open(path, "w", encoding="utf-8") as f:
             f.write(f"{label},#genre#\n")
