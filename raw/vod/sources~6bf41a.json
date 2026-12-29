@@ -1,78 +1,40 @@
 {
-  "_comment": "源注册表 —— 你只需要维护这个文件。把 api 换成你自己有权使用的资源站点接口。",
-  "version": "1.0",
-  "spider": {
-    "url": "https://YOUR-DOMAIN.com/tvbox/spider.jar",
-    "md5": ""
-  },
-  "wallpaper": "https://YOUR-DOMAIN.com/tvbox/wallpaper.jpg",
-  "logo": "https://YOUR-DOMAIN.com/tvbox/logo.png",
+  "format": "tvbox-desktop/1",
+  "name": "TVBox 精选高画质公开源",
+  "note": "在线订阅源（按实测 1080P/高码率、连通性与图床健康度排序）。修改此文件后，在电脑/手机/电视右上角点「同步」即可秒更源，无需重新打包安装包。",
   "sites": [
-    {
-      "name": "我的自建媒体库",
-      "type": 1,
-      "api": "http://127.0.0.1:19999/api.php/provide/vod/",
-      "priority": 1,
-      "skipCheck": true,
-      "tags": [
-        "自建",
-        "自有版权"
-      ],
-      "enabled": true
-    },
-    {
-      "name": "示例源A（替换为你的自有源后再启用）",
-      "type": 1,
-      "api": "https://api-a.example.com/api.php/provide/vod/",
-      "priority": 1,
-      "tags": [
-        "点播"
-      ],
-      "enabled": false
-    },
-    {
-      "name": "示例源B（替换为你的自有源后再启用）",
-      "type": 1,
-      "api": "https://api-b.example.com/api.php/provide/vod/",
-      "priority": 2,
-      "tags": [
-        "点播"
-      ],
-      "enabled": false
-    },
-    {
-      "name": "示例蜘蛛源（替换为你的自有源后再启用）",
-      "type": 3,
-      "api": "csp_Example",
-      "ext": "https://api-c.example.com/",
-      "priority": 3,
-      "tags": [
-        "蜘蛛"
-      ],
-      "enabled": false
-    }
+    { "key": "zdzy", "name": "最大资源", "type": "cms", "api": "https://api.zuidapi.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "ukzy", "name": "U酷资源", "type": "cms", "api": "https://api.ukuapi88.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "wjzy", "name": "无尽资源", "type": "cms", "api": "https://api.wujinapi.me/api.php/provide/vod", "searchable": 1 },
+    { "key": "ffzy", "name": "非凡资源", "type": "cms", "api": "https://api.ffzyapi.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "hhzy", "name": "豪华资源", "type": "cms", "api": "https://hhzyapi.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "jczy", "name": "金鹰资源", "type": "cms", "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8", "searchable": 1 },
+    { "key": "guangsu", "name": "光速资源", "type": "cms", "api": "https://api.guangsuapi.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "modu", "name": "魔都资源", "type": "cms", "api": "https://www.mdzyapi.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "suoni", "name": "索尼资源", "type": "cms", "api": "https://suoniapi.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "hnzy", "name": "红牛资源", "type": "cms", "api": "https://www.hongniuzy2.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "bfzy", "name": "暴风资源", "type": "cms", "api": "https://bfzyapi.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "dyttzy", "name": "电影天堂资源", "type": "cms", "api": "https://caiji.dyttzyapi.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "jszy", "name": "极速资源", "type": "cms", "api": "https://jszyapi.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "tyys", "name": "天涯资源", "type": "cms", "api": "https://tyyszy.com/api.php/provide/vod", "searchable": 1 },
+    { "key": "subo", "name": "素博资源", "type": "cms", "api": "https://subocaiji.com/api.php/provide/vod", "searchable": 1 }
   ],
   "lives": [
     {
-      "name": "自建直播源",
+      "name": "公开直播源·IPv4（txt）",
       "type": 0,
-      "url": "https://YOUR-DOMAIN.com/tvbox/live.m3u",
-      "playerType": 1,
-      "enabled": false
+      "url": "https://live.zbds.top/tv/iptv4.txt"
     }
   ],
-  "parses": [
-    {
-      "name": "自建解析",
-      "type": 1,
-      "url": "https://YOUR-DOMAIN.com/tvbox/parse?url=",
-      "flag": [
-        "qq",
-        "youku",
-        "iqiyi",
-        "mgtv"
-      ],
-      "enabled": false
+  "tvboxDesktop": {
+    "home": {
+      "sections": [
+        { "title": "最近更新", "site": "zdzy" },
+        { "title": "电影 · 动作片", "site": "wjzy", "typeId": 6 },
+        { "title": "电视剧 · 国产剧", "site": "ukzy", "typeId": 13 },
+        { "title": "动漫 · 最近更新", "site": "wjzy", "typeId": 4 },
+        { "title": "热播精选", "site": "hhzy" }
+      ]
     }
-  ]
+  }
 }
