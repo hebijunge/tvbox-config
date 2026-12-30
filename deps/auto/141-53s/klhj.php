@@ -1,0 +1,1 @@
+{"class":[{"type_name":"量子资源","type_id":"0"},{"type_name":"电影天堂","type_id":"1"},{"type_name":"优质资源","type_id":"2"},{"type_name":"速播采集","type_id":"3"}]}
