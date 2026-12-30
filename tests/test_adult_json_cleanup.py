@@ -312,6 +312,11 @@ def test_chigua_livegzguard_not_adult():
     assert classify_site(gz, overrides, votes) == "vod", \
         "覆盖表未生效：吃瓜┃看球 被上游投票重新拉回 adult"
     assert classify_site(gz, overrides, None) == "vod"
+    # 合并去重后 key 变 hash，覆盖表须按 api 命中（#269 单测失败根因）
+    merged = {"key": "merged_0047f52bbc3c5a01", "name": "🏐吃瓜┃看球",
+              "api": "csp_LiveGzGuard", "_origin": "feishu-sync"}
+    assert classify_site(merged, overrides, votes) == "vod"
+    assert overrides.get("csp_LiveGzGuard") == "vod"
 
     # 词表零改动：吃瓜仍在弱信号表、看球不进任何词表
     assert "吃瓜" in WEAK_ADULT_TOKENS
