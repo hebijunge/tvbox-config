@@ -1,85 +1,347 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/test/spider-20261117c.jar;md5;dacb25969d2e4fb9c8af056879b9f8d6",
-  "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/icons/kishuto-live.gif?d=20261226",
-  "icon": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/icons/kishuto-live.gif?d=20261226",
+  "wallpaper": "https://tvbox-live-filter.zwmax200419.workers.dev/wallpaper.jpg",
+  "lives": [
+    {
+      "name": "Max直播",
+      "type": 0,
+      "url": "https://tvbox-live-filter.zwmax200419.workers.dev/live.m3u"
+    }
+  ],
   "sites": [
     {
-      "key": "agg4k",
-      "name": "Kishuto 4K",
+      "key": "片单",
+      "name": "片单",
       "type": 3,
-      "api": "csp_Agg4K",
+      "api": "csp_Douban",
+      "jar": "https://jsnz.pages.dev/f/8788241d.jar",
       "searchable": 1,
-      "quickSearch": 1,
+      "quickSearch": 0,
       "filterable": 1,
-      "ext": {
-        "timeout": 60
-      }
+      "ext": "https://cdn.jsdelivr.net/gh/supermaxzw/tvbox-config@main/ext.json"
     },
     {
-      "key": "kishuto_py",
-      "name": "Kishuto 4K .py（Win和Android可用）",
+      "key": "1",
+      "name": "IPTV",
       "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/Altoirea/API/main/test/Kishuto.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
+      "api": "https://cdn.jsdelivr.net/gh/supermaxzw/tvbox-config@main/iptv.js"
     },
     {
-      "key": "xifan",
-      "name": "稀饭动漫",
-      "type": 3,
-      "api": "csp_XifanTemplate",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "timeout": 10
-      }
-    },
-    {
-      "key": "girigiri",
-      "name": "GiriGiri爱",
-      "type": 3,
-      "api": "csp_GiriGiriLove",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "timeout": 10
-      }
-    },
-    {
-      "key": "aki",
-      "name": "Aki动漫",
-      "type": 3,
-      "api": "csp_AkiAnime",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "timeout": 15
-      }
-    }
-  ],
-  "parses": [
-    {
+      "key": "2",
       "name": "聚合",
       "type": 3,
-      "url": "Web"
+      "api": "https://cdn.jsdelivr.net/gh/supermaxzw/tvbox-config@d3211238e8d7aaac58966b3607c7a307d6a422fd/juhe.py"
+    },
+    {
+      "key": "3",
+      "name": "体育",
+      "type": 1,
+      "api": "https://tvbox-live-filter.zwmax200419.workers.dev/sports.json"
+    },
+    {
+      "key": "4",
+      "name": "娱乐",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/26511242.py"
+    },
+    {
+      "key": "5",
+      "name": "影视",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/9e53615c.py"
+    },
+    {
+      "key": "6",
+      "name": "短剧",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/29b94aff.py"
+    },
+    {
+      "key": "7",
+      "name": "采集",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/supermaxzw/tvbox-config@main/caiji.py"
+    },
+    {
+      "key": "8",
+      "name": "音乐",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/eded33cf.py"
+    },
+    {
+      "key": "9",
+      "name": "动漫",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/7e20bdb7.py"
+    },
+    {
+      "key": "10",
+      "name": "奈飞",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "Netflix电影",
+        "Netflix自制剧"
+      ]
+    },
+    {
+      "key": "11",
+      "name": "网盘",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/261c1664.py"
+    },
+    {
+      "key": "12",
+      "name": "磁力",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/baad9656.py"
+    },
+    {
+      "key": "13",
+      "name": "MV",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/192d420e.py"
+    },
+    {
+      "key": "14",
+      "name": "4k",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/af676592.py"
+    },
+    {
+      "key": "15",
+      "name": "APP",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/77cec76a.py"
+    },
+    {
+      "key": "16",
+      "name": "PY",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/e1aeef83.py"
+    },
+    {
+      "key": "17",
+      "name": "JS",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/f7b46c7f.js"
+    },
+    {
+      "key": "18",
+      "name": "PHP",
+      "type": 4,
+      "api": "http://jiduo.3116598.xyz/PHP/pkty.php"
+    },
+    {
+      "key": "t4",
+      "name": "T4",
+      "type": 4,
+      "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod/?ac=list"
+    },
+    {
+      "key": "19",
+      "name": "Emby",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/696546f2.js"
+    },
+    {
+      "key": "20",
+      "name": "FM",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/cec31b11.py"
+    },
+    {
+      "key": "21",
+      "name": "API",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/cf616b2f.py"
+    },
+    {
+      "key": "22",
+      "name": "少儿",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/6b9e7fca.js"
+    },
+    {
+      "key": "23",
+      "name": "听书",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/d44dd2cf.py"
+    },
+    {
+      "key": "24",
+      "name": "有声",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/e126d1e4.py"
+    },
+    {
+      "key": "25",
+      "name": "戏曲",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js/drpy2.min.js",
+      "changeable": 0,
+      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js1/分享xq.js"
+    },
+    {
+      "key": "26",
+      "name": "课堂",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/f7921d29.py"
+    },
+    {
+      "key": "27",
+      "name": "广东",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/06370ddf.py"
     }
   ],
-  "flags": [
-    "qq",
-    "qiyi",
-    "youku",
-    "mgtv",
-    "bilibili",
-    "优酷",
-    "腾讯",
-    "爱奇艺",
-    "芒果",
-    "哔哩"
+  "ads": [
+    ".*boku.*",
+    ".*nivod.*",
+    ".*ulivetv.*",
+    ".51.la",
+    ".jiubojx.com",
+    ".sq88.press",
+    "43.248.128.138",
+    "51.la",
+    "76065.com",
+    "769056.com",
+    "95710.vip",
+    "adserver.juicyads.com",
+    "ak.hetapus.com",
+    "an5.uyueread.com",
+    "api.htpan.net",
+    "api.zhongwenqing.com",
+    "ausoafab.net",
+    "c.biggggg.com",
+    "c.cnzz.com",
+    "c.olddddd.com",
+    "cdn.7nsc.cn",
+    "cdn.iz8qkg.com",
+    "cdn.kin6c1.com",
+    "cdn.v82u1l.com",
+    "cdn.wmnvhai.com",
+    "cdn0.sxhjty.cn",
+    "cdnjs.hnfenxun.com",
+    "cdnjs.xmlanshu.com",
+    "cms.qdwght.com",
+    "cnzz.hhttm.top",
+    "cnzz.mmstat.com",
+    "ehwe.yhdtns.com",
+    "etgobzz.cn",
+    "f5w.as12df.top",
+    "googlesyndication.com",
+    "haiwaikan.com",
+    "hd.youyhn.com",
+    "hm.baidu.com",
+    "img.mosflower.cn",
+    "img.sdzqx7d.cn",
+    "img.xunzhuo123.com",
+    "iqiyi.hbuioo.com",
+    "k.13hangpifa.com",
+    "k.jinxiuzhilv.com",
+    "k.wudejia.com",
+    "kxv.kxvuv.com",
+    "lgyy.cc",
+    "m.finipe.cn",
+    "m.yqqlm.vip",
+    "m3u8.xiangodt.com",
+    "mav.mavuz.com",
+    "mc.usihnbcq.cn",
+    "mg.g1mm3d.cn",
+    "mg.hxhhb120.cn",
+    "mg.miaolejieshui.cn",
+    "mimg.0c1q0l.cn",
+    "mozai.4gtv.tv",
+    "mscs.svaeuzh.cn",
+    "netcut.cn",
+    "news.norlinked.com",
+    "ppl.xunzhuo123.com",
+    "pv.vipwm.cc",
+    "q11.cnzz.com",
+    "qiaoji8.com",
+    "qiu.xixiqiu.com",
+    "redtraffic.net",
+    "reelportal.com",
+    "s13.cnzz.com",
+    "s19.cnzz.com",
+    "s23.cnzz.com",
+    "s4.cnzz.com",
+    "s9.cnzz.com",
+    "s96.cnzz.com",
+    "sp.chemacid.cn",
+    "static-mozai.4gtv.tv",
+    "stj.v1vo.top",
+    "thefatherofsalmon.com",
+    "thy.dacedsfa.cn",
+    "tips.gamevvip.com",
+    "tj.tianwenhu.com",
+    "tp.vinuxhome.com",
+    "ttsp.tv",
+    "uhibo.com",
+    "um.cavuc.com",
+    "v1.cnzz.com",
+    "videocloud.cn-hangzhou.log.aliyuncs.com",
+    "vip.ffzyad.com",
+    "vivovip.mmszxc.top",
+    "wan.51img1.com",
+    "wap.xwkchcl.top",
+    "wofwk.aoidf3.com",
+    "www.06313.com",
+    "www.118866.com",
+    "www.72418.com",
+    "www.92424.cn",
+    "www.baihuillq.com",
+    "www.bmbaike.cn",
+    "www.google-analytics.com",
+    "www.googletagmanager.com",
+    "www.histar.tv",
+    "www.jixunkyy.cn",
+    "www.kdnvxfdj.xyz,static-mozai.4gtv.tv",
+    "www.q4ee.top",
+    "xc.cdhxhhb.cn",
+    "xc.hubeijieshikj.cn",
+    "xc.hubeijiesikj.cn",
+    "xdn.cqqc3.com",
+    "xg.cdhhbyy.cn",
+    "xg.gars57.cn",
+    "xg.huataisanao.cn",
+    "xg.huataisangao.cn",
+    "xg.whsbpw.cn",
+    "xomk.jiangjunmh.top",
+    "yaqurc.com",
+    "z1.cnzz.com",
+    "z12.cnzz.com",
+    "z2.cnzz.com",
+    "z3.cnzz.com",
+    "z5.cnzz.com",
+    "z6.cnzz.com",
+    "z7.cnzz.com",
+    "z8.cnzz.com"
   ],
-  "lives": []
+  "rules": [
+    {
+      "name": "量子去广",
+      "hosts": [
+        "vip.lz-cdn",
+        "vip.lz",
+        "lz-cdn"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+      ]
+    },
+    {
+      "name": "非凡去广",
+      "hosts": [
+        "vip.ffzy",
+        "ffzy"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+      ]
+    }
+  ]
 }
